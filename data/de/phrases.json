@@ -1,0 +1,302 @@
+{
+  "entries": [
+    {
+      "id": "de-phrase-wie-geht-s",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Wie geht's?",
+      "pos": "Redewendung",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "How are you?"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "informelle Begrüßung und Frage nach dem Befinden",
+          "definition_en": "informal greeting and question about how someone is",
+          "examples": [
+            "Hallo, wie geht's?"
+          ],
+          "examples_en": [
+            "Hello, how are you?"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-guten-morgen",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Guten Morgen",
+      "pos": "Gruß",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "Good morning"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Begrüßung am Morgen",
+          "definition_en": "a greeting in the morning",
+          "examples": [
+            "Guten Morgen, Frau Müller!"
+          ],
+          "examples_en": [
+            "Good morning, Mrs. Müller!"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-es-tut-mir-leid",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Es tut mir leid",
+      "pos": "Redewendung",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "I'm sorry"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Entschuldigung ausdrücken",
+          "definition_en": "to express an apology",
+          "examples": [
+            "Es tut mir leid, dass ich zu spät bin."
+          ],
+          "examples_en": [
+            "I'm sorry that I am late."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-ich-verstehe-nicht",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Ich verstehe nicht",
+      "pos": "Satzerklärung",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "I don't understand"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ausdrücken, dass man etwas nicht begriffen hat",
+          "definition_en": "to say that one has not understood something",
+          "examples": [
+            "Entschuldigung, ich verstehe nicht."
+          ],
+          "examples_en": [
+            "Sorry, I don't understand."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-konnen-sie-mir-helfen",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Können Sie mir helfen?",
+      "pos": "Frage",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "Can you help me?"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "höflich um Hilfe bitten",
+          "definition_en": "to politely ask for help",
+          "examples": [
+            "Können Sie mir bitte helfen?"
+          ],
+          "examples_en": [
+            "Can you help me, please?"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-wie-viel-kostet-das",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Wie viel kostet das?",
+      "pos": "Frage",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "How much does it cost?"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "nach dem Preis fragen",
+          "definition_en": "to ask for the price",
+          "examples": [
+            "Wie viel kostet dieses Buch?"
+          ],
+          "examples_en": [
+            "How much does this book cost?"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag",
+        "einkaufen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-wo-ist-die-toilette",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Wo ist die Toilette?",
+      "pos": "Frage",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "Where is the toilet?"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "nach dem Ort der Toilette fragen",
+          "definition_en": "to ask where the toilet is",
+          "examples": [
+            "Entschuldigung, wo ist die Toilette?"
+          ],
+          "examples_en": [
+            "Excuse me, where is the toilet?"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag",
+        "reisen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-phrase-bis-spater",
+      "lang": "de",
+      "type": "phrase",
+      "lemma": "Bis später",
+      "pos": "Abschied",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "See you later"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "informeller Abschied",
+          "definition_en": "an informal goodbye",
+          "examples": [
+            "Tschüss, bis später!"
+          ],
+          "examples_en": [
+            "Bye, see you later!"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "alltag"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

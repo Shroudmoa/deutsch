@@ -1,0 +1,519 @@
+{
+  "entries": [
+    {
+      "id": "en-verb-give",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "give",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "geben"
+      ],
+      "synonyms": [
+        "hand",
+        "pass",
+        "offer"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "take"
+      ],
+      "meanings": [
+        {
+          "definition": "to hand something to someone",
+          "definition_en": "jemandem etwas reichen",
+          "examples": [
+            "Give me the key."
+          ],
+          "examples_en": [
+            "Gib mir den Schlüssel."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to produce or yield",
+          "definition_en": "erzeugen oder hervorbringen",
+          "examples": [
+            "The tree gives shade."
+          ],
+          "examples_en": [
+            "Der Baum gibt Schatten."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "gave",
+        "participle": "given"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-take",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "take",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "nehmen"
+      ],
+      "synonyms": [
+        "grab",
+        "grasp",
+        "seize"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "give"
+      ],
+      "meanings": [
+        {
+          "definition": "to grab and hold something",
+          "definition_en": "etwas greifen und festhalten",
+          "examples": [
+            "Take the book from the shelf."
+          ],
+          "examples_en": [
+            "Nimm das Buch aus dem Regal."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to use a means of transport",
+          "definition_en": "ein Verkehrsmittel benutzen",
+          "examples": [
+            "We take the subway."
+          ],
+          "examples_en": [
+            "Wir nehmen die U-Bahn."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "took",
+        "participle": "taken"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-go",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "go",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "gehen"
+      ],
+      "synonyms": [
+        "walk",
+        "move"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "come",
+        "stay"
+      ],
+      "meanings": [
+        {
+          "definition": "to move on foot",
+          "definition_en": "sich zu Fuß fortbewegen",
+          "examples": [
+            "I go home every evening."
+          ],
+          "examples_en": [
+            "Ich gehe jeden Abend nach Hause."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to function or work",
+          "definition_en": "funktionieren",
+          "examples": [
+            "The TV doesn't go."
+          ],
+          "examples_en": [
+            "Der Fernseher geht nicht."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "went",
+        "participle": "gone"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-run",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "run",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "laufen",
+        "rennen"
+      ],
+      "synonyms": [
+        "jog",
+        "sprint"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "walk",
+        "stop"
+      ],
+      "meanings": [
+        {
+          "definition": "to move quickly on foot",
+          "definition_en": "sich schnell zu Fuß bewegen",
+          "examples": [
+            "He runs every morning."
+          ],
+          "examples_en": [
+            "Er läuft jeden Morgen."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to manage or operate",
+          "definition_en": "leiten oder betreiben",
+          "examples": [
+            "She runs a small company."
+          ],
+          "examples_en": [
+            "Sie leitet eine kleine Firma."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "ran",
+        "participle": "run"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-think",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "think",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "denken"
+      ],
+      "synonyms": [
+        "believe",
+        "consider",
+        "reflect"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to have thoughts",
+          "definition_en": "Gedanken haben",
+          "examples": [
+            "I think of you often."
+          ],
+          "examples_en": [
+            "Ich denke oft an dich."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to believe or assume",
+          "definition_en": "glauben oder annehmen",
+          "examples": [
+            "I think that is correct."
+          ],
+          "examples_en": [
+            "Ich denke, das ist richtig."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "thought",
+        "participle": "thought"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-put",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "put",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "stellen",
+        "legen"
+      ],
+      "synonyms": [
+        "place",
+        "set",
+        "lay"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "remove"
+      ],
+      "meanings": [
+        {
+          "definition": "to place something somewhere",
+          "definition_en": "etwas an einen Ort bringen",
+          "examples": [
+            "Put the cup on the table."
+          ],
+          "examples_en": [
+            "Stell die Tasse auf den Tisch."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "put",
+        "participle": "put"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-seek",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "seek",
+      "pos": "verb",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "suchen"
+      ],
+      "synonyms": [
+        "search",
+        "look for"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "find"
+      ],
+      "meanings": [
+        {
+          "definition": "to look for something",
+          "definition_en": "nach etwas suchen",
+          "examples": [
+            "She seeks a new challenge."
+          ],
+          "examples_en": [
+            "Sie sucht eine neue Herausforderung."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "sought",
+        "participle": "sought"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-share",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "share",
+      "pos": "verb",
+      "level": "A2",
+      "frequency": "very common",
+      "translations": [
+        "teilen"
+      ],
+      "synonyms": [
+        "divide",
+        "split"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "keep"
+      ],
+      "meanings": [
+        {
+          "definition": "to have or use something together",
+          "definition_en": "etwas gemeinsam haben oder nutzen",
+          "examples": [
+            "We share an apartment."
+          ],
+          "examples_en": [
+            "Wir teilen uns eine Wohnung."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to divide into parts",
+          "definition_en": "in Teile zerlegen",
+          "examples": [
+            "Share the cake with your sister."
+          ],
+          "examples_en": [
+            "Teile den Kuchen mit deiner Schwester."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "shared",
+        "participle": "shared"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-meet",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "meet",
+      "pos": "verb",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "treffen"
+      ],
+      "synonyms": [
+        "encounter",
+        "gather"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "avoid",
+        "miss"
+      ],
+      "meanings": [
+        {
+          "definition": "to come together with someone",
+          "definition_en": "mit jemandem zusammenkommen",
+          "examples": [
+            "We meet at eight."
+          ],
+          "examples_en": [
+            "Wir treffen uns um acht."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to satisfy a condition",
+          "definition_en": "eine Bedingung erfüllen",
+          "examples": [
+            "The plan meets all requirements."
+          ],
+          "examples_en": [
+            "Der Plan erfüllt alle Anforderungen."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "met",
+        "participle": "met"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-verb-choose",
+      "lang": "en",
+      "type": "verb",
+      "lemma": "choose",
+      "pos": "verb",
+      "level": "A2",
+      "frequency": "very common",
+      "translations": [
+        "wählen"
+      ],
+      "synonyms": [
+        "pick",
+        "select",
+        "decide"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "reject"
+      ],
+      "meanings": [
+        {
+          "definition": "to make a choice",
+          "definition_en": "eine Auswahl treffen",
+          "examples": [
+            "Choose a color."
+          ],
+          "examples_en": [
+            "Wähle eine Farbe."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "chose",
+        "participle": "chosen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

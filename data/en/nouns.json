@@ -1,0 +1,227 @@
+{
+  "entries": [
+    {
+      "id": "en-noun-tree",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "tree",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Baum"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "a plant with a trunk and crown",
+          "definition_en": "eine Pflanze mit Stamm und Krone",
+          "examples": [
+            "The tree is in the garden."
+          ],
+          "examples_en": [
+            "Der Baum steht im Garten."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "trees"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-noun-time",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "time",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Zeit"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "the flow of past, present and future",
+          "definition_en": "der Ablauf von Vergangenheit, Gegenwart und Zukunft",
+          "examples": [
+            "Time passes quickly."
+          ],
+          "examples_en": [
+            "Die Zeit vergeht schnell."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "times"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-noun-house",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "house",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Haus"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "a building for living",
+          "definition_en": "ein Gebäude zum Wohnen",
+          "examples": [
+            "The house has a big garden."
+          ],
+          "examples_en": [
+            "Das Haus hat einen großen Garten."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "houses"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-noun-person",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "person",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Mensch",
+        "Person"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "a human being",
+          "definition_en": "ein menschliches Lebewesen",
+          "examples": [
+            "That person is my friend."
+          ],
+          "examples_en": [
+            "Diese Person ist mein Freund."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "people"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-noun-language",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "language",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Sprache"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "a system of communication",
+          "definition_en": "ein System zur Kommunikation",
+          "examples": [
+            "German is a beautiful language."
+          ],
+          "examples_en": [
+            "Deutsch ist eine schöne Sprache."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "languages"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-noun-word",
+      "lang": "en",
+      "type": "noun",
+      "lemma": "word",
+      "pos": "noun",
+      "level": "A1",
+      "frequency": "very common",
+      "translations": [
+        "Wort"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "the smallest meaningful unit of language",
+          "definition_en": "eine kleinste bedeutungstragende Einheit der Sprache",
+          "examples": [
+            "I don't know this word."
+          ],
+          "examples_en": [
+            "Dieses Wort kenne ich nicht."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "words"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

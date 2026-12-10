@@ -1,0 +1,173 @@
+{
+  "entries": [
+    {
+      "id": "de-wiki-bank",
+      "lang": "de",
+      "type": "wiki",
+      "lemma": "Bank",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "bench",
+        "bank"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Sitzmöbel für mehrere Personen",
+          "definition_en": "a seat for several people",
+          "examples": [
+            "Wir setzten uns auf eine Bank im Park."
+          ],
+          "examples_en": [
+            "We sat on a bench in the park."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "Geldinstitut",
+          "definition_en": "a financial institution",
+          "examples": [
+            "Ich muss zur Bank gehen."
+          ],
+          "examples_en": [
+            "I have to go to the bank."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "homonym",
+        "polysem"
+      ],
+      "origin": "",
+      "etymology": "über italienisch banca aus dem Germanischen",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Bänke / die Banken"
+      },
+      "related": [
+        "Bankkonto",
+        "Banknote",
+        "Sitzbank"
+      ],
+      "notes": "Zwei Bedeutungen mit unterschiedlichem Plural: Bänke (Sitzmöbel), Banken (Geldinstitut).",
+      "source": "wiktionary-seed"
+    },
+    {
+      "id": "de-wiki-schloss",
+      "lang": "de",
+      "type": "wiki",
+      "lemma": "Schloss",
+      "pos": "Substantiv",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "lock",
+        "castle"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Vorrichtung zum Verschließen",
+          "definition_en": "a device for fastening something shut",
+          "examples": [
+            "Das Schloss klemmt."
+          ],
+          "examples_en": [
+            "The lock is stuck."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "großes repräsentatives Gebäude",
+          "definition_en": "a large representative building",
+          "examples": [
+            "Wir besichtigten das alte Schloss."
+          ],
+          "examples_en": [
+            "We visited the old castle."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "homonym",
+        "polysem"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das",
+        "Plural": "die Schlösser"
+      },
+      "related": [
+        "Schlüssel",
+        "Schlosshof"
+      ],
+      "notes": "",
+      "source": "wiktionary-seed"
+    },
+    {
+      "id": "de-wiki-umfahren",
+      "lang": "de",
+      "type": "wiki",
+      "lemma": "umfahren",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "häufig",
+      "translations": [
+        "to knock down",
+        "to drive around"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "trennbares Verb: jemanden oder etwas anfahren und zu Boden bringen",
+          "definition_en": "separable verb: to hit someone or something with a vehicle",
+          "examples": [
+            "Er hat das Schild umgefahren."
+          ],
+          "examples_en": [
+            "He knocked down the sign."
+          ],
+          "notes": "Betonung auf um-: UM-fah-ren."
+        },
+        {
+          "definition": "untrennbares Verb: um etwas herumfahren",
+          "definition_en": "inseparable verb: to drive around something",
+          "examples": [
+            "Wir umfahren die Baustelle."
+          ],
+          "examples_en": [
+            "We drive around the construction site."
+          ],
+          "notes": "Betonung auf -fah-: um-FAH-ren."
+        }
+      ],
+      "tags": [
+        "trennbar",
+        "untrennbar",
+        "homonym"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "fährt um / umfährt",
+        "Perfekt": "hat umgefahren / hat umfahren"
+      },
+      "related": [
+        "die Umfahrung"
+      ],
+      "notes": "Trennbarkeit ändert die Bedeutung. Vorsicht bei Aussprache und Perfekt.",
+      "source": "wiktionary-seed"
+    }
+  ]
+}

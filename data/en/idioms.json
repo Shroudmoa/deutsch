@@ -1,0 +1,244 @@
+{
+  "entries": [
+    {
+      "id": "en-idiom-break-the-ice",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "break the ice",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "das Eis brechen"
+      ],
+      "synonyms": [
+        "start talking",
+        "warm up the room"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to start a conversation in an awkward situation",
+          "definition_en": "in einer unangenehmen Situation ein Gespräch beginnen",
+          "examples": [
+            "He told a joke to break the ice."
+          ],
+          "examples_en": [
+            "Er erzählte einen Witz, um das Eis zu brechen."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "social"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-idiom-piece-of-cake",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "piece of cake",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "ein Kinderspiel"
+      ],
+      "synonyms": [
+        "easy",
+        "child's play"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "something very easy to do",
+          "definition_en": "etwas sehr Einfaches",
+          "examples": [
+            "The test was a piece of cake."
+          ],
+          "examples_en": [
+            "Der Test war ein Kinderspiel."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "everyday"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-idiom-under-the-weather",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "under the weather",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "sich nicht wohlfühlen"
+      ],
+      "synonyms": [
+        "unwell",
+        "sick"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "feeling ill or unwell",
+          "definition_en": "sich krank oder unwohl fühlen",
+          "examples": [
+            "I'm feeling a bit under the weather today."
+          ],
+          "examples_en": [
+            "Mir geht es heute ein bisschen schlecht."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "health"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-idiom-hit-the-sack",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "hit the sack",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "ins Bett gehen"
+      ],
+      "synonyms": [
+        "go to bed",
+        "turn in"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to go to bed",
+          "definition_en": "ins Bett gehen",
+          "examples": [
+            "It's late, I'm going to hit the sack."
+          ],
+          "examples_en": [
+            "Es ist spät, ich gehe ins Bett."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "everyday"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-idiom-once-in-a-blue-moon",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "once in a blue moon",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "alle Jubeljahre"
+      ],
+      "synonyms": [
+        "rarely",
+        "seldom"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "very rarely",
+          "definition_en": "sehr selten",
+          "examples": [
+            "He only visits once in a blue moon."
+          ],
+          "examples_en": [
+            "Er besucht uns nur alle Jubeljahre."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "time"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "en-idiom-spill-the-beans",
+      "lang": "en",
+      "type": "idiom",
+      "lemma": "spill the beans",
+      "pos": "idiom",
+      "level": "B1",
+      "frequency": "common",
+      "translations": [
+        "etwas ausplaudern"
+      ],
+      "synonyms": [
+        "reveal a secret",
+        "let slip"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to reveal a secret",
+          "definition_en": "ein Geheimnis verraten",
+          "examples": [
+            "Don't spill the beans about the surprise party."
+          ],
+          "examples_en": [
+            "Verrate nichts von der Überraschungsparty."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "secrets"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

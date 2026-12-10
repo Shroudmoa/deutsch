@@ -1,0 +1,189 @@
+{
+  "entries": [
+    {
+      "id": "en-wiki-bank",
+      "lang": "en",
+      "type": "wiki",
+      "lemma": "bank",
+      "pos": "noun",
+      "level": "A2",
+      "frequency": "very common",
+      "translations": [
+        "Bank",
+        "Ufer"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "a financial institution",
+          "definition_en": "ein Geldinstitut",
+          "examples": [
+            "I need to go to the bank."
+          ],
+          "examples_en": [
+            "Ich muss zur Bank gehen."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "the land alongside a river",
+          "definition_en": "das Land am Rand eines Flusses",
+          "examples": [
+            "We sat on the river bank."
+          ],
+          "examples_en": [
+            "Wir saßen am Flussufer."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "homonym",
+        "polysem"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "plural": "banks"
+      },
+      "related": [
+        "bank account",
+        "riverbank"
+      ],
+      "notes": "Same spelling, different meanings; German uses Bank vs. Ufer.",
+      "source": "wiktionary-seed"
+    },
+    {
+      "id": "en-wiki-set",
+      "lang": "en",
+      "type": "wiki",
+      "lemma": "set",
+      "pos": "verb / noun",
+      "level": "B1",
+      "frequency": "very common",
+      "translations": [
+        "setzen",
+        "Satz",
+        "Menge"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to put something in a place",
+          "definition_en": "etwas an einen Ort bringen",
+          "examples": [
+            "Set the cup on the table."
+          ],
+          "examples_en": [
+            "Stell die Tasse auf den Tisch."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "a group of things",
+          "definition_en": "eine Gruppe von Dingen",
+          "examples": [
+            "A set of tools."
+          ],
+          "examples_en": [
+            "Ein Satz Werkzeuge."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "a collection in mathematics",
+          "definition_en": "eine Menge in der Mathematik",
+          "examples": [
+            "The set contains three numbers."
+          ],
+          "examples_en": [
+            "Die Menge enthält drei Zahlen."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "homonym",
+        "polysem"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "set",
+        "plural": "sets"
+      },
+      "related": [],
+      "notes": "",
+      "source": "wiktionary-seed"
+    },
+    {
+      "id": "en-wiki-run",
+      "lang": "en",
+      "type": "wiki",
+      "lemma": "run",
+      "pos": "verb / noun",
+      "level": "A2",
+      "frequency": "very common",
+      "translations": [
+        "laufen",
+        "leiten"
+      ],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "to move quickly on foot",
+          "definition_en": "sich schnell zu Fuß bewegen",
+          "examples": [
+            "She runs every morning."
+          ],
+          "examples_en": [
+            "Sie läuft jeden Morgen."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "to manage or operate",
+          "definition_en": "leiten oder betreiben",
+          "examples": [
+            "He runs a small company."
+          ],
+          "examples_en": [
+            "Er leitet eine kleine Firma."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "a continuous period or series",
+          "definition_en": "ein fortlaufender Zeitraum oder eine Serie",
+          "examples": [
+            "A run of good luck."
+          ],
+          "examples_en": [
+            "Eine Glückssträhne."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "homonym",
+        "polysem"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "past": "ran",
+        "participle": "run",
+        "plural": "runs"
+      },
+      "related": [],
+      "notes": "",
+      "source": "wiktionary-seed"
+    }
+  ]
+}

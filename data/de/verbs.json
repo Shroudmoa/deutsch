@@ -1,0 +1,697 @@
+{
+  "entries": [
+    {
+      "id": "de-verb-geben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "geben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to give"
+      ],
+      "synonyms": [
+        "reichen",
+        "überreichen",
+        "aushändigen"
+      ],
+      "synonyms_en": [
+        "to hand",
+        "to pass"
+      ],
+      "antonyms": [
+        "nehmen"
+      ],
+      "meanings": [
+        {
+          "definition": "jemandem etwas reichen oder übergeben",
+          "definition_en": "to hand or give something to someone",
+          "examples": [
+            "Bitte gib mir den Schlüssel."
+          ],
+          "examples_en": [
+            "Please give me the key."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "etwas erzeugen oder hervorbringen",
+          "definition_en": "to produce or yield something",
+          "examples": [
+            "Der Baum gibt Schatten."
+          ],
+          "examples_en": [
+            "The tree gives shade."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "gibt",
+        "Präteritum": "gab",
+        "Perfekt": "hat gegeben"
+      },
+      "related": [
+        "die Gabe",
+        "die Aufgabe"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-nehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "nehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to take"
+      ],
+      "synonyms": [
+        "greifen",
+        "fassen",
+        "ergreifen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "geben",
+        "lassen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas greifen und festhalten",
+          "definition_en": "to grab and hold something",
+          "examples": [
+            "Sie nahm das Buch vom Regal."
+          ],
+          "examples_en": [
+            "She took the book from the shelf."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "ein Verkehrsmittel benutzen",
+          "definition_en": "to use a means of transport",
+          "examples": [
+            "Wir nehmen die U-Bahn."
+          ],
+          "examples_en": [
+            "We take the subway."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "nimmt",
+        "Präteritum": "nahm",
+        "Perfekt": "hat genommen"
+      },
+      "related": [
+        "die Aufnahme",
+        "die Einnahme"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-gehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "gehen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to go",
+        "to walk"
+      ],
+      "synonyms": [
+        "laufen",
+        "schreiten"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "kommen",
+        "bleiben"
+      ],
+      "meanings": [
+        {
+          "definition": "sich zu Fuß fortbewegen",
+          "definition_en": "to move on foot",
+          "examples": [
+            "Ich gehe nach Hause."
+          ],
+          "examples_en": [
+            "I am going home."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "funktionieren oder laufen",
+          "definition_en": "to work or function",
+          "examples": [
+            "Der Fernseher geht nicht."
+          ],
+          "examples_en": [
+            "The TV is not working."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "geht",
+        "Präteritum": "ging",
+        "Perfekt": "ist gegangen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-laufen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "laufen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to run",
+        "to walk"
+      ],
+      "synonyms": [
+        "rennen",
+        "gehen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "stehen"
+      ],
+      "meanings": [
+        {
+          "definition": "sich schnell zu Fuß bewegen",
+          "definition_en": "to move quickly on foot",
+          "examples": [
+            "Er läuft jeden Morgen fünf Kilometer."
+          ],
+          "examples_en": [
+            "He runs five kilometers every morning."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "in Betrieb sein",
+          "definition_en": "to be running or in progress",
+          "examples": [
+            "Das Projekt läuft gut."
+          ],
+          "examples_en": [
+            "The project is going well."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "läuft",
+        "Präteritum": "lief",
+        "Perfekt": "ist gelaufen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-denken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "denken",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to think"
+      ],
+      "synonyms": [
+        "überlegen",
+        "nachdenken",
+        "glauben"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gedanken haben",
+          "definition_en": "to have thoughts",
+          "examples": [
+            "Ich denke oft an dich."
+          ],
+          "examples_en": [
+            "I often think of you."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "glauben oder annehmen",
+          "definition_en": "to believe or assume",
+          "examples": [
+            "Ich denke, das ist richtig."
+          ],
+          "examples_en": [
+            "I think that is correct."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "denkt",
+        "Präteritum": "dachte",
+        "Perfekt": "hat gedacht"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-stellen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "stellen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to put",
+        "to place"
+      ],
+      "synonyms": [
+        "setzen",
+        "legen",
+        "platzieren"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "nehmen",
+        "entfernen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas an einen Ort bringen",
+          "definition_en": "to put something somewhere",
+          "examples": [
+            "Stell die Tasse auf den Tisch."
+          ],
+          "examples_en": [
+            "Put the cup on the table."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "eine Frage formulieren",
+          "definition_en": "to ask a question",
+          "examples": [
+            "Darf ich eine Frage stellen?"
+          ],
+          "examples_en": [
+            "May I ask a question?"
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "stellt",
+        "Präteritum": "stellte",
+        "Perfekt": "hat gestellt"
+      },
+      "related": [
+        "die Stelle",
+        "der Steller"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-suchen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "suchen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to search",
+        "to look for"
+      ],
+      "synonyms": [
+        "fahnden",
+        "sichten"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "finden"
+      ],
+      "meanings": [
+        {
+          "definition": "nach etwas oder jemandem Ausschau halten",
+          "definition_en": "to look for something or someone",
+          "examples": [
+            "Ich suche meine Schlüssel."
+          ],
+          "examples_en": [
+            "I am looking for my keys."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "sucht",
+        "Präteritum": "suchte",
+        "Perfekt": "hat gesucht"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-teilen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "teilen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to share",
+        "to divide"
+      ],
+      "synonyms": [
+        "aufteilen",
+        "verteilen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "vereinen",
+        "zusammenführen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas mit anderen gemeinsam haben",
+          "definition_en": "to have something in common with others",
+          "examples": [
+            "Wir teilen uns die Wohnung."
+          ],
+          "examples_en": [
+            "We share the apartment."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "in Teile zerlegen",
+          "definition_en": "to split into parts",
+          "examples": [
+            "Teile den Kuchen in acht Stücke."
+          ],
+          "examples_en": [
+            "Divide the cake into eight pieces."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "teilt",
+        "Präteritum": "teilte",
+        "Perfekt": "hat geteilt"
+      },
+      "related": [
+        "der Teil",
+        "die Teilung"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-treffen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "treffen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to meet",
+        "to hit"
+      ],
+      "synonyms": [
+        "begegnen",
+        "antreffen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "verfehlen"
+      ],
+      "meanings": [
+        {
+          "definition": "jemandem begegnen",
+          "definition_en": "to meet someone",
+          "examples": [
+            "Wir treffen uns um acht."
+          ],
+          "examples_en": [
+            "We meet at eight."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "ein Ziel erreichen",
+          "definition_en": "to hit a target",
+          "examples": [
+            "Er traf die Zielscheibe."
+          ],
+          "examples_en": [
+            "He hit the target."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "trifft",
+        "Präteritum": "traf",
+        "Perfekt": "hat getroffen"
+      },
+      "related": [
+        "das Treffen",
+        "der Treffer"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-wahlen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "wählen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to choose",
+        "to vote"
+      ],
+      "synonyms": [
+        "auswählen",
+        "entscheiden"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "verwerfen"
+      ],
+      "meanings": [
+        {
+          "definition": "eine Auswahl treffen",
+          "definition_en": "to make a choice",
+          "examples": [
+            "Wähle eine Farbe."
+          ],
+          "examples_en": [
+            "Choose a color."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "bei einer Wahl abstimmen",
+          "definition_en": "to vote in an election",
+          "examples": [
+            "Wir wählen am Sonntag."
+          ],
+          "examples_en": [
+            "We vote on Sunday."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "wählt",
+        "Präteritum": "wählte",
+        "Perfekt": "hat gewählt"
+      },
+      "related": [
+        "die Wahl",
+        "der Wähler"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-ziehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ziehen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to pull",
+        "to move"
+      ],
+      "synonyms": [
+        "zerren",
+        "schleppen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "drücken",
+        "schieben"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas zu sich bewegen",
+          "definition_en": "to pull something toward oneself",
+          "examples": [
+            "Zieh die Tür zu."
+          ],
+          "examples_en": [
+            "Pull the door shut."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "den Wohnort wechseln",
+          "definition_en": "to move to another place",
+          "examples": [
+            "Sie ziehen nach Berlin."
+          ],
+          "examples_en": [
+            "They are moving to Berlin."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "zieht",
+        "Präteritum": "zog",
+        "Perfekt": "hat gezogen"
+      },
+      "related": [
+        "der Zug",
+        "die Ziehung"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-prufen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "prüfen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to check",
+        "to examine"
+      ],
+      "synonyms": [
+        "überprüfen",
+        "kontrollieren",
+        "testen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "ignorieren"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas kontrollieren",
+          "definition_en": "to check something",
+          "examples": [
+            "Bitte prüfe die Angaben."
+          ],
+          "examples_en": [
+            "Please check the details."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "jemanden testen",
+          "definition_en": "to test or examine someone",
+          "examples": [
+            "Der Lehrer prüft die Klasse."
+          ],
+          "examples_en": [
+            "The teacher examines the class."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "prüft",
+        "Präteritum": "prüfte",
+        "Perfekt": "hat geprüft"
+      },
+      "related": [
+        "die Prüfung",
+        "der Prüfer"
+      ],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

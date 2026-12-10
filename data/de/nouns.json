@@ -1,0 +1,341 @@
+{
+  "entries": [
+    {
+      "id": "de-noun-der-baum",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Baum",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "tree"
+      ],
+      "synonyms": [
+        "Gewächs"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Pflanze mit Stamm und Krone",
+          "definition_en": "a plant with a trunk and crown",
+          "examples": [
+            "Der Baum steht im Garten."
+          ],
+          "examples_en": [
+            "The tree is in the garden."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der",
+        "Plural": "die Bäume",
+        "Genitiv": "des Baumes"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-die-zeit",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Zeit",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "time"
+      ],
+      "synonyms": [
+        "Dauer",
+        "Epoche"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "der Ablauf von Vergangenheit, Gegenwart und Zukunft",
+          "definition_en": "the flow of past, present and future",
+          "examples": [
+            "Die Zeit vergeht schnell."
+          ],
+          "examples_en": [
+            "Time passes quickly."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Zeiten",
+        "Genitiv": "der Zeit"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-das-haus",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Haus",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "house"
+      ],
+      "synonyms": [
+        "Gebäude",
+        "Wohnung"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein Gebäude zum Wohnen",
+          "definition_en": "a building for living",
+          "examples": [
+            "Das Haus hat einen großen Garten."
+          ],
+          "examples_en": [
+            "The house has a big garden."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das",
+        "Plural": "die Häuser",
+        "Genitiv": "des Hauses"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-mensch",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Mensch",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "human",
+        "person"
+      ],
+      "synonyms": [
+        "Person",
+        "Individuum"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein menschliches Lebewesen",
+          "definition_en": "a human being",
+          "examples": [
+            "Der Mensch braucht soziale Kontakte."
+          ],
+          "examples_en": [
+            "Humans need social contact."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der",
+        "Plural": "die Menschen",
+        "Genitiv": "des Menschen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-die-sprache",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Sprache",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "language"
+      ],
+      "synonyms": [
+        "Idiom",
+        "Mundart"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein System zur Kommunikation",
+          "definition_en": "a system of communication",
+          "examples": [
+            "Deutsch ist eine schöne Sprache."
+          ],
+          "examples_en": [
+            "German is a beautiful language."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Sprachen",
+        "Genitiv": "der Sprache"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-das-wort",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Wort",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "word"
+      ],
+      "synonyms": [
+        "Ausdruck",
+        "Begriff"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine kleinste bedeutungstragende Einheit der Sprache",
+          "definition_en": "the smallest meaningful unit of language",
+          "examples": [
+            "Dieses Wort kenne ich nicht."
+          ],
+          "examples_en": [
+            "I don't know this word."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das",
+        "Plural": "die Wörter",
+        "Genitiv": "des Wortes"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-freund",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Freund",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "friend"
+      ],
+      "synonyms": [
+        "Kamerad",
+        "Gefährte"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Person, zu der man eine enge Beziehung hat",
+          "definition_en": "a person with whom one has a close relationship",
+          "examples": [
+            "Er ist mein bester Freund."
+          ],
+          "examples_en": [
+            "He is my best friend."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der",
+        "Plural": "die Freunde",
+        "Genitiv": "des Freundes"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-die-arbeit",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Arbeit",
+      "pos": "Substantiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "work",
+        "job"
+      ],
+      "synonyms": [
+        "Job",
+        "Tätigkeit"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Tätigkeit oder berufliche Aufgabe",
+          "definition_en": "an activity or professional task",
+          "examples": [
+            "Ich gehe jeden Tag zur Arbeit."
+          ],
+          "examples_en": [
+            "I go to work every day."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Arbeiten",
+        "Genitiv": "der Arbeit"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    }
+  ]
+}

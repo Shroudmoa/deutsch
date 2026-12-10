@@ -4,6 +4,36 @@ Eine kleine Sammlung deutscher Lernnotizen. Der Schwerpunkt liegt auf Wortfamili
 
 Die Notizen sind als Lern- und Nachschlagematerial gedacht, nicht als Wörterbuch.
 
+## TUI (`app.py`)
+
+Ein terminalbasiertes Nachschlage- und Lernwerkzeug für **Deutsch, Englisch und beides zusammen**:
+
+- Verben, Adjektive, Substantive, Redewendungen, Alltagsphrasen und ein lokales Wiktionary
+- Suche über Lemma, Übersetzung, Synonyme, Definitionen und Beispiele
+- Umlaut-tolerant: `uber`, `ueber` und `über` finden dasselbe
+- Favoriten und ein ruhiger Study-Modus (Übersetzungen ausblenden, mit `space` aufdecken)
+- **Keine Abhängigkeiten** — nur Python 3 + `curses` aus der Standardbibliothek
+- Daten als JSON in `data/<sprache>/<typ>.json`, ein Schema für alles
+
+```sh
+python3 app.py                     # TUI, DE + EN
+python3 app.py --lang de           # nur Deutsch
+python3 app.py --type verb         # nur Verben
+python3 app.py -q geben            # Klartext-Suche statt TUI
+python3 app.py --json -q give      # JSON-Ausgabe
+python3 app.py --stats             # Zähler pro Sprache/Typ
+python3 app.py --check             # Daten validieren
+```
+
+Tasten im TUI: `j/k` bewegen · `/` suchen · `l` Sprache · `t` Typ ·
+`s` Study-Modus · `space` aufdecken · `f` Favorit · `F` nur Favoriten ·
+`c` kopieren · `r` zufällig · `?` Hilfe · `q` beenden.
+
+Datenformat und neue Einträge: **[`data/SCHEMA.md`](data/SCHEMA.md)**.
+Die alten Redewendungen wurden mit `tools/import_redewendungen.py` nach
+`data/de/idioms.json` migriert. `redewendungen/main.py` bleibt als Legacy-App
+liegen, der neue Einstieg ist `app.py`.
+
 ## Inhalt
 
 ### Wortfamilien (`verben/`)
@@ -50,6 +80,7 @@ Die Notizen sind als Lern- und Nachschlagematerial gedacht, nicht als Wörterbuc
 - Häufigkeitsangaben wie `(Üblich)` oder `(Weniger häufig)` sind als Orientierung gedacht.
 - Die Dateien sind bewusst schlicht gehalten: Text, Markdown oder JSON, keine Build-Schritte, keine Abhängigkeiten.
 - Die Layouts sind historisch gewachsen und nicht vollständig vereinheitlicht.
+- Die **TUI-Daten** liegen maschinenlesbar unter `data/`; das Schema steht in [`data/SCHEMA.md`](data/SCHEMA.md).
 
 ## Hinweis
 
