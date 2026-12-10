@@ -103,7 +103,8 @@ Eine Datei enthält entweder eine Liste oder ein Objekt mit `entries`:
 
 ## Neuen Eintrag anlegen
 
-1. Datei wählen, z. B. `data/de/verbs.json`.
+1. Im TUI `a` drücken und das Formular ausfüllen (`Ctrl-S` speichert), **oder**
+   die passende Datei wählen, z. B. `data/de/verbs.json`.
 2. Objekt in `entries` einfügen (oder eine neue Datei anlegen).
 3. `python3 app.py --check` — prüft IDs, Sprache und Typ.
 4. `python3 app.py --stats` — zeigt die neuen Zähler.

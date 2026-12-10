@@ -46,6 +46,59 @@ TYPE_FILE = {
     "wiki": "wiktionary.json",
 }
 
+# key, label, input kind, hint
+FORM_FIELDS = [
+    ("lemma", "Lemma", "text", ""),
+    ("lang", "Language", "lang", "← → cycle"),
+    ("type", "Type", "type", "← → cycle"),
+    ("pos", "POS", "text", ""),
+    ("level", "Level", "text", "A1 … C2"),
+    ("frequency", "Frequency", "text", ""),
+    ("translations", "Translations", "list", "comma separated"),
+    ("synonyms", "Synonyms", "list", "comma separated"),
+    ("synonyms_en", "Synonyms EN", "list", "comma separated"),
+    ("antonyms", "Antonyms", "list", "comma separated"),
+    ("definition", "Definition", "text", ""),
+    ("definition_en", "Definition EN", "text", ""),
+    ("examples", "Examples", "pipes", "separate with |"),
+    ("examples_en", "Examples EN", "pipes", "separate with |"),
+    ("tags", "Tags", "list", "comma separated"),
+    ("origin", "Origin", "text", ""),
+    ("notes", "Notes", "text", ""),
+]
+
+
+class Form:
+    def __init__(
+        self,
+        mode: str,
+        values: dict[str, str],
+        *,
+        entry_id: str = "",
+        path: Path | None = None,
+        raw_index: int = -1,
+        raw: dict | None = None,
+        extra_meanings: int = 0,
+    ):
+        self.mode = mode
+        self.values = dict(values)
+        self.original = dict(values)
+        self.entry_id = entry_id
+        self.path = path
+        self.raw_index = raw_index
+        self.raw = raw or {}
+        self.extra_meanings = extra_meanings
+        self.index = 0
+        self.editing = False
+        self.buffer = ""
+        self.cursor = 0
+        self.scroll = 0
+        self.error = ""
+        self.confirm_discard = False
+
+    def dirty(self) -> bool:
+        return self.values != self.original
+
 TYPE_LABEL = {
     "all": "alle",
     "verb": "verben",
@@ -137,6 +190,15 @@ def pad(text: str, width: int) -> str:
     return text + " " * max(0, width - disp_width(text))
 
 
+def window_text(text: str, cursor: int, width: int) -> tuple[str, int]:
+    """Return (visible text, cursor offset) for a horizontally scrolled input."""
+    if width <= 0:
+        return "", 0
+    cursor = max(0, min(len(text), cursor))
+    start = max(0, cursor - width + 1)
+    return clip(text[start:], width), cursor - start
+
+
 def wrap(text: str, width: int) -> list[str]:
     """Wrap at word boundaries, hard-breaking words that are too long."""
     width = max(1, width)
@@ -170,6 +232,14 @@ def slug(text: str) -> str:
     s = fold(text)
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
     return s or "entry"
+
+
+def split_commas(text: str) -> list[str]:
+    return [part.strip() for part in str(text or "").split(",") if part.strip()]
+
+
+def split_pipes(text: str) -> list[str]:
+    return [part.strip() for part in str(text or "").split("|") if part.strip()]
 
 
 def is_subsequence(needle: str, haystack: str) -> bool:
@@ -666,6 +736,8 @@ class TUI:
         self.detail_scroll = 0
         self.detail_focus = False
         self.pending_delete: str | None = None
+        self.form: Form | None = None
+        self._form_cursor: tuple[int, int] | None = None
         self.study = False
         self.reveal = False
         self.message = ""
@@ -841,7 +913,368 @@ class TUI:
         finally:
             path.unlink(missing_ok=True)
 
-    def edit_current(self) -> None:
+    def form_values_from_entry(self, entry: dict) -> dict[str, str]:
+        primary = entry["meanings"][0] if entry["meanings"] else {}
+        return {
+            "lemma": entry["lemma"],
+            "lang": entry["lang"],
+            "type": entry["type"],
+            "pos": entry["pos"],
+            "level": entry["level"],
+            "frequency": entry["frequency"],
+            "translations": ", ".join(entry["translations"]),
+            "synonyms": ", ".join(entry["synonyms"]),
+            "synonyms_en": ", ".join(entry["synonyms_en"]),
+            "antonyms": ", ".join(entry["antonyms"]),
+            "definition": str(primary.get("definition") or ""),
+            "definition_en": str(primary.get("definition_en") or ""),
+            "examples": " | ".join(primary.get("examples") or []),
+            "examples_en": " | ".join(primary.get("examples_en") or []),
+            "tags": ", ".join(entry["tags"]),
+            "origin": entry["origin"],
+            "notes": entry["notes"],
+        }
+
+    def open_form(self, mode: str) -> None:
+        if mode == "edit":
+            entry = self.current()
+            if not entry:
+                self.message = "no entry selected"
+                return
+            index = entry.get("_index", -1)
+            try:
+                _wrapper, items, _wrapped = read_data_file(entry["_path"])
+            except Exception as exc:  # noqa: BLE001
+                self.message = f"cannot read {entry['_path'].name}: {exc}"[:120]
+                return
+            if not isinstance(index, int) or not 0 <= index < len(items):
+                self.message = "entry moved — reload and try again"
+                return
+            raw = items[index] if isinstance(items[index], dict) else {}
+            self.form = Form(
+                "edit",
+                self.form_values_from_entry(entry),
+                entry_id=entry["id"],
+                path=entry["_path"],
+                raw_index=index,
+                raw=raw,
+                extra_meanings=max(0, len(entry["meanings"]) - 1),
+            )
+        else:
+            lang = self.lang if self.lang in LANGS else "de"
+            etype = self.type if self.type in TYPE_ORDER else "verb"
+            values = {key: "" for key, _label, _kind, _hint in FORM_FIELDS}
+            values["lang"] = lang
+            values["type"] = etype
+            self.form = Form("add", values)
+            self.form.editing = True
+            self.form.buffer = ""
+            self.form.cursor = 0
+        self.message = ""
+
+    def form_move(self, delta: int) -> None:
+        form = self.form
+        if not form:
+            return
+        if form.editing:
+            self.form_commit()
+        form.index = max(0, min(len(FORM_FIELDS) - 1, form.index + delta))
+        form.error = ""
+        form.confirm_discard = False
+
+    def form_cycle(self, delta: int) -> None:
+        form = self.form
+        if not form:
+            return
+        key, _label, kind, _hint = FORM_FIELDS[form.index]
+        if kind == "lang":
+            order = LANGS
+        elif kind == "type":
+            order = TYPE_ORDER
+        else:
+            return
+        current = form.values.get(key, "")
+        index = order.index(current) if current in order else (0 if delta < 0 else -1)
+        form.values[key] = order[(index + delta) % len(order)]
+        form.error = ""
+        form.confirm_discard = False
+
+    def form_start_edit(self) -> None:
+        form = self.form
+        if not form:
+            return
+        key, _label, kind, _hint = FORM_FIELDS[form.index]
+        if kind in ("lang", "type"):
+            self.form_cycle(1)
+            return
+        form.editing = True
+        form.buffer = form.values.get(key, "")
+        form.cursor = len(form.buffer)
+        form.error = ""
+
+    def form_commit(self) -> None:
+        form = self.form
+        if not form or not form.editing:
+            return
+        key = FORM_FIELDS[form.index][0]
+        form.values[key] = form.buffer.strip()
+        form.editing = False
+        form.buffer = ""
+        form.cursor = 0
+        form.error = ""
+        form.confirm_discard = False
+
+    def form_backspace(self) -> None:
+        form = self.form
+        if not form or not form.editing:
+            return
+        if form.cursor > 0:
+            form.buffer = form.buffer[:form.cursor - 1] + form.buffer[form.cursor:]
+            form.cursor -= 1
+
+    def form_delete(self) -> None:
+        form = self.form
+        if not form or not form.editing:
+            return
+        form.buffer = form.buffer[:form.cursor] + form.buffer[form.cursor + 1:]
+
+    def form_close(self) -> None:
+        form = self.form
+        if not form:
+            return
+        if form.dirty() and not form.confirm_discard:
+            form.confirm_discard = True
+            form.error = "unsaved changes — Esc again to discard"
+            return
+        mode = form.mode
+        self.form = None
+        self.message = "edit cancelled" if mode == "edit" else "add cancelled"
+
+    def form_raw_fallback(self) -> None:
+        form = self.form
+        if not form:
+            return
+        if form.dirty() and not form.confirm_discard:
+            form.confirm_discard = True
+            form.error = "unsaved form changes — E again for raw JSON"
+            return
+        mode = form.mode
+        self.form = None
+        if mode == "edit":
+            self.edit_current_raw()
+        else:
+            self.add_entry_raw()
+
+    def save_form(self) -> None:
+        form = self.form
+        if not form:
+            return
+        if form.editing:
+            self.form_commit()
+
+        values = form.values
+        lemma = values["lemma"].strip()
+        if not lemma:
+            form.error = "lemma is required"
+            return
+        lang = values["lang"]
+        etype = values["type"]
+        if lang not in LANGS:
+            form.error = f"invalid language: {lang}"
+            return
+        if etype not in TYPE_ORDER:
+            form.error = f"invalid type: {etype}"
+            return
+
+        merged = {k: v for k, v in form.raw.items() if not k.startswith("_")}
+        for key in _LEGACY_KEYS:
+            merged.pop(key, None)
+        merged.update({
+            "lemma": lemma,
+            "lang": lang,
+            "type": etype,
+            "pos": values["pos"].strip(),
+            "level": values["level"].strip().upper(),
+            "frequency": values["frequency"].strip(),
+            "translations": split_commas(values["translations"]),
+            "synonyms": split_commas(values["synonyms"]),
+            "synonyms_en": split_commas(values["synonyms_en"]),
+            "antonyms": split_commas(values["antonyms"]),
+            "tags": split_commas(values["tags"]),
+            "origin": values["origin"].strip(),
+            "notes": values["notes"].strip(),
+        })
+
+        raw_meanings = form.raw.get("meanings")
+        if isinstance(raw_meanings, list) and raw_meanings:
+            meanings = [dict(item) if isinstance(item, dict) else {} for item in raw_meanings]
+        else:
+            meanings = [{}]
+        primary = meanings[0]
+        primary["definition"] = values["definition"].strip()
+        primary["definition_en"] = values["definition_en"].strip()
+        primary["examples"] = split_pipes(values["examples"])
+        primary["examples_en"] = split_pipes(values["examples_en"])
+        meanings[0] = primary
+        if len(meanings) == 1 and not any(
+            primary.get(key) for key in
+            ("definition", "definition_en", "examples", "examples_en", "notes")
+        ):
+            meanings = []
+        merged["meanings"] = meanings
+        if not str(merged.get("source") or "").strip():
+            merged["source"] = "user"
+
+        entry_id = form.entry_id.strip()
+        if not entry_id:
+            entry_id = f"{lang}-{etype}-{slug(lemma)}"
+        if form.mode == "add":
+            taken = {entry["id"] for entry in self.entries}
+            base_id = entry_id
+            suffix = 2
+            while entry_id in taken:
+                entry_id = f"{base_id}-{suffix}"
+                suffix += 1
+        merged["id"] = entry_id
+
+        saved = normalize_entry(merged)
+        if saved is None:
+            form.error = "invalid entry — check lang, type and lemma"
+            return
+
+        try:
+            if form.mode == "add":
+                self.append_entry(target_path(self.data_dir, saved["lang"], saved["type"]), merged)
+            else:
+                if form.path is None:
+                    form.error = "missing source file"
+                    return
+                wrapper, items, wrapped = read_data_file(form.path)
+                index = form.raw_index
+                if not 0 <= index < len(items):
+                    form.error = "entry moved — Esc and reopen"
+                    return
+                new_path = target_path(self.data_dir, saved["lang"], saved["type"])
+                if new_path == form.path:
+                    items[index] = merged
+                    write_data_file(form.path, wrapper, items, wrapped)
+                else:
+                    items.pop(index)
+                    write_data_file(form.path, wrapper, items, wrapped)
+                    self.append_entry(new_path, merged)
+        except Exception as exc:  # noqa: BLE001
+            form.error = f"save failed: {exc}"[:120]
+            return
+
+        mode = form.mode
+        self.form = None
+        self.reload(select_id=entry_id)
+        self.message = (
+            f"saved '{saved['lemma']}'" if mode == "edit"
+            else f"added '{saved['lemma']}'"
+        )
+
+    def handle_form(self, ch) -> bool:
+        import curses
+
+        form = self.form
+        if not form:
+            return True
+        if not (isinstance(ch, str) and ch in ("\x1b", "E")):
+            form.confirm_discard = False
+
+        if not isinstance(ch, str):
+            if ch == curses.KEY_RESIZE:
+                return True
+            if ch == getattr(curses, "KEY_BTAB", -1):
+                self.form_move(-1)
+            elif ch == curses.KEY_UP:
+                self.form_move(-1)
+            elif ch == curses.KEY_DOWN:
+                self.form_move(1)
+            elif ch == curses.KEY_PPAGE:
+                self.form_move(-5)
+            elif ch == curses.KEY_NPAGE:
+                self.form_move(5)
+            elif ch == curses.KEY_LEFT:
+                if form.editing:
+                    form.cursor = max(0, form.cursor - 1)
+                else:
+                    self.form_cycle(-1)
+            elif ch == curses.KEY_RIGHT:
+                if form.editing:
+                    form.cursor = min(len(form.buffer), form.cursor + 1)
+                else:
+                    self.form_cycle(1)
+            elif ch == curses.KEY_HOME:
+                if form.editing:
+                    form.cursor = 0
+                else:
+                    form.index = 0
+                    form.scroll = 0
+            elif ch == curses.KEY_END:
+                if form.editing:
+                    form.cursor = len(form.buffer)
+                else:
+                    form.index = len(FORM_FIELDS) - 1
+            elif ch == curses.KEY_BACKSPACE:
+                self.form_backspace()
+            elif ch == curses.KEY_DC:
+                self.form_delete()
+            elif ch == curses.KEY_ENTER:
+                if form.editing:
+                    self.form_commit()
+                else:
+                    self.form_start_edit()
+            return True
+
+        if form.editing:
+            if ch == "\x1b":
+                form.editing = False
+                form.buffer = ""
+                form.cursor = 0
+                form.error = ""
+            elif ch in ("\n", "\r"):
+                self.form_commit()
+            elif ch == "\x13":
+                self.form_commit()
+                self.save_form()
+            elif ch in ("\x7f", "\b"):
+                self.form_backspace()
+            elif ch == "\x15":
+                form.buffer = ""
+                form.cursor = 0
+            elif ch == "\t":
+                self.form_commit()
+                self.form_move(1)
+            elif ch.isprintable():
+                form.buffer = (
+                    form.buffer[:form.cursor] + ch + form.buffer[form.cursor:]
+                )
+                form.cursor += 1
+            return True
+
+        if ch == "\x1b":
+            self.form_close()
+        elif ch == "\x13":
+            self.save_form()
+        elif ch == "\t":
+            self.form_move(1)
+        elif ch in ("\n", "\r"):
+            self.form_start_edit()
+        elif ch == "j":
+            self.form_move(1)
+        elif ch == "k":
+            self.form_move(-1)
+        elif ch == "h":
+            self.form_cycle(-1)
+        elif ch == "l":
+            self.form_cycle(1)
+        elif ch == "E":
+            self.form_raw_fallback()
+        return True
+
+    def edit_current_raw(self) -> None:
         entry = self.current()
         if not entry:
             self.message = "no entry selected"
@@ -888,7 +1321,7 @@ class TUI:
         self.reload(select_id=saved["id"])
         self.message = f"saved '{saved['lemma']}'"
 
-    def add_entry(self) -> None:
+    def add_entry_raw(self) -> None:
         lang = self.lang if self.lang in LANGS else "de"
         etype = self.type if self.type in TYPE_ORDER else "verb"
         template = {
@@ -1196,7 +1629,16 @@ class TUI:
         self.put(footer, 0, clip(help_text, max(1, position_x - 1)), help_attr)
         self.put(footer, position_x, position, dim)
 
-        if self.search_mode:
+        if self.form is not None:
+            self.draw_form()
+
+        if self.form is not None and self.form.editing and self._form_cursor:
+            try:
+                curses.curs_set(1)
+                screen.move(*self._form_cursor)
+            except Exception:  # noqa: BLE001
+                pass
+        elif self.search_mode:
             try:
                 curses.curs_set(1)
                 screen.move(1, min(width - 2, 3 + disp_width(self.query)))
@@ -1438,6 +1880,90 @@ class TUI:
                 if bar_y + index < y + height - 1:
                     self.put(bar_y + index, x + width - 2, "█", self.attr("accent"))
 
+    # form overlay
+
+    def form_display(self, key: str, value: str, kind: str) -> str:
+        if key == "lang":
+            return value.upper()
+        if key == "type":
+            return TYPE_LABEL.get(value, value)
+        return value
+
+    def draw_form(self) -> None:
+        import curses
+
+        form = self.form
+        self._form_cursor = None
+        if not form:
+            return
+
+        height, width = self.stdscr.getmaxyx()
+        box_w = min(84, max(44, width - 6))
+        box_h = min(len(FORM_FIELDS) + 6, max(10, height - 4))
+        y = max(0, (height - box_h) // 2)
+        x = max(0, (width - box_w) // 2)
+
+        label = "EDIT" if form.mode == "edit" else "NEW"
+        meta = f"{form.values['lang'].upper()} {TYPE_SHORT.get(form.values['type'], form.values['type'])}"
+        title = f"{label} · {meta}"
+        if form.extra_meanings:
+            plural = "s" if form.extra_meanings != 1 else ""
+            title += f" · +{form.extra_meanings} meaning{plural} kept"
+
+        self.box(y, x, box_h, box_w, title=title, attr=self.attr("accent"))
+        rows_h = max(1, box_h - 3)
+        label_w = min(18, max(12, box_w // 4))
+        label_x = x + 2
+        value_x = label_x + label_w + 1
+        value_w = max(4, x + box_w - 1 - value_x)
+
+        if form.index < form.scroll:
+            form.scroll = form.index
+        if form.index >= form.scroll + rows_h:
+            form.scroll = form.index - rows_h + 1
+        form.scroll = max(0, min(form.scroll, max(0, len(FORM_FIELDS) - rows_h)))
+
+        for row in range(rows_h):
+            index = form.scroll + row
+            if index >= len(FORM_FIELDS):
+                break
+            key, field_label, kind, _hint = FORM_FIELDS[index]
+            selected = index == form.index
+            editing = selected and form.editing
+            row_y = y + 1 + row
+
+            raw_value = form.buffer if editing else form.values.get(key, "")
+            display = self.form_display(key, raw_value, kind)
+            if not display:
+                display = "—"
+            marker = "› " if selected else "  "
+            label_text = pad(marker + field_label, label_w)
+
+            if selected:
+                line = pad(" " + label_text + " " + display, box_w - 2)
+                self.put(row_y, x + 1, line, self.sel_attr())
+                if editing:
+                    visible, cursor = window_text(display, form.cursor, value_w)
+                    self.put(row_y, value_x, pad(visible, value_w), self.sel_attr())
+                    self._form_cursor = (row_y, min(value_x + cursor, x + box_w - 2))
+            else:
+                self.put(row_y, label_x, label_text, self.attr("dim"))
+                self.put(row_y, value_x, clip(display, value_w), self.attr("fg"))
+
+        if form.editing:
+            hint = "Enter commit · Esc cancel field · Ctrl-S save"
+            hint_attr = self.attr("dim")
+        elif form.error:
+            hint = form.error
+            hint_attr = self.attr("orange", curses.A_BOLD)
+        else:
+            field_hint = FORM_FIELDS[form.index][3]
+            hint = "Tab move · Enter edit · Ctrl-S save · Esc cancel · E raw JSON"
+            if field_hint:
+                hint = f"{field_hint} · {hint}"
+            hint_attr = self.attr("dim")
+        self.put(y + box_h - 2, x + 1, pad(" " + hint, box_w - 2), hint_attr)
+
     # help
     def help_overlay(self) -> None:
         import curses
@@ -1462,7 +1988,8 @@ class TUI:
             ("c", "copy word + translation"),
             ("r", "random entry"),
             ("p", "full-width detail panel"),
-            ("e / a", "edit / add entry in $EDITOR"),
+            ("e / a", "edit / add entry (form)"),
+            ("E", "edit the raw JSON in $EDITOR"),
             ("d d", "delete entry (twice)"),
             ("?", "this help"),
             ("q", "quit"),
@@ -1498,6 +2025,8 @@ class TUI:
         self.message = ""
         if self.pending_delete and not (isinstance(ch, str) and ch == "d"):
             self.pending_delete = None
+        if self.form is not None:
+            return self.handle_form(ch)
 
         if isinstance(ch, int):
             if ch == curses.KEY_RESIZE:
@@ -1601,9 +2130,11 @@ class TUI:
         elif ch == "K":
             self.detail_scroll = max(0, self.detail_scroll - 1)
         elif ch == "e":
-            self.edit_current()
+            self.open_form("edit")
         elif ch == "a":
-            self.add_entry()
+            self.open_form("add")
+        elif ch == "E":
+            self.edit_current_raw()
         elif ch == "d":
             self.delete_current()
         elif ch == "?":
@@ -1627,6 +2158,17 @@ class TUI:
         def _inner(screen):
             self.stdscr = screen
             self.setup_colors()
+            if os.name != "nt":
+                try:
+                    import termios
+
+                    attrs = termios.tcgetattr(sys.stdin.fileno())
+                    attrs[0] &= ~(termios.IXON | termios.IXOFF)
+                    termios.tcsetattr(
+                        sys.stdin.fileno(), termios.TCSANOW, attrs
+                    )
+                except Exception:  # noqa: BLE001
+                    pass
             try:
                 curses.curs_set(0)
             except Exception:  # noqa: BLE001

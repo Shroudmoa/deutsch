@@ -28,7 +28,8 @@ python3 app.py --check             # Daten validieren
 Tasten im TUI: `j/k` bewegen · `/` suchen · `l` Sprache · `t` Typ ·
 `s` Study-Modus · `space` aufdecken · `f` Favorit · `F` nur Favoriten ·
 `c` kopieren · `r` zufällig · `p` Detail groß · `J/K` Detail scrollen ·
-`e` bearbeiten · `a` hinzufügen · `d d` löschen · `?` Hilfe · `q` beenden.
+`e` bearbeiten · `a` hinzufügen · `E` rohes JSON · `d d` löschen ·
+`?` Hilfe · `q` beenden.
 
 Datenformat und neue Einträge: **[`data/SCHEMA.md`](data/SCHEMA.md)**.
 Die alten Redewendungen wurden mit `tools/import_redewendungen.py` nach
@@ -92,15 +93,24 @@ Korrekturen und Ergänzungen sind willkommen.
 
 ## Verwalten & Details
 
-- `e` — aktuellen Eintrag in `$EDITOR` bearbeiten (`$VISUAL` hat Vorrang)
-- `a` — neuen Eintrag in `$EDITOR` anlegen
+- `e` — aktuellen Eintrag im Formular bearbeiten
+- `a` — neuen Eintrag im Formular anlegen
+- `E` — denselben Eintrag als rohes JSON in `$EDITOR` öffnen (`$VISUAL` hat Vorrang)
 - `d` `d` — aktuellen Eintrag löschen (zweimal `d`, wie in Vim)
 - `p` — Detail-Panel auf die volle Breite schalten
 - `J` / `K` — Detailansicht zeilenweise scrollen
 - `PgUp` / `PgDn` — Detailansicht seitenweise scrollen
 
+Im Formular: `Tab` / `Shift-Tab` wechselt das Feld, `Enter` bearbeitet es,
+`Ctrl-S` speichert, `Esc` verwirft. Listen werden mit Komma getrennt
+(`to give, to hand`), Beispiele mit `|`. Sprache und Typ lassen sich mit
+`←` / `→` umschalten; ein Wechsel verschiebt den Eintrag automatisch in die
+richtige Datei.
+
 Verben zeigen im Detail auch ihre Formen (Präsens, Präteritum, Perfekt …),
 Redewendungen ihre Bedeutung, Beispiele, Synonyme und Herkunft. Änderungen
 werden direkt in die passende Datei unter `data/<sprache>/<typ>.json`
 geschrieben; neue Einträge landen je nach `lang`/`type` in der richtigen Datei.
+Zusätzliche Bedeutungen und Felder wie `forms`, `etymology` oder `related`
+bleiben beim Formular-Speichern erhalten.
 
