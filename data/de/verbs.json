@@ -1,6 +1,788 @@
 {
   "entries": [
     {
+      "id": "de-verb-abgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to hand in",
+        "to submit",
+        "to hand over"
+      ],
+      "synonyms": [
+        "überreichen",
+        "aushändigen",
+        "übergeben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas jemandem überreichen oder aushändigen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas nicht mehr behalten, sondern weggeben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Äußerung oder Reaktion äußern.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine bestimmte Leistung oder ein bestimmtes Ergebnis erbringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-abnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for abnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-angeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "angeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to boast",
+        "to state",
+        "to specify"
+      ],
+      "synonyms": [
+        "prahlen",
+        "protzen",
+        "sich wichtig machen"
+      ],
+      "antonyms": [
+        "schweigen"
+      ],
+      "meanings": [
+        {
+          "definition": "Mit seinen Fähigkeiten, seinem Besitz oder seinen Erfolgen prahlen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Informationen nennen oder mitteilen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine bestimmte Richtung, einen Wert oder eine Größe festlegen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-annehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "annehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for annehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-aufgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to give up",
+        "to quit",
+        "to abandon"
+      ],
+      "synonyms": [
+        "kapitulieren",
+        "resignieren",
+        "abbrechen"
+      ],
+      "antonyms": [
+        "beibehalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Mit einer Tätigkeit aufhören, weil man nicht weitermachen möchte oder kann.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Aufgabe oder Hausaufgabe erteilen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Ein Paket oder einen Brief zur Beförderung abgeben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-aufnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for aufnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-ausgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to spend",
+        "to pay",
+        "to emit"
+      ],
+      "synonyms": [
+        "bezahlen",
+        "investieren",
+        "verbrauchen"
+      ],
+      "antonyms": [
+        "sparen"
+      ],
+      "meanings": [
+        {
+          "definition": "Geld für etwas bezahlen oder verwenden.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas verteilen oder herausgeben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemandem etwas spendieren.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-begeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "begeben",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "to go",
+        "to proceed",
+        "to conduct oneself"
+      ],
+      "synonyms": [
+        "sich bewegen",
+        "sich aufmachen"
+      ],
+      "antonyms": [
+        "bleiben"
+      ],
+      "meanings": [
+        {
+          "definition": "Sich an einen bestimmten Ort bewegen (sich begeben).",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich in eine bestimmte Situation bringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-benehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "benehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for benehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-bieten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "bieten",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to offer",
+        "to provide"
+      ],
+      "synonyms": [
+        "spenden",
+        "beitragen"
+      ],
+      "synonyms_en": [
+        "to donate",
+        "to contribute"
+      ],
+      "antonyms": [
+        "entzügen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas anbieten",
+          "definition_en": "to offer something",
+          "examples": [
+            "Er bietet mir an, mitzufahren."
+          ],
+          "examples_en": [
+            "He offers me a ride."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "vorhanden sein",
+          "definition_en": "to be available",
+          "examples": [
+            "Das Angebot steht zur Verfügung."
+          ],
+          "examples_en": [
+            "The offer is available."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "bietet",
+        "Präteritum": "bot",
+        "Perfekt": "hat angeboten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-dazugeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "dazugeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to add",
+        "include"
+      ],
+      "synonyms": [
+        "hinzufügen",
+        "beifügen"
+      ],
+      "antonyms": [
+        "entfernen"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas zusätzlich hinzufügen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas zusätzlich zu einer Sache beitragen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-denken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "denken",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to think"
+      ],
+      "synonyms": [
+        "überlegen",
+        "nachdenken",
+        "glauben"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gedanken haben",
+          "definition_en": "to have thoughts",
+          "examples": [
+            "Ich denke oft an dich."
+          ],
+          "examples_en": [
+            "I often think of you."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "glauben oder annehmen",
+          "definition_en": "to believe or assume",
+          "examples": [
+            "Ich denke, das ist richtig."
+          ],
+          "examples_en": [
+            "I think that is correct."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "denkt",
+        "Präteritum": "dachte",
+        "Perfekt": "hat gedacht"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-durchnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "durchnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for durchnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-eingeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "eingeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to input",
+        "to enter"
+      ],
+      "synonyms": [
+        "eintippen",
+        "eintragen"
+      ],
+      "antonyms": [
+        "löschen"
+      ],
+      "meanings": [
+        {
+          "definition": "Informationen in einen Computer oder ein Gerät eintragen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Ein Medikament oder eine Substanz jemandem verabreichen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-einnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "einnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for einnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-entnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "entnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for entnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-ergeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ergeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to result",
+        "to yield",
+        "to submit"
+      ],
+      "synonyms": [
+        "resultieren",
+        "herauskommen",
+        "folgen"
+      ],
+      "antonyms": [
+        "verweigern"
+      ],
+      "meanings": [
+        {
+          "definition": "Ein bestimmtes Ergebnis haben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich einer Person oder einer Macht unterwerfen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich aus etwas entwickeln oder als Folge entstehen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-festnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "festnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for festnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-verb-geben",
       "lang": "de",
       "type": "verb",
@@ -63,6 +845,556 @@
       "source": "seed"
     },
     {
+      "id": "de-verb-gehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "gehen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to go",
+        "to walk"
+      ],
+      "synonyms": [
+        "laufen",
+        "schreiten"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "kommen",
+        "bleiben"
+      ],
+      "meanings": [
+        {
+          "definition": "sich zu Fuß fortbewegen",
+          "definition_en": "to move on foot",
+          "examples": [
+            "Ich gehe nach Hause."
+          ],
+          "examples_en": [
+            "I am going home."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "funktionieren oder laufen",
+          "definition_en": "to work or function",
+          "examples": [
+            "Der Fernseher geht nicht."
+          ],
+          "examples_en": [
+            "The TV is not working."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "geht",
+        "Präteritum": "ging",
+        "Perfekt": "ist gegangen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-halten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "halten",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to hold",
+        "to keep"
+      ],
+      "synonyms": [
+        "festhalten",
+        "bewahren"
+      ],
+      "synonyms_en": [
+        "to keep",
+        "to preserve"
+      ],
+      "antonyms": [
+        "geben",
+        "lassen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas in der Hand halten oder festhalten",
+          "definition_en": "to hold something in hand or keep it",
+          "examples": [
+            "Ich halte den Schlüssel."
+          ],
+          "examples_en": [
+            "I hold the key."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "eine Meinung oder Position vertreten",
+          "definition_en": "to hold an opinion or position",
+          "examples": [
+            "Ich halte von dieser Idee nichts."
+          ],
+          "examples_en": [
+            "I don't hold with this idea."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "hält",
+        "Präteritum": "hielt",
+        "Perfekt": "hat gehalten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-herausgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "herausgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to hand out",
+        "to hand over",
+        "to reveal"
+      ],
+      "synonyms": [
+        "aushändigen",
+        "zurückgeben",
+        "übergeben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas zurückgeben oder aushändigen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Ein Buch, eine Zeitschrift oder ein Werk veröffentlichen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Geld oder Wechselgeld aushändigen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-herausnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "herausnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for herausnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-hergeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "hergeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to give out",
+        "to yield",
+        "to produce"
+      ],
+      "synonyms": [
+        "abgeben",
+        "überlassen",
+        "herausgeben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas abgeben oder weggeben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas ermöglichen oder hervorbringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-hingeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "hingeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to give oneself up",
+        "submit"
+      ],
+      "synonyms": [
+        "aufgeben",
+        "sich ergeben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Sich vollständig einer Tätigkeit, einem Gefühl oder einer Sache widmen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich einer Emotion oder einem Vergnügen überlassen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-hinnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "hinnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for hinnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-laufen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "laufen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to run",
+        "to walk"
+      ],
+      "synonyms": [
+        "rennen",
+        "gehen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "stehen"
+      ],
+      "meanings": [
+        {
+          "definition": "sich schnell zu Fuß bewegen",
+          "definition_en": "to move quickly on foot",
+          "examples": [
+            "Er läuft jeden Morgen fünf Kilometer."
+          ],
+          "examples_en": [
+            "He runs five kilometers every morning."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "in Betrieb sein",
+          "definition_en": "to be running or in progress",
+          "examples": [
+            "Das Projekt läuft gut."
+          ],
+          "examples_en": [
+            "The project is going well."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "läuft",
+        "Präteritum": "lief",
+        "Perfekt": "ist gelaufen"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-losgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "losgeben",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "to let go",
+        "to release"
+      ],
+      "synonyms": [
+        "freigeben",
+        "loslassen"
+      ],
+      "antonyms": [
+        "festhalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas freigeben oder jemanden loslassen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Mit etwas beginnen, insbesondere mit einer Bewegung oder Tätigkeit.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-mitgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "mitgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to give along",
+        "to hand over"
+      ],
+      "synonyms": [
+        "mitreichen",
+        "mit auf den Weg geben"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Jemandem etwas für unterwegs geben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemandem einen Rat oder eine wichtige Botschaft vermitteln.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-mitnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "mitnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for mitnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-nachgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "nachgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to give in",
+        "to concede"
+      ],
+      "synonyms": [
+        "einlenken",
+        "sich fügen"
+      ],
+      "antonyms": [
+        "beharren"
+      ],
+      "meanings": [
+        {
+          "definition": "Einer Forderung oder einem Druckzustimmen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Unter Druck schwächer werden oder sich verformen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-verb-nehmen",
       "lang": "de",
       "type": "verb",
@@ -123,46 +1455,91 @@
       "source": "seed"
     },
     {
-      "id": "de-verb-gehen",
+      "id": "de-verb-preisgeben",
       "lang": "de",
       "type": "verb",
-      "lemma": "gehen",
+      "lemma": "preisgeben",
       "pos": "Verb",
-      "level": "A1",
-      "frequency": "sehr häufig",
+      "level": "A2",
+      "frequency": "häufig",
       "translations": [
-        "to go",
-        "to walk"
+        "to betray",
+        "to disclose"
       ],
       "synonyms": [
-        "laufen",
-        "schreiten"
+        "verraten",
+        "offenbaren"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Geheime oder vertrauliche Informationen verraten.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemanden oder etwas einer Gefahr aussetzen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-prufen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "prüfen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to check",
+        "to examine"
+      ],
+      "synonyms": [
+        "überprüfen",
+        "kontrollieren",
+        "testen"
       ],
       "synonyms_en": [],
       "antonyms": [
-        "kommen",
-        "bleiben"
+        "ignorieren"
       ],
       "meanings": [
         {
-          "definition": "sich zu Fuß fortbewegen",
-          "definition_en": "to move on foot",
+          "definition": "etwas kontrollieren",
+          "definition_en": "to check something",
           "examples": [
-            "Ich gehe nach Hause."
+            "Bitte prüfe die Angaben."
           ],
           "examples_en": [
-            "I am going home."
+            "Please check the details."
           ],
           "notes": ""
         },
         {
-          "definition": "funktionieren oder laufen",
-          "definition_en": "to work or function",
+          "definition": "jemanden testen",
+          "definition_en": "to test or examine someone",
           "examples": [
-            "Der Fernseher geht nicht."
+            "Der Lehrer prüft die Klasse."
           ],
           "examples_en": [
-            "The TV is not working."
+            "The teacher examines the class."
           ],
           "notes": ""
         }
@@ -171,121 +1548,14 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Präsens": "geht",
-        "Präteritum": "ging",
-        "Perfekt": "ist gegangen"
+        "Präsens": "prüft",
+        "Präteritum": "prüfte",
+        "Perfekt": "hat geprüft"
       },
-      "related": [],
-      "notes": "",
-      "source": "seed"
-    },
-    {
-      "id": "de-verb-laufen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "laufen",
-      "pos": "Verb",
-      "level": "A1",
-      "frequency": "sehr häufig",
-      "translations": [
-        "to run",
-        "to walk"
+      "related": [
+        "die Prüfung",
+        "der Prüfer"
       ],
-      "synonyms": [
-        "rennen",
-        "gehen"
-      ],
-      "synonyms_en": [],
-      "antonyms": [
-        "stehen"
-      ],
-      "meanings": [
-        {
-          "definition": "sich schnell zu Fuß bewegen",
-          "definition_en": "to move quickly on foot",
-          "examples": [
-            "Er läuft jeden Morgen fünf Kilometer."
-          ],
-          "examples_en": [
-            "He runs five kilometers every morning."
-          ],
-          "notes": ""
-        },
-        {
-          "definition": "in Betrieb sein",
-          "definition_en": "to be running or in progress",
-          "examples": [
-            "Das Projekt läuft gut."
-          ],
-          "examples_en": [
-            "The project is going well."
-          ],
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "origin": "",
-      "etymology": "",
-      "forms": {
-        "Präsens": "läuft",
-        "Präteritum": "lief",
-        "Perfekt": "ist gelaufen"
-      },
-      "related": [],
-      "notes": "",
-      "source": "seed"
-    },
-    {
-      "id": "de-verb-denken",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "denken",
-      "pos": "Verb",
-      "level": "A1",
-      "frequency": "sehr häufig",
-      "translations": [
-        "to think"
-      ],
-      "synonyms": [
-        "überlegen",
-        "nachdenken",
-        "glauben"
-      ],
-      "synonyms_en": [],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Gedanken haben",
-          "definition_en": "to have thoughts",
-          "examples": [
-            "Ich denke oft an dich."
-          ],
-          "examples_en": [
-            "I often think of you."
-          ],
-          "notes": ""
-        },
-        {
-          "definition": "glauben oder annehmen",
-          "definition_en": "to believe or assume",
-          "examples": [
-            "Ich denke, das ist richtig."
-          ],
-          "examples_en": [
-            "I think that is correct."
-          ],
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "origin": "",
-      "etymology": "",
-      "forms": {
-        "Präsens": "denkt",
-        "Präteritum": "dachte",
-        "Perfekt": "hat gedacht"
-      },
-      "related": [],
       "notes": "",
       "source": "seed"
     },
@@ -515,6 +1785,425 @@
       "source": "seed"
     },
     {
+      "id": "de-verb-treten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "treten",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to step",
+        "to tread"
+      ],
+      "synonyms": [
+        "steigen",
+        "auftreten"
+      ],
+      "synonyms_en": [
+        "to step",
+        "to ascend"
+      ],
+      "antonyms": [
+        "sitzen"
+      ],
+      "meanings": [
+        {
+          "definition": "mit dem Fuß treten",
+          "definition_en": "to step",
+          "examples": [
+            "Ich trete das Brett an."
+          ],
+          "examples_en": [
+            "I step on the board."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "auftreten, eine Rolle spielen",
+          "definition_en": "to appear, to play a role",
+          "examples": [
+            "Er trat als Dirigent auf."
+          ],
+          "examples_en": [
+            "He appeared as a conductor."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "tritt",
+        "Präteritum": "trat",
+        "Perfekt": "getreten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-ubernemen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ubernemen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "to surround",
+        "envelop"
+      ],
+      "synonyms": [
+        "einhüllen",
+        "umgeben"
+      ],
+      "antonyms": [
+        "absondern"
+      ],
+      "meanings": [
+        {
+          "definition": "Rundherum von etwas oder jemandem eingeschlossen sein.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemanden mit bestimmten Menschen oder Dingen umringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-umgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "umgeben",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "to surround",
+        "envelop"
+      ],
+      "synonyms": [
+        "einhüllen",
+        "umschließen"
+      ],
+      "antonyms": [
+        "absondern"
+      ],
+      "meanings": [
+        {
+          "definition": "Rundherum von etwas oder jemandem eingeschlossen sein.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemanden mit bestimmten Menschen oder Dingen umringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-unternehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "unternehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for unternehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-vergeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "vergeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to forgive",
+        "to grant"
+      ],
+      "synonyms": [
+        "verzeihen",
+        "nachsehen"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Jemandem einen Fehler verzeihen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas einer Person zuteilen oder zuweisen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Chance oder Möglichkeit ungenutzt lassen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-vernehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "vernehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for vernehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-vorgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "vorgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "häufig",
+      "translations": [
+        "to pretend",
+        "to claim"
+      ],
+      "synonyms": [
+        "behaupten",
+        "vortäuschen"
+      ],
+      "antonyms": [
+        "sein"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas behaupten, obwohl es möglicherweise nicht stimmt.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Regeln oder Bedingungen festlegen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-vornehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "vornehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for vornehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-wegnehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "wegnehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for wegnehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-weitergeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "weitergeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to pass on",
+        "to transmit"
+      ],
+      "synonyms": [
+        "weiterreichen",
+        "übermitteln"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas an eine andere Person weiterreichen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Informationen, Wissen oder Erfahrungen vermitteln.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-verb-wahlen",
       "lang": "de",
       "type": "verb",
@@ -634,64 +2323,197 @@
       "source": "seed"
     },
     {
-      "id": "de-verb-prufen",
+      "id": "de-verb-zugeben",
       "lang": "de",
       "type": "verb",
-      "lemma": "prüfen",
+      "lemma": "zugeben",
       "pos": "Verb",
-      "level": "A2",
+      "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "to check",
-        "to examine"
+        "to admit",
+        "to concede"
       ],
       "synonyms": [
-        "überprüfen",
-        "kontrollieren",
-        "testen"
+        "eingestehen",
+        "geständnis"
       ],
-      "synonyms_en": [],
       "antonyms": [
-        "ignorieren"
+        "beharren"
       ],
       "meanings": [
         {
-          "definition": "etwas kontrollieren",
-          "definition_en": "to check something",
-          "examples": [
-            "Bitte prüfe die Angaben."
-          ],
-          "examples_en": [
-            "Please check the details."
-          ],
+          "definition": "Einen Fehler oder eine Tatsache eingestehen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
           "notes": ""
         },
         {
-          "definition": "jemanden testen",
-          "definition_en": "to test or examine someone",
-          "examples": [
-            "Der Lehrer prüft die Klasse."
-          ],
-          "examples_en": [
-            "The teacher examines the class."
-          ],
+          "definition": "Eine zusätzliche Zutat zu etwas hinzufügen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
           "notes": ""
         }
       ],
-      "tags": [],
+      "tags": [
+        "wortfamilie"
+      ],
       "origin": "",
       "etymology": "",
-      "forms": {
-        "Präsens": "prüft",
-        "Präteritum": "prüfte",
-        "Perfekt": "hat geprüft"
-      },
-      "related": [
-        "die Prüfung",
-        "der Prüfer"
-      ],
+      "forms": {},
+      "related": [],
       "notes": "",
-      "source": "seed"
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-zurückgeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zurückgeben",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to return",
+        "to give back"
+      ],
+      "synonyms": [
+        "zurückreichen",
+        "rückerstatten"
+      ],
+      "antonyms": [
+        "behalten"
+      ],
+      "meanings": [
+        {
+          "definition": "Etwas an den ursprünglichen Besitzer zurückgeben.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Handlung oder ein Gefühl erwidern.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Etwas wiederherstellen oder zurückbringen.",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-zurücknehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zurücknehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for zurücknehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-zusammennehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zusammennehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for zusammennehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-übernehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übernehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Definition for übernehmen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
     }
   ]
 }

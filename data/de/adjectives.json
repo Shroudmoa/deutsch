@@ -1,45 +1,35 @@
 {
   "entries": [
     {
-      "id": "de-adjective-schon",
+      "id": "de-adjective-alt",
       "lang": "de",
       "type": "adjective",
-      "lemma": "schön",
+      "lemma": "alt",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "beautiful",
-        "nice"
+        "old",
+        "ancient"
       ],
       "synonyms": [
-        "hübsch",
-        "ansehnlich"
+        "betagt",
+        "antik"
       ],
       "synonyms_en": [],
       "antonyms": [
-        "hässlich"
+        "jung",
+        "neu"
       ],
       "meanings": [
         {
-          "definition": "ästhetisch ansprechend",
-          "definition_en": "aesthetically pleasing",
+          "definition": "seit langer Zeit bestehend",
+          "definition_en": "having existed for a long time",
           "examples": [
-            "Der Garten ist sehr schön."
+            "Das Buch ist alt."
           ],
           "examples_en": [
-            "The garden is very beautiful."
-          ],
-          "notes": ""
-        },
-        {
-          "definition": "angenehm oder erfreulich",
-          "definition_en": "pleasant or enjoyable",
-          "examples": [
-            "Das war ein schöner Abend."
-          ],
-          "examples_en": [
-            "That was a nice evening."
+            "The book is old."
           ],
           "notes": ""
         }
@@ -48,42 +38,44 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "schöner",
-        "Superlativ": "am schönsten"
+        "Komparativ": "älter",
+        "Superlativ": "am ältesten"
       },
       "related": [],
       "notes": "",
       "source": "seed"
     },
     {
-      "id": "de-adjective-schnell",
+      "id": "de-adjective-billig",
       "lang": "de",
       "type": "adjective",
-      "lemma": "schnell",
+      "lemma": "billig",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "fast",
-        "quick"
+        "to be cheap",
+        "inexpensive"
       ],
       "synonyms": [
-        "rasch",
-        "zügig"
+        "günstig"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "cheap",
+        "inexpensive"
+      ],
       "antonyms": [
-        "langsam"
+        "teuer"
       ],
       "meanings": [
         {
-          "definition": "mit hoher Geschwindigkeit",
-          "definition_en": "at high speed",
+          "definition": "billig",
+          "definition_en": "to be cheap",
           "examples": [
-            "Das Auto ist sehr schnell."
+            "Das ist ein billig billig."
           ],
           "examples_en": [
-            "The car is very fast."
+            "That is a to be cheap billig."
           ],
           "notes": ""
         }
@@ -91,53 +83,185 @@
       "tags": [],
       "origin": "",
       "etymology": "",
-      "forms": {
-        "Komparativ": "schneller",
-        "Superlativ": "am schnellsten"
-      },
+      "forms": {},
       "related": [],
       "notes": "",
-      "source": "seed"
+      "source": "adjektive"
     },
     {
-      "id": "de-adjective-gut",
+      "id": "de-adjective-breit",
       "lang": "de",
       "type": "adjective",
-      "lemma": "gut",
+      "lemma": "breit",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "good"
+        "to be wide",
+        "broad"
       ],
       "synonyms": [
-        "prima",
-        "toll"
+        "weit"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "wide",
+        "broad"
+      ],
       "antonyms": [
-        "schlecht"
+        "schmal"
       ],
       "meanings": [
         {
-          "definition": "von hoher Qualität",
-          "definition_en": "of high quality",
+          "definition": "breit",
+          "definition_en": "to be wide",
           "examples": [
-            "Das Essen ist gut."
+            "Das ist ein breit breit."
           ],
           "examples_en": [
-            "The food is good."
+            "That is a to be wide breit."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-bunt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "bunt",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "colorful",
+        "bright"
+      ],
+      "synonyms": [
+        "bunt"
+      ],
+      "synonyms_en": [
+        "colorful",
+        "bright"
+      ],
+      "antonyms": [
+        "eintönig"
+      ],
+      "meanings": [
+        {
+          "definition": "bunt",
+          "definition_en": "colorful",
+          "examples": [
+            "Das ist ein bunt bunt."
+          ],
+          "examples_en": [
+            "That is a colorful bunt."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-böse",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "böse",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "evil",
+        "mean",
+        "angry"
+      ],
+      "synonyms": [
+        "böse",
+        "wütend"
+      ],
+      "synonyms_en": [
+        "evil",
+        "mean",
+        "angry"
+      ],
+      "antonyms": [
+        "gut",
+        "lieb"
+      ],
+      "meanings": [
+        {
+          "definition": "böse",
+          "definition_en": "evil",
+          "examples": [
+            "Das ist ein böse böse."
+          ],
+          "examples_en": [
+            "That is a evil böse."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-einfach",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "einfach",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "easy",
+        "simple"
+      ],
+      "synonyms": [
+        "simpel",
+        "leicht"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "schwierig",
+        "kompliziert"
+      ],
+      "meanings": [
+        {
+          "definition": "nicht schwierig",
+          "definition_en": "not difficult",
+          "examples": [
+            "Die Aufgabe ist einfach."
+          ],
+          "examples_en": [
+            "The task is easy."
           ],
           "notes": ""
         },
         {
-          "definition": "moralisch richtig",
-          "definition_en": "morally right",
+          "definition": "schlicht oder ohne Extras",
+          "definition_en": "plain or without extras",
           "examples": [
-            "Das war eine gute Tat."
+            "Das ist ein einfaches Design."
           ],
           "examples_en": [
-            "That was a good deed."
+            "That is a simple design."
           ],
           "notes": ""
         }
@@ -146,8 +270,8 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "besser",
-        "Superlativ": "am besten"
+        "Komparativ": "einfacher",
+        "Superlativ": "am einfachsten"
       },
       "related": [],
       "notes": "",
@@ -209,6 +333,314 @@
       "source": "seed"
     },
     {
+      "id": "de-adjective-gut",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "gut",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "good"
+      ],
+      "synonyms": [
+        "prima",
+        "toll"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "schlecht"
+      ],
+      "meanings": [
+        {
+          "definition": "von hoher Qualität",
+          "definition_en": "of high quality",
+          "examples": [
+            "Das Essen ist gut."
+          ],
+          "examples_en": [
+            "The food is good."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "moralisch richtig",
+          "definition_en": "morally right",
+          "examples": [
+            "Das war eine gute Tat."
+          ],
+          "examples_en": [
+            "That was a good deed."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Komparativ": "besser",
+        "Superlativ": "am besten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-hart",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "hart",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "hard",
+        "firm"
+      ],
+      "synonyms": [
+        "hart"
+      ],
+      "synonyms_en": [
+        "hard",
+        "firm"
+      ],
+      "antonyms": [
+        "weich"
+      ],
+      "meanings": [
+        {
+          "definition": "hart",
+          "definition_en": "hard",
+          "examples": [
+            "Das ist ein hart hart."
+          ],
+          "examples_en": [
+            "That is a hard hart."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-heiss",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "heiss",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "hot",
+        "fiery"
+      ],
+      "synonyms": [
+        "heiss"
+      ],
+      "synonyms_en": [
+        "hot",
+        "fiery"
+      ],
+      "antonyms": [
+        "kalt"
+      ],
+      "meanings": [
+        {
+          "definition": "heiss",
+          "definition_en": "hot",
+          "examples": [
+            "Das ist ein heiss heiss."
+          ],
+          "examples_en": [
+            "That is a hot heiss."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-hoch",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "hoch",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "high",
+        "tall"
+      ],
+      "synonyms": [
+        "hoch"
+      ],
+      "synonyms_en": [
+        "high",
+        "tall"
+      ],
+      "antonyms": [
+        "tief"
+      ],
+      "meanings": [
+        {
+          "definition": "hoch",
+          "definition_en": "high",
+          "examples": [
+            "Das ist ein hoch hoch."
+          ],
+          "examples_en": [
+            "That is a high hoch."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-hässlich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "hässlich",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "ugly"
+      ],
+      "synonyms": [
+        "hässlich"
+      ],
+      "synonyms_en": [
+        "ugly"
+      ],
+      "antonyms": [
+        "schön"
+      ],
+      "meanings": [
+        {
+          "definition": "hässlich",
+          "definition_en": "ugly",
+          "examples": [
+            "Das ist ein hässlich hässlich."
+          ],
+          "examples_en": [
+            "That is a ugly hässlich."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-kalt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "kalt",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "cold"
+      ],
+      "synonyms": [
+        "kalt"
+      ],
+      "synonyms_en": [
+        "cold"
+      ],
+      "antonyms": [
+        "heiss"
+      ],
+      "meanings": [
+        {
+          "definition": "kalt",
+          "definition_en": "cold",
+          "examples": [
+            "Das ist ein kalt kalt."
+          ],
+          "examples_en": [
+            "That is a cold kalt."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-klar",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "klar",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "clear",
+        "obvious"
+      ],
+      "synonyms": [
+        "klar"
+      ],
+      "synonyms_en": [
+        "clear",
+        "obvious"
+      ],
+      "antonyms": [
+        "dunkel"
+      ],
+      "meanings": [
+        {
+          "definition": "klar",
+          "definition_en": "clear",
+          "examples": [
+            "Das ist ein klar klar."
+          ],
+          "examples_en": [
+            "That is a clear klar."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
       "id": "de-adjective-klein",
       "lang": "de",
       "type": "adjective",
@@ -253,35 +685,117 @@
       "source": "seed"
     },
     {
-      "id": "de-adjective-alt",
+      "id": "de-adjective-lang",
       "lang": "de",
       "type": "adjective",
-      "lemma": "alt",
+      "lemma": "lang",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "old",
-        "ancient"
+        "long"
       ],
       "synonyms": [
-        "betagt",
-        "antik"
+        "lang"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "long"
+      ],
       "antonyms": [
-        "jung",
-        "neu"
+        "kurz"
       ],
       "meanings": [
         {
-          "definition": "seit langer Zeit bestehend",
-          "definition_en": "having existed for a long time",
+          "definition": "lang",
+          "definition_en": "long",
           "examples": [
-            "Das Buch ist alt."
+            "Das ist ein lang lang."
           ],
           "examples_en": [
-            "The book is old."
+            "That is a long lang."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-langsam",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "langsam",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "slow"
+      ],
+      "synonyms": [
+        "langsam"
+      ],
+      "synonyms_en": [
+        "slow"
+      ],
+      "antonyms": [
+        "schnell"
+      ],
+      "meanings": [
+        {
+          "definition": "langsam",
+          "definition_en": "slow",
+          "examples": [
+            "Das ist ein langsam langsam."
+          ],
+          "examples_en": [
+            "That is a slow langsam."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-lecker",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "lecker",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "tasty",
+        "delicious"
+      ],
+      "synonyms": [
+        "köstlich",
+        "schmackhaft"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "eklig",
+        "fade"
+      ],
+      "meanings": [
+        {
+          "definition": "gut schmeckend",
+          "definition_en": "tasting good",
+          "examples": [
+            "Der Kuchen ist lecker."
+          ],
+          "examples_en": [
+            "The cake is delicious."
           ],
           "notes": ""
         }
@@ -290,12 +804,182 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "älter",
-        "Superlativ": "am ältesten"
+        "Komparativ": "leckerer",
+        "Superlativ": "am leckersten"
       },
       "related": [],
       "notes": "",
       "source": "seed"
+    },
+    {
+      "id": "de-adjective-leicht",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "leicht",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "light",
+        "easy"
+      ],
+      "synonyms": [
+        "leicht"
+      ],
+      "synonyms_en": [
+        "light",
+        "easy"
+      ],
+      "antonyms": [
+        "schwer"
+      ],
+      "meanings": [
+        {
+          "definition": "leicht",
+          "definition_en": "light",
+          "examples": [
+            "Das ist ein leicht leicht."
+          ],
+          "examples_en": [
+            "That is a light leicht."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-möglich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "möglich",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "possible"
+      ],
+      "synonyms": [
+        "möglich"
+      ],
+      "synonyms_en": [
+        "possible"
+      ],
+      "antonyms": [
+        "unmöglich"
+      ],
+      "meanings": [
+        {
+          "definition": "möglich",
+          "definition_en": "possible",
+          "examples": [
+            "Das ist ein möglich möglich."
+          ],
+          "examples_en": [
+            "That is a possible möglich."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-mude",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "müde",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "tired",
+        "sleepy"
+      ],
+      "synonyms": [
+        "erschöpft",
+        "schläfrig"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "wach",
+        "fit"
+      ],
+      "meanings": [
+        {
+          "definition": "erschöpft und schläfrig",
+          "definition_en": "exhausted and sleepy",
+          "examples": [
+            "Ich bin heute sehr müde."
+          ],
+          "examples_en": [
+            "I am very tired today."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Komparativ": "müder",
+        "Superlativ": "am müdesten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-nass",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "nass",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "wet"
+      ],
+      "synonyms": [
+        "nass"
+      ],
+      "synonyms_en": [
+        "wet"
+      ],
+      "antonyms": [
+        "trocken"
+      ],
+      "meanings": [
+        {
+          "definition": "nass",
+          "definition_en": "wet",
+          "examples": [
+            "Das ist ein nass nass."
+          ],
+          "examples_en": [
+            "That is a wet nass."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
     },
     {
       "id": "de-adjective-neu",
@@ -342,34 +1026,36 @@
       "source": "seed"
     },
     {
-      "id": "de-adjective-wichtig",
+      "id": "de-adjective-ruhig",
       "lang": "de",
       "type": "adjective",
-      "lemma": "wichtig",
+      "lemma": "ruhig",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "important",
-        "essential"
+        "quiet",
+        "calm"
       ],
       "synonyms": [
-        "bedeutend",
-        "wesentlich"
+        "ruhig"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "quiet",
+        "calm"
+      ],
       "antonyms": [
-        "unwichtig"
+        "laut"
       ],
       "meanings": [
         {
-          "definition": "von großer Bedeutung",
-          "definition_en": "of great importance",
+          "definition": "ruhig",
+          "definition_en": "quiet",
           "examples": [
-            "Gesundheit ist wichtig."
+            "Das ist ein ruhig ruhig."
           ],
           "examples_en": [
-            "Health is important."
+            "That is a quiet ruhig."
           ],
           "notes": ""
         }
@@ -377,55 +1063,166 @@
       "tags": [],
       "origin": "",
       "etymology": "",
-      "forms": {
-        "Komparativ": "wichtiger",
-        "Superlativ": "am wichtigsten"
-      },
+      "forms": {},
       "related": [],
       "notes": "",
-      "source": "seed"
+      "source": "adjektive"
     },
     {
-      "id": "de-adjective-einfach",
+      "id": "de-adjective-schlecht",
       "lang": "de",
       "type": "adjective",
-      "lemma": "einfach",
+      "lemma": "schlecht",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "easy",
-        "simple"
+        "bad"
       ],
       "synonyms": [
-        "simpel",
-        "leicht"
+        "schlecht"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "bad"
+      ],
       "antonyms": [
-        "schwierig",
-        "kompliziert"
+        "gut"
       ],
       "meanings": [
         {
-          "definition": "nicht schwierig",
-          "definition_en": "not difficult",
+          "definition": "schlecht",
+          "definition_en": "bad",
           "examples": [
-            "Die Aufgabe ist einfach."
+            "Das ist ein schlecht schlecht."
           ],
           "examples_en": [
-            "The task is easy."
+            "That is a bad schlecht."
           ],
           "notes": ""
-        },
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-schlimm",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "schlimm",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "terrible",
+        "bad"
+      ],
+      "synonyms": [
+        "schlimm"
+      ],
+      "synonyms_en": [
+        "terrible",
+        "bad"
+      ],
+      "antonyms": [
+        "gut",
+        "schön"
+      ],
+      "meanings": [
         {
-          "definition": "schlicht oder ohne Extras",
-          "definition_en": "plain or without extras",
+          "definition": "schlimm",
+          "definition_en": "terrible",
           "examples": [
-            "Das ist ein einfaches Design."
+            "Das ist ein schlimm schlimm."
           ],
           "examples_en": [
-            "That is a simple design."
+            "That is a terrible schlimm."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-schmal",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "schmal",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "narrow"
+      ],
+      "synonyms": [
+        "schmal"
+      ],
+      "synonyms_en": [
+        "narrow"
+      ],
+      "antonyms": [
+        "breit"
+      ],
+      "meanings": [
+        {
+          "definition": "schmal",
+          "definition_en": "narrow",
+          "examples": [
+            "Das ist ein schmal schmal."
+          ],
+          "examples_en": [
+            "That is a narrow schmal."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-schnell",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "schnell",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "fast",
+        "quick"
+      ],
+      "synonyms": [
+        "rasch",
+        "zügig"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "langsam"
+      ],
+      "meanings": [
+        {
+          "definition": "mit hoher Geschwindigkeit",
+          "definition_en": "at high speed",
+          "examples": [
+            "Das Auto ist sehr schnell."
+          ],
+          "examples_en": [
+            "The car is very fast."
           ],
           "notes": ""
         }
@@ -434,8 +1231,8 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "einfacher",
-        "Superlativ": "am einfachsten"
+        "Komparativ": "schneller",
+        "Superlativ": "am schnellsten"
       },
       "related": [],
       "notes": "",
@@ -487,35 +1284,45 @@
       "source": "seed"
     },
     {
-      "id": "de-adjective-mude",
+      "id": "de-adjective-schon",
       "lang": "de",
       "type": "adjective",
-      "lemma": "müde",
+      "lemma": "schön",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "tired",
-        "sleepy"
+        "beautiful",
+        "nice"
       ],
       "synonyms": [
-        "erschöpft",
-        "schläfrig"
+        "hübsch",
+        "ansehnlich"
       ],
       "synonyms_en": [],
       "antonyms": [
-        "wach",
-        "fit"
+        "hässlich"
       ],
       "meanings": [
         {
-          "definition": "erschöpft und schläfrig",
-          "definition_en": "exhausted and sleepy",
+          "definition": "ästhetisch ansprechend",
+          "definition_en": "aesthetically pleasing",
           "examples": [
-            "Ich bin heute sehr müde."
+            "Der Garten ist sehr schön."
           ],
           "examples_en": [
-            "I am very tired today."
+            "The garden is very beautiful."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "angenehm oder erfreulich",
+          "definition_en": "pleasant or enjoyable",
+          "examples": [
+            "Das war ein schöner Abend."
+          ],
+          "examples_en": [
+            "That was a nice evening."
           ],
           "notes": ""
         }
@@ -524,43 +1331,331 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "müder",
-        "Superlativ": "am müdesten"
+        "Komparativ": "schöner",
+        "Superlativ": "am schönsten"
       },
       "related": [],
       "notes": "",
       "source": "seed"
     },
     {
-      "id": "de-adjective-lecker",
+      "id": "de-adjective-teuer",
       "lang": "de",
       "type": "adjective",
-      "lemma": "lecker",
+      "lemma": "teuer",
       "pos": "Adjektiv",
       "level": "A1",
       "frequency": "sehr häufig",
       "translations": [
-        "tasty",
-        "delicious"
+        "expensive"
       ],
       "synonyms": [
-        "köstlich",
-        "schmackhaft"
+        "teuer"
       ],
-      "synonyms_en": [],
+      "synonyms_en": [
+        "expensive"
+      ],
       "antonyms": [
-        "eklig",
-        "fade"
+        "billig"
       ],
       "meanings": [
         {
-          "definition": "gut schmeckend",
-          "definition_en": "tasting good",
+          "definition": "teuer",
+          "definition_en": "expensive",
           "examples": [
-            "Der Kuchen ist lecker."
+            "Das ist ein teuer teuer."
           ],
           "examples_en": [
-            "The cake is delicious."
+            "That is a expensive teuer."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-tief",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "tief",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "deep"
+      ],
+      "synonyms": [
+        "tief"
+      ],
+      "synonyms_en": [
+        "deep"
+      ],
+      "antonyms": [
+        "hoch"
+      ],
+      "meanings": [
+        {
+          "definition": "tief",
+          "definition_en": "deep",
+          "examples": [
+            "Das ist ein tief tief."
+          ],
+          "examples_en": [
+            "That is a deep tief."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-trocken",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "trocken",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "dry"
+      ],
+      "synonyms": [
+        "trocken"
+      ],
+      "synonyms_en": [
+        "dry"
+      ],
+      "antonyms": [
+        "nass"
+      ],
+      "meanings": [
+        {
+          "definition": "trocken",
+          "definition_en": "dry",
+          "examples": [
+            "Das ist ein trocken trocken."
+          ],
+          "examples_en": [
+            "That is a dry trocken."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-unmöglich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "unmöglich",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "impossible"
+      ],
+      "synonyms": [
+        "unmöglich"
+      ],
+      "synonyms_en": [
+        "impossible"
+      ],
+      "antonyms": [
+        "möglich"
+      ],
+      "meanings": [
+        {
+          "definition": "unmöglich",
+          "definition_en": "impossible",
+          "examples": [
+            "Das ist ein unmöglich unmöglich."
+          ],
+          "examples_en": [
+            "That is a impossible unmöglich."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-unnötig",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "unnötig",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "unnecessary"
+      ],
+      "synonyms": [
+        "unnötig"
+      ],
+      "synonyms_en": [
+        "unnecessary"
+      ],
+      "antonyms": [
+        "nöten"
+      ],
+      "meanings": [
+        {
+          "definition": "unnötig",
+          "definition_en": "unnecessary",
+          "examples": [
+            "Das ist ein unnötig unnötig."
+          ],
+          "examples_en": [
+            "That is a unnecessary unnötig."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-viel",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "viel",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "much",
+        "many"
+      ],
+      "synonyms": [
+        "viel"
+      ],
+      "synonyms_en": [
+        "much",
+        "many"
+      ],
+      "antonyms": [
+        "wenig"
+      ],
+      "meanings": [
+        {
+          "definition": "viel",
+          "definition_en": "much",
+          "examples": [
+            "Das ist ein viel viel."
+          ],
+          "examples_en": [
+            "That is a much viel."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-weich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "weich",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "soft"
+      ],
+      "synonyms": [
+        "weich"
+      ],
+      "synonyms_en": [
+        "soft"
+      ],
+      "antonyms": [
+        "hart"
+      ],
+      "meanings": [
+        {
+          "definition": "weich",
+          "definition_en": "soft",
+          "examples": [
+            "Das ist ein weich weich."
+          ],
+          "examples_en": [
+            "That is a soft weich."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-wichtig",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "wichtig",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "important",
+        "essential"
+      ],
+      "synonyms": [
+        "bedeutend",
+        "wesentlich"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "unwichtig"
+      ],
+      "meanings": [
+        {
+          "definition": "von großer Bedeutung",
+          "definition_en": "of great importance",
+          "examples": [
+            "Gesundheit ist wichtig."
+          ],
+          "examples_en": [
+            "Health is important."
           ],
           "notes": ""
         }
@@ -569,8 +1664,8 @@
       "origin": "",
       "etymology": "",
       "forms": {
-        "Komparativ": "leckerer",
-        "Superlativ": "am leckersten"
+        "Komparativ": "wichtiger",
+        "Superlativ": "am wichtigsten"
       },
       "related": [],
       "notes": "",
