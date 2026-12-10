@@ -87,3 +87,14 @@ liegen, der neue Einstieg ist `app.py`.
 Die Sammlung ist als Lernmaterial entstanden und teilweise KI-unterstützt. Bedeutungen, Synonyme und Beispielsätze sind nicht geprüft und können Fehler enthalten. Für verbindliche Angaben ein Wörterbuch verwenden.
 
 Korrekturen und Ergänzungen sind willkommen.
+
+
+----
+todo
+showing the verb or the idoms in details as well -- 
+admin funktions like 
+e edit
+dd delete
+a to add
+if posiable 
+p to only show the detaill in a bigger way so everything gets shown better or we can use capital j and k to scroll on details
