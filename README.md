@@ -27,7 +27,8 @@ python3 app.py --check             # Daten validieren
 
 Tasten im TUI: `j/k` bewegen · `/` suchen · `l` Sprache · `t` Typ ·
 `s` Study-Modus · `space` aufdecken · `f` Favorit · `F` nur Favoriten ·
-`c` kopieren · `r` zufällig · `?` Hilfe · `q` beenden.
+`c` kopieren · `r` zufällig · `p` Detail groß · `J/K` Detail scrollen ·
+`e` bearbeiten · `a` hinzufügen · `d d` löschen · `?` Hilfe · `q` beenden.
 
 Datenformat und neue Einträge: **[`data/SCHEMA.md`](data/SCHEMA.md)**.
 Die alten Redewendungen wurden mit `tools/import_redewendungen.py` nach
@@ -89,12 +90,17 @@ Die Sammlung ist als Lernmaterial entstanden und teilweise KI-unterstützt. Bede
 Korrekturen und Ergänzungen sind willkommen.
 
 
-----
-todo
-showing the verb or the idoms in details as well -- 
-admin funktions like 
-e edit
-dd delete
-a to add
-if posiable 
-p to only show the detaill in a bigger way so everything gets shown better or we can use capital j and k to scroll on details
+## Verwalten & Details
+
+- `e` — aktuellen Eintrag in `$EDITOR` bearbeiten (`$VISUAL` hat Vorrang)
+- `a` — neuen Eintrag in `$EDITOR` anlegen
+- `d` `d` — aktuellen Eintrag löschen (zweimal `d`, wie in Vim)
+- `p` — Detail-Panel auf die volle Breite schalten
+- `J` / `K` — Detailansicht zeilenweise scrollen
+- `PgUp` / `PgDn` — Detailansicht seitenweise scrollen
+
+Verben zeigen im Detail auch ihre Formen (Präsens, Präteritum, Perfekt …),
+Redewendungen ihre Bedeutung, Beispiele, Synonyme und Herkunft. Änderungen
+werden direkt in die passende Datei unter `data/<sprache>/<typ>.json`
+geschrieben; neue Einträge landen je nach `lang`/`type` in der richtigen Datei.
+

@@ -22,8 +22,11 @@ import json
 import os
 import random
 import re
+import shlex
+import shutil
 import subprocess
 import sys
+import tempfile
 import unicodedata
 from collections import Counter
 from pathlib import Path
@@ -34,6 +37,14 @@ DEFAULT_DATA = ROOT / "data"
 
 TYPE_ORDER = ["verb", "adjective", "noun", "idiom", "phrase", "wiki"]
 LANGS = ["de", "en"]
+TYPE_FILE = {
+    "verb": "verbs.json",
+    "adjective": "adjectives.json",
+    "noun": "nouns.json",
+    "idiom": "idioms.json",
+    "phrase": "phrases.json",
+    "wiki": "wiktionary.json",
+}
 
 TYPE_LABEL = {
     "all": "alle",
@@ -182,6 +193,11 @@ _LANG_ALIASES = {
     "de": "de", "deutsch": "de", "german": "de",
     "en": "en", "englisch": "en", "english": "en",
 }
+_LEGACY_KEYS = (
+    "Redewendung", "Bedeutung", "Beispiel Sätze", "Herkunft",
+    "Synonyme Redewendungen", "Synonyme Verben",
+    "Wie oft wird diese verwendet",
+)
 
 
 def _as_list(value: object) -> list[str]:
@@ -271,7 +287,7 @@ def normalize_entry(raw: object) -> dict | None:
     }
 
     # legacy redewendungen shape
-    if raw.get("Bedeutung"):
+    if raw.get("Bedeutung") and not entry["meanings"]:
         entry["meanings"] = _as_meanings([{
             "definition": raw.get("Bedeutung"),
             "examples": raw.get("Beispiel Sätze"),
@@ -346,9 +362,43 @@ def load_entries(data_dir: Path) -> tuple[list[dict], list[str]]:
                 entry["id"] = f"{base}-{counter}"
                 problems.append(f"{path}: duplicate id {base!r} -> {entry['id']!r}")
             seen.add(entry["id"])
+            entry["_path"] = path
+            entry["_index"] = index
             entries.append(entry)
 
     return entries, problems
+
+
+# ---------------------------------------------------------------------------
+# writing data back (admin: add / edit / delete)
+# ---------------------------------------------------------------------------
+
+def target_path(data_dir: Path, lang: str, etype: str) -> Path:
+    return data_dir / lang / TYPE_FILE.get(etype, f"{etype}.json")
+
+
+def read_data_file(path: Path) -> tuple[dict | None, list, bool]:
+    """Return (wrapper, items, wrapped). Wrapper is kept for dict files."""
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, dict):
+        items = raw.get("entries")
+        if not isinstance(items, list):
+            raise ValueError("expected {'entries': [...]}")
+        return raw, items, True
+    if isinstance(raw, list):
+        return None, raw, False
+    raise ValueError("expected a list or {'entries': [...]}")
+
+
+def write_data_file(path: Path, wrapper: dict | None, items: list, wrapped: bool) -> None:
+    data: object = items
+    if wrapped:
+        data = dict(wrapper or {})
+        data["entries"] = items
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
 
 
 # ---------------------------------------------------------------------------
@@ -605,6 +655,7 @@ def do_check(data_dir: Path, entries: list[dict], problems: list[str]) -> int:
 class TUI:
     def __init__(self, entries: list[dict], args: argparse.Namespace):
         self.entries = entries
+        self.data_dir = Path(args.data_dir)
         self.lang = args.lang
         self.type = args.type_
         self.query = args.query or ""
@@ -613,6 +664,8 @@ class TUI:
         self.selected = 0
         self.list_scroll = 0
         self.detail_scroll = 0
+        self.detail_focus = False
+        self.pending_delete: str | None = None
         self.study = False
         self.reveal = False
         self.message = ""
@@ -703,9 +756,244 @@ class TUI:
             self.selected = random.randrange(len(self.filtered))
             self.detail_scroll = 0
 
+    # -- admin: add / edit / delete ----------------------------------------
+
+    def reload(self, select_id: str | None = None) -> None:
+        entries, problems = load_entries(self.data_dir)
+        self.entries = entries
+        self.pending_delete = None
+        self.recompute()
+        if select_id:
+            for index, entry in enumerate(self.filtered):
+                if entry["id"] == select_id:
+                    self.selected = index
+                    self.detail_scroll = 0
+                    break
+        if problems:
+            self.message = f"data warning: {problems[0]}"[:120]
+
+    def append_entry(self, path: Path, item: dict) -> None:
+        if path.exists():
+            wrapper, items, wrapped = read_data_file(path)
+        else:
+            wrapper, items, wrapped = {"entries": []}, [], True
+        items.append(item)
+        write_data_file(path, wrapper, items, wrapped)
+
+    def edit_json(self, payload: dict) -> dict | None:
+        """Open the entry in $EDITOR and parse it back."""
+        import curses
+
+        editor = os.environ.get("VISUAL") or os.environ.get("EDITOR")
+        if not editor:
+            for candidate in ("nano", "vi", "vim"):
+                if shutil.which(candidate):
+                    editor = candidate
+                    break
+        if not editor:
+            self.message = "no editor found — set $EDITOR"
+            return None
+
+        fd, name = tempfile.mkstemp(prefix="deutsch-", suffix=".json")
+        os.close(fd)
+        path = Path(name)
+        try:
+            path.write_text(
+                json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
+                encoding="utf-8",
+            )
+            before = path.read_text(encoding="utf-8")
+            suspended = False
+            try:
+                curses.def_prog_mode()
+                curses.endwin()
+                suspended = True
+                result = subprocess.run(
+                    [*shlex.split(editor), str(path)], check=False
+                )
+            except Exception as exc:  # noqa: BLE001
+                self.message = f"editor failed: {exc}"[:120]
+                return None
+            finally:
+                if suspended:
+                    try:
+                        curses.reset_prog_mode()
+                        self.stdscr.refresh()
+                    except Exception:  # noqa: BLE001
+                        pass
+
+            if result.returncode != 0:
+                self.message = f"editor exited {result.returncode} — not saved"
+                return None
+            text = path.read_text(encoding="utf-8")
+            if text == before:
+                self.message = "unchanged"
+                return None
+            try:
+                data = json.loads(text)
+            except Exception as exc:  # noqa: BLE001
+                self.message = f"invalid JSON — {exc}"[:120]
+                return None
+            if not isinstance(data, dict):
+                self.message = "entry must be a JSON object"
+                return None
+            return data
+        finally:
+            path.unlink(missing_ok=True)
+
+    def edit_current(self) -> None:
+        entry = self.current()
+        if not entry:
+            self.message = "no entry selected"
+            return
+        try:
+            wrapper, items, wrapped = read_data_file(entry["_path"])
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"cannot read {entry['_path'].name}: {exc}"[:120]
+            return
+
+        index = entry.get("_index", -1)
+        raw = items[index] if isinstance(index, int) and 0 <= index < len(items) else {}
+        if not isinstance(raw, dict):
+            raw = {}
+
+        edited = self.edit_json(public_entry(entry))
+        if edited is None:
+            return
+
+        merged = {**raw, **edited}
+        for key in _LEGACY_KEYS:
+            merged.pop(key, None)
+        merged = {k: v for k, v in merged.items() if not k.startswith("_")}
+        saved = normalize_entry(merged)
+        if saved is None:
+            self.message = "not saved — lemma, lang and type are required"
+            return
+        if not str(merged.get("id") or "").strip():
+            merged["id"] = saved["id"]
+
+        new_path = target_path(self.data_dir, saved["lang"], saved["type"])
+        try:
+            if new_path == entry["_path"]:
+                items[index] = merged
+                write_data_file(entry["_path"], wrapper, items, wrapped)
+            else:
+                items.pop(index)
+                write_data_file(entry["_path"], wrapper, items, wrapped)
+                self.append_entry(new_path, merged)
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"save failed: {exc}"[:120]
+            return
+
+        self.reload(select_id=saved["id"])
+        self.message = f"saved '{saved['lemma']}'"
+
+    def add_entry(self) -> None:
+        lang = self.lang if self.lang in LANGS else "de"
+        etype = self.type if self.type in TYPE_ORDER else "verb"
+        template = {
+            "id": "",
+            "lang": lang,
+            "type": etype,
+            "lemma": "",
+            "pos": "",
+            "level": "",
+            "frequency": "",
+            "translations": [],
+            "synonyms": [],
+            "synonyms_en": [],
+            "antonyms": [],
+            "meanings": [{
+                "definition": "",
+                "definition_en": "",
+                "examples": [],
+                "examples_en": [],
+                "notes": "",
+            }],
+            "tags": [],
+            "origin": "",
+            "etymology": "",
+            "forms": {},
+            "related": [],
+            "notes": "",
+            "source": "user",
+        }
+
+        edited = self.edit_json(template)
+        if edited is None:
+            return
+        saved = normalize_entry(edited)
+        if saved is None:
+            self.message = "not saved — lemma, lang and type are required"
+            return
+
+        entry_id = str(edited.get("id") or "").strip() or saved["id"]
+        taken = {entry["id"] for entry in self.entries}
+        base_id = entry_id
+        suffix = 2
+        while entry_id in taken:
+            entry_id = f"{base_id}-{suffix}"
+            suffix += 1
+        edited["id"] = entry_id
+        saved = normalize_entry(edited)
+        if saved is None:
+            self.message = "not saved — invalid entry"
+            return
+
+        path = target_path(self.data_dir, saved["lang"], saved["type"])
+        try:
+            self.append_entry(path, edited)
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"save failed: {exc}"[:120]
+            return
+
+        self.reload(select_id=entry_id)
+        self.message = f"added '{saved['lemma']}'"
+
+    def delete_current(self) -> None:
+        entry = self.current()
+        if not entry:
+            self.message = "no entry selected"
+            return
+        if self.pending_delete != entry["id"]:
+            self.pending_delete = entry["id"]
+            self.message = f"press d again to delete '{entry['lemma']}'"
+            return
+
+        self.pending_delete = None
+        try:
+            wrapper, items, wrapped = read_data_file(entry["_path"])
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"cannot read {entry['_path'].name}: {exc}"[:120]
+            return
+        index = entry.get("_index", -1)
+        if not isinstance(index, int) or not 0 <= index < len(items):
+            self.message = "delete failed — entry moved, try again"
+            return
+
+        items.pop(index)
+        try:
+            write_data_file(entry["_path"], wrapper, items, wrapped)
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"delete failed: {exc}"[:120]
+            return
+
+        if entry["id"] in self.favorites:
+            self.favorites.discard(entry["id"])
+            state = load_state()
+            state["favorites"] = self.favorites
+            save_state(state)
+        self.reload()
+        self.message = f"deleted '{entry['lemma']}'"
+
     # -- rendering helpers --------------------------------------------------
 
     def attr(self, name: str, extra: int = 0) -> int:
+        if name == "title":
+            import curses
+
+            extra |= curses.A_BOLD
+            name = "accent"
         return self.pairs.get(name, 0) | extra
 
     def sel_attr(self) -> int:
@@ -869,7 +1157,9 @@ class TUI:
         footer = height - 1
         body_height = footer - top
 
-        if width >= 104:
+        if self.detail_focus:
+            self.draw_detail(top, 0, body_height, width)
+        elif width >= 104:
             left_w = 22
             list_w = max(36, int((width - left_w) * 0.42))
             detail_w = width - left_w - list_w
@@ -894,12 +1184,12 @@ class TUI:
             help_text = self.message
             help_attr = self.attr("orange", curses.A_BOLD)
         else:
-            if width >= 96:
-                help_text = "j/k move  / search  l lang  t type  s study  space reveal  f fav  r random  ? help  q quit"
-            elif width >= 78:
-                help_text = "j/k  /  l lang  t type  s study  f fav  ? help  q quit"
+            if width >= 110:
+                help_text = "j/k move  / search  l lang  t type  s study  f fav  p detail  e edit  a add  d d del  ? help  q quit"
+            elif width >= 88:
+                help_text = "j/k  /  l lang  t type  s study  p detail  e edit  a add  ? help  q quit"
             else:
-                help_text = "j/k  /  l  t  s  f  ?  q"
+                help_text = "j/k  /  l  t  s  p  e  a  ?  q"
             help_attr = dim
         position = f"{self.selected + 1 if self.filtered else 0}/{len(self.filtered)}"
         position_x = max(0, width - disp_width(position) - 1)
@@ -1032,6 +1322,9 @@ class TUI:
         hidden = self.study and not self.reveal
         lines: list[tuple[str, str]] = []
 
+        lines.append((entry["lemma"], "title"))
+        lines.append(("", "text"))
+
         meta = [TYPE_LABEL.get(entry["type"], entry["type"]).upper()]
         if entry["pos"]:
             meta.append(entry["pos"])
@@ -1099,7 +1392,7 @@ class TUI:
         if entry["related"]:
             lines.append(("Verwandt: " + ", ".join(entry["related"]), "dim"))
 
-        if len(lines) == 2:
+        if not entry["meanings"]:
             lines.append(("no definition yet", "dim"))
         return lines
 
@@ -1150,7 +1443,7 @@ class TUI:
         import curses
 
         height, width = self.stdscr.getmaxyx()
-        box_h = min(21, height - 4)
+        box_h = min(24, height - 4)
         box_w = min(62, width - 4)
         y = max(0, (height - box_h) // 2)
         x = max(0, (width - box_w) // 2)
@@ -1158,16 +1451,19 @@ class TUI:
         rows = [
             ("j / k  ↑ ↓", "move selection"),
             ("g / G", "top / bottom"),
-            ("PgUp / PgDn", "scroll detail"),
+            ("J / K", "scroll detail one line"),
+            ("PgUp / PgDn", "scroll detail one page"),
             ("/", "search (Esc clears, Enter keeps)"),
             ("l", "language: DE → EN → BOTH"),
             ("t", "type: all → verbs → adjectives → …"),
             ("s", "study mode (hide translations)"),
             ("space", "reveal in study mode"),
-            ("f", "toggle favorite"),
-            ("F", "favorites only"),
+            ("f / F", "favorite / favorites only"),
             ("c", "copy word + translation"),
             ("r", "random entry"),
+            ("p", "full-width detail panel"),
+            ("e / a", "edit / add entry in $EDITOR"),
+            ("d d", "delete entry (twice)"),
             ("?", "this help"),
             ("q", "quit"),
         ]
@@ -1187,7 +1483,7 @@ class TUI:
                 return
             if ch == curses.KEY_RESIZE:
                 height, width = self.stdscr.getmaxyx()
-                box_h = min(21, height - 4)
+                box_h = min(24, height - 4)
                 box_w = min(62, width - 4)
                 y = max(0, (height - box_h) // 2)
                 x = max(0, (width - box_w) // 2)
@@ -1200,6 +1496,8 @@ class TUI:
         import curses
 
         self.message = ""
+        if self.pending_delete and not (isinstance(ch, str) and ch == "d"):
+            self.pending_delete = None
 
         if isinstance(ch, int):
             if ch == curses.KEY_RESIZE:
@@ -1294,6 +1592,20 @@ class TUI:
             self.copy_current()
         elif ch == "r":
             self.random_entry()
+        elif ch == "p":
+            self.detail_focus = not self.detail_focus
+            self.detail_scroll = 0
+            self.message = "detail panel: full width" if self.detail_focus else "detail panel: normal"
+        elif ch == "J":
+            self.detail_scroll += 1
+        elif ch == "K":
+            self.detail_scroll = max(0, self.detail_scroll - 1)
+        elif ch == "e":
+            self.edit_current()
+        elif ch == "a":
+            self.add_entry()
+        elif ch == "d":
+            self.delete_current()
         elif ch == "?":
             self.help_overlay()
         return True
