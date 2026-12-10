@@ -46,6 +46,102 @@
       "source": "seed"
     },
     {
+      "id": "de-adjective-angestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "angestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "In einem festen Arbeitsverhältnis stehend",
+          "definition_en": "",
+          "examples": [
+            "ein angestellter Arzt"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-adjective-ausgestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "ausgestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Öffentlich sichtbar präsentiert oder offiziell ausgefertigt",
+          "definition_en": "",
+          "examples": [
+            "die ausgestellten Bilder, ein frisch ausgestellter Pass"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-adjective-bestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "bestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Geordert oder angefordert",
+          "definition_en": "",
+          "examples": [
+            "die bestellte Ware"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-adjective-billig",
       "lang": "de",
       "type": "adjective",
@@ -276,6 +372,70 @@
       "related": [],
       "notes": "",
       "source": "seed"
+    },
+    {
+      "id": "de-adjective-entstellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "entstellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Durch Verletzung oder Verfälschung unkenntlich oder hässlich gemacht",
+          "definition_en": "",
+          "examples": [
+            "ein entstelltes Gesicht, eine entstellte Wahrheit"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-adjective-gestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "gestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Künstlich, unnatürlich oder nicht echt wirkend",
+          "definition_en": "",
+          "examples": [
+            "ein gestelltes Lächeln, eine gestellte Szene"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
     },
     {
       "id": "de-adjective-gross",
@@ -1339,6 +1499,38 @@
       "source": "seed"
     },
     {
+      "id": "de-adjective-stellig",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "stellig",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "(Meist in Zusammensetzungen) Eine bestimmte Anzahl von Ziffern habend",
+          "definition_en": "",
+          "examples": [
+            "eine dreistellige Zahl, einstellig"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-adjective-teuer",
       "lang": "de",
       "type": "adjective",
@@ -1462,6 +1654,38 @@
       "source": "adjektive"
     },
     {
+      "id": "de-adjective-umgestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "umgestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Neu angeordnet oder an neue Bedingungen angepasst",
+          "definition_en": "",
+          "examples": [
+            "die umgestellte Ernährung"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-adjective-unmöglich",
       "lang": "de",
       "type": "adjective",
@@ -1544,6 +1768,38 @@
       "source": "adjektive"
     },
     {
+      "id": "de-adjective-verstellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "verstellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Absichtlich verändert oder unaufrichtig",
+          "definition_en": "",
+          "examples": [
+            "mit verstellter Stimme sprechen"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-adjective-viel",
       "lang": "de",
       "type": "adjective",
@@ -1585,6 +1841,38 @@
       "related": [],
       "notes": "",
       "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-vorgestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "vorgestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "In der Fantasie existierend oder bereits präsentiert",
+          "definition_en": "",
+          "examples": [
+            "eine nur vorgestellte Gefahr"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
     },
     {
       "id": "de-adjective-weich",
@@ -1670,6 +1958,38 @@
       "related": [],
       "notes": "",
       "source": "seed"
+    },
+    {
+      "id": "de-adjective-zugestellt",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "zugestellt",
+      "pos": "Adjektiv",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ausgeliefert oder durch Gegenstände blockiert",
+          "definition_en": "",
+          "examples": [
+            "ein zugestellter Brief, ein völlig zugestellter Keller"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
     }
   ]
 }
