@@ -15048,6 +15048,2906 @@
       "related": [],
       "notes": "",
       "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-verb-anlesen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "anlesen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-anliegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "anliegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-anlugen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "anlügen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-anmessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "anmessen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbacken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbacken",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbehalten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbehalten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbeissen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbeißen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbekommen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbekommen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbersten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbersten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbiegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbiegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbieten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbieten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbinden",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbinden",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufblasen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufblasen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbleiben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbleiben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbraten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbraten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbrechen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbrechen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbrennen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbrennen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufbringen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufbringen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufdringen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufdringen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufeinanderbeissen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufeinanderbeißen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufeinanderliegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufeinanderliegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufessen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffahren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffahren",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffallen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffallen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffangen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffangen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffinden",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffinden",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufflechten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufflechten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffliegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffliegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auffressen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auffressen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufgehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufgiessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgießen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufgleiten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgleiten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufglimmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufglimmen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufgraben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgraben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgreifen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufhaben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufhaben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufhauen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufhauen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufheben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufheben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufhelfen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufhelfen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufkleiben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufkleiben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufklieben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufklieben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufklingen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufklingen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufkommen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufkommen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufkreischen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufkreischen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufladen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufladen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auflassen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auflassen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auflesen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auflesen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufliegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufliegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufrechtbleiben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufrechtbleiben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufrechterhalten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufrechterhalten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufschreien",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufschreien",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufstehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufstehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufwartsfahren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufwärtsfahren",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aufwartsgehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufwärtsgehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbacken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbacken",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbedingen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbedingen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbeissen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbeißen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbekommen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbekommen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbiegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbiegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbieten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbieten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbinden",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbinden",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbitten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbitten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausblasen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausblasen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbleiben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbleiben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbleichen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbleichen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbraten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbraten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbrechen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbrechen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbrennen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbrennen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausbringen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausbringen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausdenken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausdenken",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausdreschen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausdreschen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderbekommen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderbekommen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderbersten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderbersten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderbiegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderbiegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-aneinanderbinden",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aneinanderbinden",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderbrechen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderbrechen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderbringen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderbringen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderfahren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderfahren",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderfallen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderfallen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinandergehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinandergehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auseinanderhalten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auseinanderhalten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-auserkiesen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auserkiesen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausessen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfahren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfahren",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfallen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfallen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfechten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfechten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfinden",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfinden",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfliegen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfliegen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfliessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfließen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfragen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfragen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfressen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfressen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausfrieren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausfrieren",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgaren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgären",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgebaren",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgebären",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgiessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgießen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgleichen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgleichen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgleiten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgleiten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgraben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgraben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-ausgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgreifen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe"
     }
   ]
 }
