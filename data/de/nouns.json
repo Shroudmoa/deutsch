@@ -11685,6 +11685,2906 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-der-aal",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aal",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aargau",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aargau",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abbau",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abbau",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abbruch",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abbruch",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abend",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abend",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abenteuerspielplatz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abenteuerspielplatz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abenteurer",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abenteurer",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abfahrer",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abfahrer",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abfall",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abfall",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abflug",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abflug",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abfluss",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abfluss",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abgang",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abgang",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abgeordneter",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abgeordneter",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abgesang",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abgesang",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abgrund",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abgrund",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abiturient",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abiturient",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ableger",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ableger",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abnehmer",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abnehmer",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abonnent",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abonnent",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abruf",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abruf",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absatz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absatz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absatzmarkt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absatzmarkt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abscheu",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abscheu",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschiebestopp",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschiebestopp",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschied",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschied",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschiedsbrief",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschiedsbrief",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschlag",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschlag",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschluss",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschluss",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschlussbericht",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschlussbericht",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschnitt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschnitt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschuss",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschuss",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abschwung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abschwung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absender",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absender",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absolvent",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absolvent",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absprung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absprung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstand",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstand",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstecher",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstecher",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absteiger",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absteiger",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstellplatz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstellplatz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstieg",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstieg",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstiegskampf",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstiegskampf",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstiegskandidat",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstiegskandidat",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstiegsplatz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstiegsplatz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstract",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstract",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abstrich",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abstrich",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-absturz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Absturz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abteilungsleiter",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abteilungsleiter",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abtransport",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abtransport",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abwasserverband",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abwasserverband",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abwehrchef",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abwehrchef",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abwehrspieler",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abwehrspieler",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abweichler",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abweichler",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-abwurf",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Abwurf",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-achter",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Achter",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-achtundsechziger",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Achtundsechziger",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-achtungserfolg",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Achtungserfolg",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-acker",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Acker",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ackerbau",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ackerbau",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ackermann",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ackermann",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-actionfilm",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Actionfilm",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aderlass",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aderlass",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-adler",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Adler",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-administrator",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Administrator",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-admiral",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Admiral",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-adressat",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Adressat",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-advent",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Advent",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-adventskalender",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Adventskalender",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-advokat",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Advokat",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-affekt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Affekt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-affront",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Affront",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-afghane",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Afghane",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-afrikaner",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Afrikaner",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-after",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der After",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-agent",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Agent",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aggressor",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aggressor",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-agrarkommissar",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Agrarkommissar",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-agrarminister",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Agrarminister",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ahn",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ahn",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ahorn",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ahorn",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-airbag",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Airbag",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-airbus",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Airbus",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-ajatollah",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Ajatollah",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akademiker",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akademiker",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akkord",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akkord",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akku",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akku",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akrobat",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akrobat",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktenordner",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktenordner",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akteur",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akteur",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktienhandel",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktienhandel",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktienindex",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktienindex",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktienkurs",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktienkurs",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktienmarkt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktienmarkt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktientausch",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktientausch",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktionismus",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktionismus",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktionsplan",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktionsplan",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktionstag",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktionstag",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktivist",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktivist",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-aktuar",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Aktuar",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-der-akzent",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Akzent",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "allsafe-skeleton"
     }
   ]
 }

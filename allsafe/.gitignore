@@ -1,0 +1,9 @@
+# local secrets / runtime state
+keys.txt
+.env
+*.env
+progress/*.jsonl
+progress/*.json
+out/*.json
+out/*.tmp
+__pycache__/
