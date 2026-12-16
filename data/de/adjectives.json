@@ -68,14 +68,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-ausgestellt",
@@ -100,14 +102,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-bestellt",
@@ -132,14 +136,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-billig",
@@ -172,6 +178,53 @@
           ],
           "examples_en": [
             "That is a to be cheap billig."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
+      "id": "de-adjective-böse",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "böse",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "evil",
+        "mean",
+        "angry"
+      ],
+      "synonyms": [
+        "böse",
+        "wütend"
+      ],
+      "synonyms_en": [
+        "evil",
+        "mean",
+        "angry"
+      ],
+      "antonyms": [
+        "gut",
+        "lieb"
+      ],
+      "meanings": [
+        {
+          "definition": "böse",
+          "definition_en": "evil",
+          "examples": [
+            "Das ist ein böse böse."
+          ],
+          "examples_en": [
+            "That is a evil böse."
           ],
           "notes": ""
         }
@@ -271,53 +324,6 @@
       "source": "adjektive"
     },
     {
-      "id": "de-adjective-böse",
-      "lang": "de",
-      "type": "adjective",
-      "lemma": "böse",
-      "pos": "Adjektiv",
-      "level": "A1",
-      "frequency": "sehr häufig",
-      "translations": [
-        "evil",
-        "mean",
-        "angry"
-      ],
-      "synonyms": [
-        "böse",
-        "wütend"
-      ],
-      "synonyms_en": [
-        "evil",
-        "mean",
-        "angry"
-      ],
-      "antonyms": [
-        "gut",
-        "lieb"
-      ],
-      "meanings": [
-        {
-          "definition": "böse",
-          "definition_en": "evil",
-          "examples": [
-            "Das ist ein böse böse."
-          ],
-          "examples_en": [
-            "That is a evil böse."
-          ],
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "adjektive"
-    },
-    {
       "id": "de-adjective-einfach",
       "lang": "de",
       "type": "adjective",
@@ -396,14 +402,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-gestellt",
@@ -428,14 +436,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-gross",
@@ -590,6 +600,47 @@
       "source": "adjektive"
     },
     {
+      "id": "de-adjective-hässlich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "hässlich",
+      "pos": "Adjektiv",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "ugly"
+      ],
+      "synonyms": [
+        "hässlich"
+      ],
+      "synonyms_en": [
+        "ugly"
+      ],
+      "antonyms": [
+        "schön"
+      ],
+      "meanings": [
+        {
+          "definition": "hässlich",
+          "definition_en": "ugly",
+          "examples": [
+            "Das ist ein hässlich hässlich."
+          ],
+          "examples_en": [
+            "That is a ugly hässlich."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "adjektive"
+    },
+    {
       "id": "de-adjective-heiss",
       "lang": "de",
       "type": "adjective",
@@ -663,47 +714,6 @@
           ],
           "examples_en": [
             "That is a high hoch."
-          ],
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "adjektive"
-    },
-    {
-      "id": "de-adjective-hässlich",
-      "lang": "de",
-      "type": "adjective",
-      "lemma": "hässlich",
-      "pos": "Adjektiv",
-      "level": "A1",
-      "frequency": "sehr häufig",
-      "translations": [
-        "ugly"
-      ],
-      "synonyms": [
-        "hässlich"
-      ],
-      "synonyms_en": [
-        "ugly"
-      ],
-      "antonyms": [
-        "schön"
-      ],
-      "meanings": [
-        {
-          "definition": "hässlich",
-          "definition_en": "ugly",
-          "examples": [
-            "Das ist ein hässlich hässlich."
-          ],
-          "examples_en": [
-            "That is a ugly hässlich."
           ],
           "notes": ""
         }
@@ -1399,51 +1409,6 @@
       "source": "seed"
     },
     {
-      "id": "de-adjective-schwierig",
-      "lang": "de",
-      "type": "adjective",
-      "lemma": "schwierig",
-      "pos": "Adjektiv",
-      "level": "A2",
-      "frequency": "sehr häufig",
-      "translations": [
-        "difficult",
-        "hard"
-      ],
-      "synonyms": [
-        "kompliziert",
-        "anspruchsvoll"
-      ],
-      "synonyms_en": [],
-      "antonyms": [
-        "einfach",
-        "leicht"
-      ],
-      "meanings": [
-        {
-          "definition": "nicht leicht zu lösen",
-          "definition_en": "not easy to solve",
-          "examples": [
-            "Das Problem ist schwierig."
-          ],
-          "examples_en": [
-            "The problem is difficult."
-          ],
-          "notes": ""
-        }
-      ],
-      "tags": [],
-      "origin": "",
-      "etymology": "",
-      "forms": {
-        "Komparativ": "schwieriger",
-        "Superlativ": "am schwierigsten"
-      },
-      "related": [],
-      "notes": "",
-      "source": "seed"
-    },
-    {
       "id": "de-adjective-schon",
       "lang": "de",
       "type": "adjective",
@@ -1499,6 +1464,51 @@
       "source": "seed"
     },
     {
+      "id": "de-adjective-schwierig",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "schwierig",
+      "pos": "Adjektiv",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "difficult",
+        "hard"
+      ],
+      "synonyms": [
+        "kompliziert",
+        "anspruchsvoll"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "einfach",
+        "leicht"
+      ],
+      "meanings": [
+        {
+          "definition": "nicht leicht zu lösen",
+          "definition_en": "not easy to solve",
+          "examples": [
+            "Das Problem ist schwierig."
+          ],
+          "examples_en": [
+            "The problem is difficult."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Komparativ": "schwieriger",
+        "Superlativ": "am schwierigsten"
+      },
+      "related": [],
+      "notes": "",
+      "source": "seed"
+    },
+    {
       "id": "de-adjective-stellig",
       "lang": "de",
       "type": "adjective",
@@ -1521,14 +1531,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-teuer",
@@ -1676,14 +1688,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-unmöglich",
@@ -1790,14 +1804,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-viel",
@@ -1865,14 +1881,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-adjective-weich",
@@ -1982,14 +2000,16 @@
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "stellen"
       ],
       "origin": "",
       "etymology": "",
       "forms": {},
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     }
   ]
 }

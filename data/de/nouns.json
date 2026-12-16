@@ -1902,6 +1902,271 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-das-tretbecken",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Tretbecken",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Kneippbecken"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Becken für Wasseranwendungen, in dem man auf der Stelle tritt",
+          "definition_en": "",
+          "examples": [
+            "Sie ging durch das Tretbecken"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-tretboot",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Tretboot",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Pedalboot"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Boot, das mit Pedalen angetrieben wird",
+          "definition_en": "",
+          "examples": [
+            "Wir mieteten ein Tretboot"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-tretlager",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Tretlager",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Kurbelwellenlager"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Lager der Fahrradkurbel",
+          "definition_en": "",
+          "examples": [
+            "Das Tretlager muss ausgetauscht werden"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-tretrad",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Tretrad",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Pedalrad"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Rad, das durch Treten angetrieben wird",
+          "definition_en": "",
+          "examples": [
+            "Das alte Tretrad wurde restauriert"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-tretwerk",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Tretwerk",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Pedalmechanismus",
+        "Fußantrieb"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Mechanismus, der durch Treten betrieben wird",
+          "definition_en": "",
+          "examples": [
+            "Das Tretwerk der Maschine ist defekt"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-trittbrett",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Trittbrett",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Fußbrett",
+        "Auftrittsfläche"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine Fläche zum Draufsteigen",
+          "definition_en": "",
+          "examples": [
+            "Der Bus hat ein niedriges Trittbrett"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-uebertreffen",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Übertreffen",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Übersteigen",
+        "Überbieten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Das Übersteigen einer Leistung oder Erwartung.",
+          "definition_en": "",
+          "examples": [
+            "Das Übertreffen des Vorjahrsergebnisses war das Ziel der Firma."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-noun-das-unterhalten",
       "lang": "de",
       "type": "noun",
@@ -2018,6 +2283,74 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-das-wahlergebnis",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Wahlergebnis",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Resultat einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-das-wahllokal",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "das Wahllokal",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ort, an dem gewählt wird",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "das"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-das-wahlprogramm",
@@ -2352,41 +2685,6 @@
           ],
           "examples_en": [],
           "notes": "---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-das-uebertreffen",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "das Übertreffen",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Übersteigen",
-        "Überbieten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Das Übersteigen einer Leistung oder Erwartung.",
-          "definition_en": "",
-          "examples": [
-            "Das Übertreffen des Vorjahrsergebnisses war das Ziel der Firma."
-          ],
-          "examples_en": [],
-          "notes": ""
         }
       ],
       "tags": [
@@ -3288,6 +3586,45 @@
       "source": "seed"
     },
     {
+      "id": "de-noun-der-fusstritt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Fußtritt",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Tritt",
+        "Fußschlag"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Schlag mit dem Fuß",
+          "definition_en": "",
+          "examples": [
+            "Er gab dem Ball einen kräftigen Fußtritt"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-der-griff",
       "lang": "de",
       "type": "noun",
@@ -3562,6 +3899,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-der-herausgeber",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Herausgeber",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Person, die etwas veröffentlicht",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-der-lauf",
       "lang": "de",
       "type": "noun",
@@ -3644,56 +4015,6 @@
       "source": "verben"
     },
     {
-      "id": "de-noun-der-laufsteg",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "der Laufsteg",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Catwalk",
-        "Podest",
-        "Bühne",
-        "Verbindungsgang",
-        "Übergang",
-        "Steg",
-        "Brücke"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "ein erhöhter Laufsteg bei Modeschauen",
-          "definition_en": "",
-          "examples": [
-            "Die Models liefen über den Laufsteg in den neuesten Kreationen.",
-            "Ihr erster Auftritt auf dem Laufsteg war ein Meilenstein in ihrer Karriere."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Die erhöhte Plattform, auf der Models bei Modeschauen vorführen."
-        },
-        {
-          "definition": "ein Verbindungsweg in Industrie oder Natur",
-          "definition_en": "",
-          "examples": [
-            "Der Laufsteg über dem Maschinenraum ermöglicht Kontrollen."
-          ],
-          "examples_en": [],
-          "notes": "Weniger üblich. Eine erhöhte Verbindungsstrecke in Fabriken oder ein Weg für Tiere. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
       "id": "de-noun-der-laeufer-die-laeuferin",
       "lang": "de",
       "type": "noun",
@@ -3744,6 +4065,56 @@
           ],
           "examples_en": [],
           "notes": "Üblich. Ein langer, schmaler Teppich, der auf dem Flur oder einer Treppe ausgelegt wird. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-der-laufsteg",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Laufsteg",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Catwalk",
+        "Podest",
+        "Bühne",
+        "Verbindungsgang",
+        "Übergang",
+        "Steg",
+        "Brücke"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein erhöhter Laufsteg bei Modeschauen",
+          "definition_en": "",
+          "examples": [
+            "Die Models liefen über den Laufsteg in den neuesten Kreationen.",
+            "Ihr erster Auftritt auf dem Laufsteg war ein Meilenstein in ihrer Karriere."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Die erhöhte Plattform, auf der Models bei Modeschauen vorführen."
+        },
+        {
+          "definition": "ein Verbindungsweg in Industrie oder Natur",
+          "definition_en": "",
+          "examples": [
+            "Der Laufsteg über dem Maschinenraum ermöglicht Kontrollen."
+          ],
+          "examples_en": [],
+          "notes": "Weniger üblich. Eine erhöhte Verbindungsstrecke in Fabriken oder ein Weg für Tiere. ---"
         }
       ],
       "tags": [
@@ -4091,6 +4462,251 @@
           ],
           "examples_en": [],
           "notes": "---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-der-tretroller",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Tretroller",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Fußroller",
+        "Scooter"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Roller, der durch Abstoßen mit dem Fuß bewegt wird",
+          "definition_en": "",
+          "examples": [
+            "Das Kind fährt mit dem Tretroller"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-trittbrettfahrer",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Trittbrettfahrer",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Mitläufer",
+        "Nutznießer"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Person, die den Erfolg oder die Leistung anderer ausnutzt",
+          "definition_en": "",
+          "examples": [
+            "Er ist nur ein Trittbrettfahrer"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-trittfehler",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Trittfehler",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Fehltritt",
+        "Schrittfehler"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Fehler beim Auftreten oder bei einer Bewegung",
+          "definition_en": "",
+          "examples": [
+            "Der Läufer machte einen Trittfehler"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-trittstein",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Trittstein",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Steinstufe",
+        "Schrittstein"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ein Stein, auf den man beim Überqueren eines Weges oder Gewässers tritt",
+          "definition_en": "",
+          "examples": [
+            "Sie überquerte den Bach über Trittsteine"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-ueberlauf",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Überlauf",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Überfließen",
+        "Überquellen",
+        "das Auslaufen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "das Überlaufen einer Flüssigkeit",
+          "definition_en": "",
+          "examples": [
+            "Der Überlauf der Badewanne verhinderte, dass das Wasser die Wohnung flutete.",
+            "Das Reservoir hat einen Überlauf für Notfälle."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Das Hinausfließen von Flüssigkeit über den Rand eines Behälters. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-der-ueberzug",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Überzug",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Bezug",
+        "Hülle",
+        "Cover",
+        "Kissenbezug",
+        "Beschichtung",
+        "Schutzschicht",
+        "Glasur",
+        "Lackierung"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Kissenbezug oder Deckenbezug",
+          "definition_en": "",
+          "examples": [
+            "Der Überzug des Kissens wurde frisch gewaschen.",
+            "Das Sofa hat einen abnehmbaren Überzug zum Waschen."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Eine textile Hülle für ein Kissen, eine Decke oder ein Sofa."
+        },
+        {
+          "definition": "eine Schicht über einer Oberfläche",
+          "definition_en": "",
+          "examples": [
+            "Der Kuchen bekam einen Überzug aus weißer Schokolade.",
+            "Das Metall hat einen Überzug aus korrosionsschützendem Lack."
+          ],
+          "examples_en": [],
+          "notes": "(Technisch und kulinarisch) Eine dünne Schicht aus Schokolade, Lack oder einer anderen Substanz. ---"
         }
       ],
       "tags": [
@@ -4518,6 +5134,145 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-der-wahlberechtigte-die-wahlberechtigte",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlberechtigte / die Wahlberechtigte",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Person, die wählen darf",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-wahlbezirk",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlbezirk",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "organisatorischer Bereich einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-waehler-die-waehlerin",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wähler / die Wählerin",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Stimmberechtigter",
+        "Wahlberechtigter",
+        "Abstimmender"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine Person, die bei einer Wahl ihre Stimme abgibt.",
+          "definition_en": "",
+          "examples": [
+            "Die Wähler entscheiden über die Zusammensetzung des Parlaments.",
+            "Viele Wähler gingen zur Urne."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-der-wahlhelfer-die-wahlhelferin",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlhelfer / die Wahlhelferin",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Person, die bei der Durchführung einer Wahl hilft",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-der-wahlkampf",
       "lang": "de",
       "type": "noun",
@@ -4555,6 +5310,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-der-wahlkreis",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlkreis",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "geografisches Gebiet einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-der-wahlleiter-die-wahlleiterin",
       "lang": "de",
       "type": "noun",
@@ -4590,6 +5379,108 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-der-wahlsieg",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlsieg",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Erfolg bei einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-wahltermin",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahltermin",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "festgelegter Tag einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-der-wahlvorstand",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Wahlvorstand",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "zuständiges Gremium für die Durchführung einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "der"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-der-wahlzettel",
       "lang": "de",
       "type": "noun",
@@ -4605,24 +5496,26 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Ein Papier, auf dem man bei einer Wahl seine Stimme abgibt.",
+          "definition": "Stimmzettel",
           "definition_en": "",
-          "examples": [
-            "Bitte kreuzen Sie Ihre Entscheidung auf dem Wahlzettel an."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "wählen"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "der"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-noun-der-wegzug",
@@ -4650,43 +5543,6 @@
           ],
           "examples_en": [],
           "notes": "Üblich in Amts- und Pressesprache. Das Verlassen einer Region oder eines Ortes durch Auswanderer oder Umziehende. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-der-waehler-die-waehlerin",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "der Wähler / die Wählerin",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Stimmberechtigter",
-        "Wahlberechtigter",
-        "Abstimmender"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Eine Person, die bei einer Wahl ihre Stimme abgibt.",
-          "definition_en": "",
-          "examples": [
-            "Die Wähler entscheiden über die Zusammensetzung des Parlaments.",
-            "Viele Wähler gingen zur Urne."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
         }
       ],
       "tags": [
@@ -4804,6 +5660,60 @@
           ],
           "examples_en": [],
           "notes": "Üblich. Ein Luftstrom, der durch einen Raum oder eine Öffnung weht. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-der-zuegel",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Zügel",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Leine",
+        "Riemen",
+        "Kandare",
+        "Halfter",
+        "Kontrolle",
+        "Steuerung",
+        "Führung",
+        "Herrschaft",
+        "Macht"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "das Lederband zur Lenkung eines Pferdes",
+          "definition_en": "",
+          "examples": [
+            "Sie hielt die Zügel fest und lenkte das Pferd durch das Tor.",
+            "Dem Pferd wurden die Zügel locker gelassen, damit es grasen konnte."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Das Riemenwerk, mit dem ein Reiter oder Kutscher ein Pferd lenkt."
+        },
+        {
+          "definition": "die Kontrolle oder Führung (übertragen)",
+          "definition_en": "",
+          "examples": [
+            "Er hält die Zügel der Macht fest in der Hand.",
+            "Man muss ihr die Zügel lassen — sie weiß, was sie tut.",
+            "Die Regierung ließ die Zügel locker und ermöglichte mehr Freiheit."
+          ],
+          "examples_en": [],
+          "notes": "Üblich in der gehobenen Sprache und Politik. Die Kontrolle oder Macht über eine Situation, ein Land oder eine Person. ---"
         }
       ],
       "tags": [
@@ -4955,149 +5865,6 @@
       "source": "verben"
     },
     {
-      "id": "de-noun-der-zuegel",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "der Zügel",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Leine",
-        "Riemen",
-        "Kandare",
-        "Halfter",
-        "Kontrolle",
-        "Steuerung",
-        "Führung",
-        "Herrschaft",
-        "Macht"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "das Lederband zur Lenkung eines Pferdes",
-          "definition_en": "",
-          "examples": [
-            "Sie hielt die Zügel fest und lenkte das Pferd durch das Tor.",
-            "Dem Pferd wurden die Zügel locker gelassen, damit es grasen konnte."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Das Riemenwerk, mit dem ein Reiter oder Kutscher ein Pferd lenkt."
-        },
-        {
-          "definition": "die Kontrolle oder Führung (übertragen)",
-          "definition_en": "",
-          "examples": [
-            "Er hält die Zügel der Macht fest in der Hand.",
-            "Man muss ihr die Zügel lassen — sie weiß, was sie tut.",
-            "Die Regierung ließ die Zügel locker und ermöglichte mehr Freiheit."
-          ],
-          "examples_en": [],
-          "notes": "Üblich in der gehobenen Sprache und Politik. Die Kontrolle oder Macht über eine Situation, ein Land oder eine Person. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-der-ueberlauf",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "der Überlauf",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Überfließen",
-        "Überquellen",
-        "das Auslaufen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "das Überlaufen einer Flüssigkeit",
-          "definition_en": "",
-          "examples": [
-            "Der Überlauf der Badewanne verhinderte, dass das Wasser die Wohnung flutete.",
-            "Das Reservoir hat einen Überlauf für Notfälle."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Das Hinausfließen von Flüssigkeit über den Rand eines Behälters. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-der-ueberzug",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "der Überzug",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Bezug",
-        "Hülle",
-        "Cover",
-        "Kissenbezug",
-        "Beschichtung",
-        "Schutzschicht",
-        "Glasur",
-        "Lackierung"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Kissenbezug oder Deckenbezug",
-          "definition_en": "",
-          "examples": [
-            "Der Überzug des Kissens wurde frisch gewaschen.",
-            "Das Sofa hat einen abnehmbaren Überzug zum Waschen."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Eine textile Hülle für ein Kissen, eine Decke oder ein Sofa."
-        },
-        {
-          "definition": "eine Schicht über einer Oberfläche",
-          "definition_en": "",
-          "examples": [
-            "Der Kuchen bekam einen Überzug aus weißer Schokolade.",
-            "Das Metall hat einen Überzug aus korrosionsschützendem Lack."
-          ],
-          "examples_en": [],
-          "notes": "(Technisch und kulinarisch) Eine dünne Schicht aus Schokolade, Lack oder einer anderen Substanz. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
       "id": "de-noun-die-abgabe",
       "lang": "de",
       "type": "noun",
@@ -5169,6 +5936,74 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-abgabefrist",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Abgabefrist",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "letzter Termin zur Abgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-abgabepflicht",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Abgabepflicht",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verpflichtung zur Abgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-abnahme",
@@ -5321,6 +6156,40 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-altersangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Altersangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Angabe des Alters",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-angabe",
@@ -5625,6 +6494,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-aufgabenstellung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Aufgabenstellung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "die Formulierung einer Aufgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-aufnahme",
       "lang": "de",
       "type": "noun",
@@ -5744,6 +6647,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-auftragsvergabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Auftragsvergabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Zuteilung eines Auftrags",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-ausgabe",
       "lang": "de",
       "type": "noun",
@@ -5817,6 +6754,40 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-ausgabequelle",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Ausgabequelle",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Quelle einer Ausgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-auslese",
@@ -6055,6 +7026,142 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-datenangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Datenangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Information über Daten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-datenausgabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Datenausgabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ausgabe von Daten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-dateneingabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Dateneingabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eintragen von Daten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-dosisgabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Dosisgabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verabreichung einer Dosis",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-durchsuchung",
       "lang": "de",
       "type": "noun",
@@ -6156,6 +7263,74 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-eingabemaske",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Eingabemaske",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Formular zur Dateneingabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-eingabetaste",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Eingabetaste",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Taste zur Bestätigung einer Eingabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-eingebung",
       "lang": "de",
       "type": "noun",
@@ -6175,34 +7350,26 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Eine plötzlich auftauchende Idee oder Erkenntnis.",
+          "definition": "plötzliche Idee",
           "definition_en": "",
-          "examples": [
-            "Plötzlich hatte ich eine Eingebung.",
-            "Durch eine spontane Eingebung fand sie die Lösung."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
-        },
-        {
-          "definition": "Eine vermeintlich übernatürliche oder göttliche Inspiration.",
-          "definition_en": "",
-          "examples": [
-            "Er glaubte, diese Idee sei eine göttliche Eingebung gewesen."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Gehobene, religiöse oder philosophische Sprache."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-noun-die-einnahme",
@@ -6479,6 +7646,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-essensausgabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Essensausgabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verteilung von Essen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-expedition",
       "lang": "de",
       "type": "noun",
@@ -6591,6 +7792,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-falschangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Falschangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "falsche Information",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-festnahme",
       "lang": "de",
       "type": "noun",
@@ -6695,52 +7930,60 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Eine natürliche Fähigkeit oder Begabung.",
+          "definition": "Talent oder Geschenk",
           "definition_en": "",
-          "examples": [
-            "Sie hat eine besondere Gabe für Sprachen.",
-            "Er besitzt die Gabe, Menschen zu motivieren."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
-        },
-        {
-          "definition": "Ein Geschenk oder eine freiwillige Spende.",
-          "definition_en": "",
-          "examples": [
-            "Die Gabe wurde für einen guten Zweck verwendet."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Eher gehoben oder formell."
-        },
-        {
-          "definition": "Die Verabreichung eines Medikaments.",
-          "definition_en": "",
-          "examples": [
-            "Die einmalige Gabe des Medikaments war ausreichend."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Medizinisch."
-        },
-        {
-          "definition": "Eine bestimmte Menge eines Stoffes oder Medikaments.",
-          "definition_en": "",
-          "examples": [
-            "Die tägliche Gabe darf nicht überschritten werden."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Medizinisch."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-noun-die-geldausgabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Geldausgabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ausgabe von Geld",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-haltbarkeit",
@@ -7017,6 +8260,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-herausgeberin",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Herausgeberin",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "weibliche Person, die etwas herausgibt",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-hingabe",
       "lang": "de",
       "type": "noun",
@@ -7036,34 +8313,26 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Vollständige Begeisterung und Einsatz für eine Sache.",
+          "definition": "Leidenschaft und Einsatz",
           "definition_en": "",
-          "examples": [
-            "Sie arbeitet mit großer Hingabe.",
-            "Seine Hingabe zur Musik ist beeindruckend."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, eher gehoben."
-        },
-        {
-          "definition": "Das Sich-Überlassen an ein Gefühl oder eine Person.",
-          "definition_en": "",
-          "examples": [
-            "Er widmete sich der Kunst mit völliger Hingabe."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Gehobene Sprache."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-noun-die-hinnahme",
@@ -7141,6 +8410,40 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-kleiderausgabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Kleiderausgabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verteilung von Kleidung",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-laufbahn",
@@ -7286,6 +8589,108 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-leistungsangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Leistungsangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Information über eine Leistung",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-medikamentengabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Medikamentengabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verabreichung eines Medikaments",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-mengenangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Mengenangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Angabe einer Menge",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-mitnahme",
       "lang": "de",
       "type": "noun",
@@ -7403,6 +8808,108 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-namensangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Namensangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Nennung eines Namens",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-ortsangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Ortsangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Angabe eines Ortes",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-preisangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Preisangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Angabe eines Preises",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-preisgabe",
       "lang": "de",
       "type": "noun",
@@ -7423,33 +8930,60 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Das Verraten von geheimen Informationen.",
+          "definition": "Offenbarung oder Verrat",
           "definition_en": "",
-          "examples": [
-            "Die Preisgabe vertraulicher Informationen kann Konsequenzen haben."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, formell."
-        },
-        {
-          "definition": "Das Ausliefern an eine Gefahr oder einen schädlichen Einfluss.",
-          "definition_en": "",
-          "examples": [
-            "Die Preisgabe der Bevölkerung an große Gefahren muss verhindert werden."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Gehobene Sprache."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-noun-die-preisvergabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Preisvergabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verleihung eines Preises",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-qual-der-wahl",
@@ -7574,6 +9108,74 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-ruckgabebedingung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Rückgabebedingung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Bedingung für die Rückgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-ruckgabefrist",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Rückgabefrist",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Frist für eine Rückgabe",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-ruecknahme",
       "lang": "de",
       "type": "noun",
@@ -7612,6 +9214,40 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-selbstangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Selbstangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eigene Information über sich",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-sprache",
@@ -7654,6 +9290,40 @@
       "related": [],
       "notes": "",
       "source": "seed"
+    },
+    {
+      "id": "de-noun-die-stellenvergabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Stellenvergabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Zuteilung einer Stelle",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-stichwahl",
@@ -7874,6 +9544,350 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-tretmuhle",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Tretmühle",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Routine",
+        "Hamsterrad"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gleichförmige, anstrengende Arbeit ohne Fortschritt (übertragen)",
+          "definition_en": "",
+          "examples": [
+            "Er möchte aus der täglichen Tretmühle herauskommen"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-trittflache",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Trittfläche",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Standfläche",
+        "Auftrittsfläche"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Fläche, auf die man den Fuß stellt",
+          "definition_en": "",
+          "examples": [
+            "Die Trittfläche ist rutschfest"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-trittfrequenz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Trittfrequenz",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Pedalierfrequenz",
+        "Kadenz"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Anzahl der Pedalumdrehungen pro Minute beim Radfahren",
+          "definition_en": "",
+          "examples": [
+            "Seine Trittfrequenz liegt bei 90 Umdrehungen pro Minute"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-trittleiter",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Trittleiter",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Stehleiter",
+        "Klappleiter"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine kleine Leiter zum Hinaufsteigen",
+          "definition_en": "",
+          "examples": [
+            "Er holte die Trittleiter"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-trittspur",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Trittspur",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Fußspur",
+        "Fußabdruck"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Plural die Trittspuren",
+          "definition_en": "",
+          "examples": [
+            "Im Schnee waren Trittspuren zu sehen"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-trittstufe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Trittstufe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [
+        "Stufe",
+        "Einstiegshilfe"
+      ],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine Stufe zum Aufsteigen",
+          "definition_en": "",
+          "examples": [
+            "Die Trittstufe des Lkw ist beschädigt"
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "treten"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-uebergabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Übergabe",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Aushändigung",
+        "Überreichung",
+        "Weitergabe",
+        "Amtsübergabe",
+        "Übertragung",
+        "Staffelübergabe",
+        "Erbrechen",
+        "Vomitus"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Das Überreichen oder Aushändigen von etwas.",
+          "definition_en": "",
+          "examples": [
+            "Die Übergabe der Schlüssel findet morgen statt."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig."
+        },
+        {
+          "definition": "Die Übertragung einer Verantwortung oder Leitung.",
+          "definition_en": "",
+          "examples": [
+            "Die Übergabe der Geschäftsführung verlief problemlos."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Häufig."
+        },
+        {
+          "definition": "Das Erbrechen.",
+          "definition_en": "",
+          "examples": [
+            "Übelkeit und Übergabe können Symptome einer Erkrankung sein."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Medizinisch nicht korrekt im heutigen Sprachgebrauch. Richtig ist „Erbrechen“."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-die-uebernahme",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Übernahme",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Übernahme",
+        "Verantwortungsübernahme",
+        "Fortführung",
+        "Akquisition",
+        "Aufkauf",
+        "Kauf",
+        "Fusion"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "das Übernehmen einer Aufgabe oder Verantwortung",
+          "definition_en": "",
+          "examples": [
+            "Die Übernahme der Geschäftsführung erfolgte reibungslos.",
+            "Er bat einen Kollegen um die Übernahme seiner Aufgaben."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Man übernimmt eine Rolle, Pflicht oder Aufgabe von jemand anderem."
+        },
+        {
+          "definition": "das Aufkaufen eines Unternehmens",
+          "definition_en": "",
+          "examples": [
+            "Die feindliche Übernahme des Konkurrenten sorgte für Schlagzeilen.",
+            "Nach der Übernahme wurden viele Stellen abgebaut."
+          ],
+          "examples_en": [],
+          "notes": "Üblich in der Wirtschaft. Ein Unternehmen oder Investor erwirbt ein anderes Unternehmen. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-noun-die-untersuchung",
       "lang": "de",
       "type": "noun",
@@ -8001,6 +10015,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-vergabestelle",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Vergabestelle",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Stelle, die Aufträge verteilt",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-vernehmung",
       "lang": "de",
       "type": "noun",
@@ -8116,42 +10164,26 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Eine Regel oder ein Ziel, das eingehalten werden muss.",
+          "definition": "Richtlinie oder Anforderung",
           "definition_en": "",
-          "examples": [
-            "Wir müssen die Vorgaben des Unternehmens beachten."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
-        },
-        {
-          "definition": "Ein festgelegter Wert oder eine Bedingung.",
-          "definition_en": "",
-          "examples": [
-            "Die Vorgabe für die Bearbeitungszeit beträgt zwei Stunden."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
-        },
-        {
-          "definition": "Ein Vorsprung oder eine bestimmte Zeitvorgabe bei einem Wettbewerb.",
-          "definition_en": "",
-          "examples": [
-            "Der Läufer bekam eine Vorgabe von zehn Sekunden."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Fachsprachlich, besonders im Sport."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-noun-die-vorwahl",
@@ -8279,6 +10311,211 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-wahlalternative",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlalternative",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "andere mögliche Wahl oder Entscheidung",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlanalyse",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlanalyse",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Untersuchung eines Wahlergebnisses",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-waehlbarkeit",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wählbarkeit",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Kandidaturfähigkeit",
+        "Eignung zur Wahl"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Die Möglichkeit oder rechtliche Berechtigung, gewählt werden zu können.",
+          "definition_en": "",
+          "examples": [
+            "Die Wählbarkeit des Kandidaten wurde geprüft."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Selten, rechtlich und politisch."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-noun-die-wahlbenachrichtigung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlbenachrichtigung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Mitteilung über eine bevorstehende Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlberechtigung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlberechtigung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "rechtliche Befugnis, wählen zu dürfen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlbeteiligung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlbeteiligung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Anteil der Wahlberechtigten, die tatsächlich wählen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-wahlentscheidung",
       "lang": "de",
       "type": "noun",
@@ -8295,14 +10532,52 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Die Entscheidung, die ein Wähler bei einer Wahl trifft.",
+          "definition": "Entscheidung eines Wählers",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-noun-die-waehlerschaft",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wählerschaft",
+      "pos": "Nomen",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "Wählergruppe",
+        "Wahlberechtigte",
+        "Wählergemeinde"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gesamtheit aller Wähler einer Partei oder eines Wahlgebiets.",
           "definition_en": "",
           "examples": [
-            "Seine Wahlentscheidung steht bereits fest.",
-            "Viele Faktoren beeinflussen die Wahlentscheidung."
+            "Die Partei versucht, ihre Wählerschaft zu vergrößern.",
+            "Die Wählerschaft reagierte unterschiedlich auf die Entscheidung."
           ],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, besonders politisch."
+          "notes": "Übliche Verwendung: Häufig, politisch."
         }
       ],
       "tags": [
@@ -8314,6 +10589,40 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-noun-die-wahlfalschung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlfälschung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Manipulation einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-wahlfreiheit",
@@ -8332,25 +10641,128 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Die Freiheit, selbst eine Entscheidung zu treffen.",
+          "definition": "Freiheit der Entscheidung",
           "definition_en": "",
-          "examples": [
-            "Jeder Mensch sollte Wahlfreiheit haben.",
-            "Die Kunden genießen eine große Wahlfreiheit."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "wählen"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-noun-die-wahlkampagne",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlkampagne",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "organisierte politische Werbeaktivität",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlkommission",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlkommission",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gruppe, die eine Wahl organisiert oder überwacht",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlliste",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlliste",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Liste von Kandidaten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-wahlmoeglichkeit",
@@ -8369,25 +10781,298 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Eine vorhandene Möglichkeit, zwischen mehreren Dingen zu entscheiden.",
+          "definition": "vorhandene Option",
           "definition_en": "",
-          "examples": [
-            "Du hast mehrere Wahlmöglichkeiten.",
-            "Leider gibt es keine andere Wahlmöglichkeit."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "wählen"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-noun-die-wahlniederlage",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlniederlage",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Verlust einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlordnung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlordnung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Regeln zur Durchführung einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlperiode",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlperiode",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Zeitraum zwischen zwei Wahlen",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlprognose",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlprognose",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Vorhersage eines Wahlergebnisses",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlprufung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlprüfung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Überprüfung der Rechtmäßigkeit einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlurne",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlurne",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Behälter, in den Stimmzettel eingeworfen werden",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlveranstaltung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlveranstaltung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Veranstaltung im Zusammenhang mit einer Wahl",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
+      "id": "de-noun-die-wahlwerbung",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Wahlwerbung",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Werbung für Parteien oder Kandidaten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wählen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
     },
     {
       "id": "de-noun-die-wartehaltung",
@@ -8512,6 +11197,40 @@
       "source": "verben"
     },
     {
+      "id": "de-noun-die-weitergabe-von-daten",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Weitergabe von Daten",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Übermittlung von Daten",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-wiedergabe",
       "lang": "de",
       "type": "noun",
@@ -8606,78 +11325,6 @@
       "source": "verben"
     },
     {
-      "id": "de-noun-die-waehlbarkeit",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "die Wählbarkeit",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Kandidaturfähigkeit",
-        "Eignung zur Wahl"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Die Möglichkeit oder rechtliche Berechtigung, gewählt werden zu können.",
-          "definition_en": "",
-          "examples": [
-            "Die Wählbarkeit des Kandidaten wurde geprüft."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Selten, rechtlich und politisch."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-die-waehlerschaft",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "die Wählerschaft",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Wählergruppe",
-        "Wahlberechtigte",
-        "Wählergemeinde"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Gesamtheit aller Wähler einer Partei oder eines Wahlgebiets.",
-          "definition_en": "",
-          "examples": [
-            "Die Partei versucht, ihre Wählerschaft zu vergrößern.",
-            "Die Wählerschaft reagierte unterschiedlich auf die Entscheidung."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, politisch."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
       "id": "de-noun-die-zahlhaltung",
       "lang": "de",
       "type": "noun",
@@ -8755,6 +11402,40 @@
       "source": "seed"
     },
     {
+      "id": "de-noun-die-zeitangabe",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Zeitangabe",
+      "pos": "Substantiv",
+      "level": "",
+      "frequency": "",
+      "translations": [],
+      "synonyms": [],
+      "synonyms_en": [],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Angabe einer Zeit",
+          "definition_en": "",
+          "examples": [],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "geben"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Artikel": "die"
+      },
+      "related": [],
+      "notes": "",
+      "source": "verbfamilien"
+    },
+    {
       "id": "de-noun-die-ziehung",
       "lang": "de",
       "type": "noun",
@@ -8814,42 +11495,26 @@
       "antonyms": [],
       "meanings": [
         {
-          "definition": "Eine zusätzliche Menge oder Ergänzung.",
+          "definition": "zusätzliche Menge oder Darbietung",
           "definition_en": "",
-          "examples": [
-            "Zu diesem Gericht gibt es eine kostenlose Zugabe."
-          ],
+          "examples": [],
           "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
-        },
-        {
-          "definition": "Eine zusätzliche musikalische Darbietung nach einem Konzert.",
-          "definition_en": "",
-          "examples": [
-            "Das Publikum verlangte eine Zugabe."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
-        },
-        {
-          "definition": "Eine zusätzliche Zutat.",
-          "definition_en": "",
-          "examples": [
-            "Die Zugabe von Zucker verbessert den Geschmack."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, besonders beim Kochen und in der Chemie."
+          "notes": ""
         }
       ],
       "tags": [
-        "wortfamilie"
+        "wortfamilie",
+        "geben"
       ],
       "origin": "",
       "etymology": "",
-      "forms": {},
+      "forms": {
+        "Artikel": "die"
+      },
       "related": [],
       "notes": "",
-      "source": "verben"
+      "source": "verben+verbfamilien",
+      "synonyms_en": []
     },
     {
       "id": "de-noun-die-zugkraft",
@@ -9009,116 +11674,6 @@
           ],
           "examples_en": [],
           "notes": "Üblich, oft formell oder bürokratisch. Eine Behörde oder Organisation weist jemandem offiziell etwas zu. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-die-uebergabe",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "die Übergabe",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Aushändigung",
-        "Überreichung",
-        "Weitergabe",
-        "Amtsübergabe",
-        "Übertragung",
-        "Staffelübergabe",
-        "Erbrechen",
-        "Vomitus"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Das Überreichen oder Aushändigen von etwas.",
-          "definition_en": "",
-          "examples": [
-            "Die Übergabe der Schlüssel findet morgen statt."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
-        },
-        {
-          "definition": "Die Übertragung einer Verantwortung oder Leitung.",
-          "definition_en": "",
-          "examples": [
-            "Die Übergabe der Geschäftsführung verlief problemlos."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
-        },
-        {
-          "definition": "Das Erbrechen.",
-          "definition_en": "",
-          "examples": [
-            "Übelkeit und Übergabe können Symptome einer Erkrankung sein."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Medizinisch nicht korrekt im heutigen Sprachgebrauch. Richtig ist „Erbrechen“."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-noun-die-uebernahme",
-      "lang": "de",
-      "type": "noun",
-      "lemma": "die Übernahme",
-      "pos": "Nomen",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "Übernahme",
-        "Verantwortungsübernahme",
-        "Fortführung",
-        "Akquisition",
-        "Aufkauf",
-        "Kauf",
-        "Fusion"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "das Übernehmen einer Aufgabe oder Verantwortung",
-          "definition_en": "",
-          "examples": [
-            "Die Übernahme der Geschäftsführung erfolgte reibungslos.",
-            "Er bat einen Kollegen um die Übernahme seiner Aufgaben."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Man übernimmt eine Rolle, Pflicht oder Aufgabe von jemand anderem."
-        },
-        {
-          "definition": "das Aufkaufen eines Unternehmens",
-          "definition_en": "",
-          "examples": [
-            "Die feindliche Übernahme des Konkurrenten sorgte für Schlagzeilen.",
-            "Nach der Übernahme wurden viele Stellen abgebaut."
-          ],
-          "examples_en": [],
-          "notes": "Üblich in der Wirtschaft. Ein Unternehmen oder Investor erwirbt ein anderes Unternehmen. ---"
         }
       ],
       "tags": [

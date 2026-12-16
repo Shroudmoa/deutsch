@@ -1,1164 +1,6 @@
 {
   "entries": [
     {
-      "id": "de-verb-1-antreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "antreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "beginnen",
-        "anfangen",
-        "aufnehmen",
-        "übernehmen",
-        "losfahren",
-        "aufbrechen",
-        "losgehen",
-        "sich auf den Weg machen",
-        "teilnehmen",
-        "mitmachen",
-        "konkurrieren",
-        "sich messen",
-        "sich aufstellen",
-        "sich versammeln",
-        "antreten in Formation",
-        "sich stellen",
-        "kämpfen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Eine Arbeit, einen Dienst oder eine Stelle beginnen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Ich trete morgen meine neue Stelle an.",
-            "Sie tritt nächste Woche ihren Dienst an."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Eine Reise oder einen Weg beginnen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Wir treten morgen unsere Reise an.",
-            "Er trat den Heimweg an."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Bei einem Wettbewerb oder Wettkampf teilnehmen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Deutschland tritt heute gegen Frankreich an.",
-            "Sie tritt bei der Meisterschaft an."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich in einer Reihe aufstellen (häufig im militärischen Kontext).",
-          "definition_en": "",
-          "examples": [
-            "Die Soldaten mussten um 7 Uhr antreten.",
-            "Alle Mitarbeiter traten vor dem Gebäude an."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Gegen jemanden oder etwas kämpfen bzw. sich behaupten (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er tritt gegen den amtierenden Meister an.",
-            "Die Mannschaft tritt gegen einen starken Gegner an."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-10-hinzutreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "hinzutreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "dazukommen",
-        "sich anschließen",
-        "dazustoßen",
-        "hinzukommen",
-        "sich ergeben"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Sich zu einer bereits vorhandenen Personengruppe gesellen (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Ein weiterer Kollege trat hinzu.",
-            "Nach kurzer Zeit trat ein Fremder hinzu."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Als zusätzliche Eigenschaft oder Umstand entstehen (gehoben).",
-          "definition_en": "",
-          "examples": [
-            "Zu den Problemen trat noch ein finanzieller Engpass hinzu."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-11-festtreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "festtreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "feststampfen",
-        "festdrücken",
-        "verdichten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas durch Treten festdrücken oder verdichten (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er trat die Erde fest.",
-            "Der Schnee wurde durch die Fußgänger festgetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-12-lostreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "lostreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "wegstoßen",
-        "wegtreten",
-        "in Bewegung setzen",
-        "auslösen",
-        "verursachen",
-        "in Gang setzen",
-        "entfachen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas durch einen Tritt in Bewegung setzen (wörtlich).",
-          "definition_en": "",
-          "examples": [
-            "Er trat den Stein los."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Eine Diskussion, einen Streit oder eine Entwicklung auslösen (umgangssprachlich, sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Seine Aussage hat eine heftige Diskussion losgetreten.",
-            "Damit hat er eine große Debatte losgetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-13-zertreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "zertreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "zertrampeln",
-        "zerdrücken",
-        "zerstampfen",
-        "kaputt treten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas durch wiederholtes Treten zerstören oder zerdrücken (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Die Kinder haben die Blumen zertreten.",
-            "Er hat die Verpackung zertreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-14-niedertrampeln",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "niedertrampeln",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "niederdrücken",
-        "zertrampeln",
-        "überrennen",
-        "missachten",
-        "unterdrücken",
-        "demütigen",
-        "mit Füßen treten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas oder jemanden durch Treten zu Boden drücken (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Die Menschenmenge drohte, alles niederzutrampeln."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Die Rechte oder Gefühle anderer rücksichtslos missachten (übertragen).",
-          "definition_en": "",
-          "examples": [
-            "Er trampelt die Gefühle anderer nieder."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-15-austreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "austreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "verlassen",
-        "ausscheiden",
-        "kündigen",
-        "aussteigen",
-        "löschen",
-        "ausstampfen",
-        "austreten",
-        "entweichen",
-        "auslaufen",
-        "herausströmen",
-        "absondern",
-        "herausfließen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Eine Organisation oder Gemeinschaft verlassen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er ist aus dem Verein ausgetreten.",
-            "Sie möchte aus der Kirche austreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Durch Treten ein Feuer löschen (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er trat die glimmende Zigarette aus.",
-            "Die Feuerwehrleute traten die kleinen Glutnester aus."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Flüssigkeit oder Gas tritt aus einem Behälter oder einer Leitung aus (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Aus dem Rohr tritt Wasser aus.",
-            "Gas ist aus der Leitung ausgetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Eine Körperflüssigkeit ausscheiden (medizinisch bzw. sachlich).",
-          "definition_en": "",
-          "examples": [
-            "Aus der Wunde tritt Blut aus."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-16-eintreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "eintreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "aufbrechen",
-        "einschlagen",
-        "aufstoßen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas durch einen Tritt beschädigen oder aufbrechen.",
-          "definition_en": "",
-          "examples": [
-            "Er trat die Tür ein.",
-            "Die Tür wurde mit Gewalt eingetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-17-nieder-treten-niedertreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "nieder treten / niedertreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "zertreten",
-        "zertrampeln",
-        "niederdrücken",
-        "unterdrücken",
-        "demütigen",
-        "erniedrigen",
-        "misshandeln"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas durch Treten nach unten drücken oder zerstören.",
-          "definition_en": "",
-          "examples": [
-            "Er trat das Gras nieder."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Jemanden unterdrücken oder erniedrigen (übertragen).",
-          "definition_en": "",
-          "examples": [
-            "Er lässt sich von niemandem niedertreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-18-mittreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "mittreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "mitmachen",
-        "mitstampfen",
-        "mitkicken"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Gemeinsam mit anderen treten oder mit dem Fuß eine Bewegung ausführen (selten).",
-          "definition_en": "",
-          "examples": [
-            "Die Kinder traten beim Rhythmus der Musik mit."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-19-nachtreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "nachtreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "nochmals treten",
-        "weiter auf jemanden einschlagen",
-        "beleidigen",
-        "demütigen",
-        "schlechtmachen",
-        "jemanden bloßstellen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Jemanden, der bereits am Boden liegt, nochmals treten (wörtlich).",
-          "definition_en": "",
-          "examples": [
-            "Er fiel zu Boden, und der Angreifer trat noch nach."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Jemanden nachträglich beleidigen oder schlechtmachen (übertragen, umgangssprachlich).",
-          "definition_en": "",
-          "examples": [
-            "Nachdem sie gekündigt hatte, trat ihr ehemaliger Chef noch verbal nach."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-2-betreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "betreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "hineingehen",
-        "eintreten",
-        "hineingehen in",
-        "sich hineinbegeben",
-        "verlegen",
-        "peinlich berührt",
-        "beschämt",
-        "kleinlaut",
-        "befangen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Einen Raum, ein Gebäude oder einen Ort betreten (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Bitte betreten Sie den Raum.",
-            "Er betrat das Gebäude.",
-            "Sie betrat zum ersten Mal die Universität."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Verlegen oder beschämt wirken (als Adjektiv: betreten).",
-          "definition_en": "",
-          "examples": [
-            "Er schaute betreten zu Boden.",
-            "Nach seinem Fehler wirkte er ziemlich betreten."
-          ],
-          "examples_en": [],
-          "notes": "Hinweis: In dieser zweiten Bedeutung ist „betreten“ kein Verb, sondern ein Adjektiv."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-20-herumtreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "herumtreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "herumstampfen",
-        "umherlaufen",
-        "herumkicken"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Ziellos oder wiederholt mit den Füßen treten.",
-          "definition_en": "",
-          "examples": [
-            "Das Kind trat unruhig im Zimmer herum."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-3-eintreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "eintreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "hineingehen",
-        "betreten",
-        "hereinkommen",
-        "hineinkommen",
-        "beitreten",
-        "sich anschließen",
-        "Mitglied werden",
-        "sich engagieren",
-        "geschehen",
-        "passieren",
-        "sich ereignen",
-        "stattfinden",
-        "sich einsetzen",
-        "sich starkmachen",
-        "sich verwenden für",
-        "beginnen",
-        "einsetzen",
-        "anfangen",
-        "wirksam werden",
-        "aufbrechen",
-        "aufstoßen",
-        "mit dem Fuß aufschlagen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Einen Raum oder ein Gebäude betreten (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Bitte treten Sie ein.",
-            "Er trat leise ins Zimmer ein."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Mitglied einer Organisation oder Gruppe werden (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Sie ist letztes Jahr in die Partei eingetreten.",
-            "Er möchte in einen Verein eintreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Ein Ereignis findet statt oder eine Situation entsteht (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Der schlimmste Fall ist eingetreten.",
-            "Nach einigen Stunden trat eine Verbesserung ein.",
-            "Die erwartete Wirkung ist nicht eingetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich für jemanden oder etwas einsetzen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Sie tritt für die Gleichberechtigung ein.",
-            "Er tritt für die Rechte der Arbeitnehmer ein."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Eine Funktion oder ein Zustand beginnt (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Die Dunkelheit trat langsam ein.",
-            "Die Wirkung des Medikaments trat nach einer Stunde ein."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Mit dem Fuß gegen etwas schlagen oder eine Tür aufbrechen (weniger üblich, meist in Verbindung mit „eintreten“ im wörtlichen Sinn).",
-          "definition_en": "",
-          "examples": [
-            "Die Polizei trat die Tür ein.",
-            "Er trat die verschlossene Tür ein."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-4-auftreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "auftreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "erscheinen",
-        "vorkommen",
-        "sich zeigen",
-        "auftauchen",
-        "auftreten",
-        "präsentieren",
-        "auftreten vor",
-        "eine Vorstellung geben",
-        "sich verhalten",
-        "sich geben",
-        "wirken",
-        "sich präsentieren",
-        "vertreten",
-        "repräsentieren",
-        "handeln als",
-        "sich präsentieren als",
-        "auf etwas steigen",
-        "betreten",
-        "auf etwas treten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Sich an einem bestimmten Ort zeigen oder erscheinen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Der Fehler tritt immer wieder auf.",
-            "Das Problem tritt besonders im Winter auf."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Vor Publikum etwas präsentieren (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Die Band tritt heute Abend auf.",
-            "Der Künstler tritt morgen im Theater auf."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich auf eine bestimmte Art verhalten oder präsentieren (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er tritt sehr selbstbewusst auf.",
-            "Sie trat gegenüber dem Kunden freundlich auf."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Als Vertreter einer Person oder Organisation handeln (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er tritt als Anwalt auf.",
-            "Sie tritt als Sprecherin der Gruppe auf."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Mit dem Fuß auf etwas treten (seltener, beispielsweise „auf etwas auftreten“).",
-          "definition_en": "",
-          "examples": [
-            "Er trat versehentlich auf das Kabel.",
-            "Sie trat auf eine Glasscherbe."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-5-beitreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "beitreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "eintreten",
-        "sich anschließen",
-        "Mitglied werden",
-        "sich anschließen an",
-        "zustimmen",
-        "sich beteiligen",
-        "mitmachen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Mitglied einer Gruppe, Organisation oder eines Vereins werden (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Ich möchte dem Sportverein beitreten.",
-            "Sie ist der Gewerkschaft beigetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich einer gemeinsamen Handlung oder Meinung anschließen (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er trat ihrem Vorschlag bei.",
-            "Ich kann dieser Meinung nicht beitreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-6-zuruecktreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "zurücktreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "zurücklegen",
-        "niederlegen",
-        "aufgeben",
-        "ausscheiden",
-        "zurückweichen",
-        "zurückgehen",
-        "zurückspringen",
-        "Abstand nehmen",
-        "in den Hintergrund treten",
-        "zurückstehen",
-        "an Bedeutung verlieren",
-        "verblassen",
-        "verzichten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Von einem Amt oder einer Position freiwillig zurückgehen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Der Minister ist gestern zurückgetreten.",
-            "Sie trat von ihrem Amt zurück."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Einen Schritt nach hinten machen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Bitte treten Sie einen Schritt zurück.",
-            "Er trat erschrocken zurück."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Weniger wichtig werden oder in den Hintergrund geraten (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Seine persönlichen Interessen müssen zurücktreten.",
-            "Die Details treten gegenüber dem Gesamtbild zurück."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Auf ein Recht oder einen Anspruch verzichten (gehoben).",
-          "definition_en": "",
-          "examples": [
-            "Er trat von seinem Anspruch zurück."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-7-uebertreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "übertreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "verletzen",
-        "missachten",
-        "brechen",
-        "zuwiderhandeln",
-        "wechseln",
-        "überwechseln",
-        "sich anschließen",
-        "wechseln zu",
-        "überschreiten",
-        "hinausgehen",
-        "über eine Grenze gehen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Gegen ein Gesetz, eine Vorschrift oder eine Regel verstoßen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er hat die Verkehrsregeln übertreten.",
-            "Wer diese Vorschrift übertritt, muss mit Konsequenzen rechnen."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Zu einer anderen Organisation, Partei oder Religion wechseln (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er ist zu einer anderen Partei übergetreten.",
-            "Sie trat zum Christentum über."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Über eine Grenze oder einen Rand hinausgehen (weniger üblich).",
-          "definition_en": "",
-          "examples": [
-            "Das Wasser ist über das Ufer übergetreten."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-8-vortreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "vortreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "hervortreten",
-        "nach vorne treten",
-        "vorgehen",
-        "nach vorne kommen",
-        "sich zeigen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Einen Schritt nach vorne machen (üblich).",
-          "definition_en": "",
-          "examples": [
-            "Ein Zeuge sollte vortreten.",
-            "Bitte treten Sie einen Schritt vor."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich öffentlich zeigen oder vor eine Gruppe stellen (gehoben).",
-          "definition_en": "",
-          "examples": [
-            "Der Redner trat vor die versammelten Gäste."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
-      "id": "de-verb-9-herantreten",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "herantreten",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "sich nähern",
-        "näher kommen",
-        "auf jemanden zugehen",
-        "sich wenden an",
-        "ansprechen",
-        "kontaktieren",
-        "um etwas bitten"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Sich einer Person oder Sache nähern (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Ein Fremder trat an mich heran.",
-            "Sie trat an den Chef heran."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Mit einer Bitte, einem Anliegen oder einer Frage auf jemanden zukommen (sehr üblich).",
-          "definition_en": "",
-          "examples": [
-            "Er trat mit einer Frage an mich heran.",
-            "Sie trat mit einer Bitte an ihren Vorgesetzten heran."
-          ],
-          "examples_en": [],
-          "notes": ""
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben",
-      "synonyms_en": []
-    },
-    {
       "id": "de-verb-abgeben",
       "lang": "de",
       "type": "verb",
@@ -2184,6 +1026,98 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-1-antreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "antreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "beginnen",
+        "anfangen",
+        "aufnehmen",
+        "übernehmen",
+        "losfahren",
+        "aufbrechen",
+        "losgehen",
+        "sich auf den Weg machen",
+        "teilnehmen",
+        "mitmachen",
+        "konkurrieren",
+        "sich messen",
+        "sich aufstellen",
+        "sich versammeln",
+        "antreten in Formation",
+        "sich stellen",
+        "kämpfen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine Arbeit, einen Dienst oder eine Stelle beginnen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Ich trete morgen meine neue Stelle an.",
+            "Sie tritt nächste Woche ihren Dienst an."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Reise oder einen Weg beginnen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Wir treten morgen unsere Reise an.",
+            "Er trat den Heimweg an."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Bei einem Wettbewerb oder Wettkampf teilnehmen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Deutschland tritt heute gegen Frankreich an.",
+            "Sie tritt bei der Meisterschaft an."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich in einer Reihe aufstellen (häufig im militärischen Kontext).",
+          "definition_en": "",
+          "examples": [
+            "Die Soldaten mussten um 7 Uhr antreten.",
+            "Alle Mitarbeiter traten vor dem Gebäude an."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Gegen jemanden oder etwas kämpfen bzw. sich behaupten (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er tritt gegen den amtierenden Meister an.",
+            "Die Mannschaft tritt gegen einen starken Gegner an."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-anwaehlen",
       "lang": "de",
       "type": "verb",
@@ -2887,6 +1821,100 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-4-auftreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "auftreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "erscheinen",
+        "vorkommen",
+        "sich zeigen",
+        "auftauchen",
+        "auftreten",
+        "präsentieren",
+        "auftreten vor",
+        "eine Vorstellung geben",
+        "sich verhalten",
+        "sich geben",
+        "wirken",
+        "sich präsentieren",
+        "vertreten",
+        "repräsentieren",
+        "handeln als",
+        "sich präsentieren als",
+        "auf etwas steigen",
+        "betreten",
+        "auf etwas treten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Sich an einem bestimmten Ort zeigen oder erscheinen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Der Fehler tritt immer wieder auf.",
+            "Das Problem tritt besonders im Winter auf."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Vor Publikum etwas präsentieren (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Die Band tritt heute Abend auf.",
+            "Der Künstler tritt morgen im Theater auf."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich auf eine bestimmte Art verhalten oder präsentieren (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er tritt sehr selbstbewusst auf.",
+            "Sie trat gegenüber dem Kunden freundlich auf."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Als Vertreter einer Person oder Organisation handeln (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er tritt als Anwalt auf.",
+            "Sie tritt als Sprecherin der Gruppe auf."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Mit dem Fuß auf etwas treten (seltener, beispielsweise „auf etwas auftreten“).",
+          "definition_en": "",
+          "examples": [
+            "Er trat versehentlich auf das Kabel.",
+            "Sie trat auf eine Glasscherbe."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-aufziehen",
       "lang": "de",
       "type": "verb",
@@ -3258,6 +2286,82 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-15-austreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "austreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "verlassen",
+        "ausscheiden",
+        "kündigen",
+        "aussteigen",
+        "löschen",
+        "ausstampfen",
+        "austreten",
+        "entweichen",
+        "auslaufen",
+        "herausströmen",
+        "absondern",
+        "herausfließen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Eine Organisation oder Gemeinschaft verlassen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er ist aus dem Verein ausgetreten.",
+            "Sie möchte aus der Kirche austreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Durch Treten ein Feuer löschen (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er trat die glimmende Zigarette aus.",
+            "Die Feuerwehrleute traten die kleinen Glutnester aus."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Flüssigkeit oder Gas tritt aus einem Behälter oder einer Leitung aus (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Aus dem Rohr tritt Wasser aus.",
+            "Gas ist aus der Leitung ausgetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Körperflüssigkeit ausscheiden (medizinisch bzw. sachlich).",
+          "definition_en": "",
+          "examples": [
+            "Aus der Wunde tritt Blut aus."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-auswaehlen",
       "lang": "de",
       "type": "verb",
@@ -3517,6 +2621,58 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-5-beitreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "beitreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "eintreten",
+        "sich anschließen",
+        "Mitglied werden",
+        "sich anschließen an",
+        "zustimmen",
+        "sich beteiligen",
+        "mitmachen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Mitglied einer Gruppe, Organisation oder eines Vereins werden (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Ich möchte dem Sportverein beitreten.",
+            "Sie ist der Gewerkschaft beigetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich einer gemeinsamen Handlung oder Meinung anschließen (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er trat ihrem Vorschlag bei.",
+            "Ich kann dieser Meinung nicht beitreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-benehmen",
       "lang": "de",
       "type": "verb",
@@ -3646,6 +2802,61 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-verb-2-betreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "betreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "hineingehen",
+        "eintreten",
+        "hineingehen in",
+        "sich hineinbegeben",
+        "verlegen",
+        "peinlich berührt",
+        "beschämt",
+        "kleinlaut",
+        "befangen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Einen Raum, ein Gebäude oder einen Ort betreten (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Bitte betreten Sie den Raum.",
+            "Er betrat das Gebäude.",
+            "Sie betrat zum ersten Mal die Universität."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Verlegen oder beschämt wirken (als Adjektiv: betreten).",
+          "definition_en": "",
+          "examples": [
+            "Er schaute betreten zu Boden.",
+            "Nach seinem Fehler wirkte er ziemlich betreten."
+          ],
+          "examples_en": [],
+          "notes": "Hinweis: In dieser zweiten Bedeutung ist „betreten“ kein Verb, sondern ein Adjektiv."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
     },
     {
       "id": "de-verb-beziehen",
@@ -4715,6 +3926,152 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-16-eintreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "eintreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "aufbrechen",
+        "einschlagen",
+        "aufstoßen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas durch einen Tritt beschädigen oder aufbrechen.",
+          "definition_en": "",
+          "examples": [
+            "Er trat die Tür ein.",
+            "Die Tür wurde mit Gewalt eingetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-verb-3-eintreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "eintreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "hineingehen",
+        "betreten",
+        "hereinkommen",
+        "hineinkommen",
+        "beitreten",
+        "sich anschließen",
+        "Mitglied werden",
+        "sich engagieren",
+        "geschehen",
+        "passieren",
+        "sich ereignen",
+        "stattfinden",
+        "sich einsetzen",
+        "sich starkmachen",
+        "sich verwenden für",
+        "beginnen",
+        "einsetzen",
+        "anfangen",
+        "wirksam werden",
+        "aufbrechen",
+        "aufstoßen",
+        "mit dem Fuß aufschlagen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Einen Raum oder ein Gebäude betreten (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Bitte treten Sie ein.",
+            "Er trat leise ins Zimmer ein."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Mitglied einer Organisation oder Gruppe werden (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Sie ist letztes Jahr in die Partei eingetreten.",
+            "Er möchte in einen Verein eintreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Ein Ereignis findet statt oder eine Situation entsteht (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Der schlimmste Fall ist eingetreten.",
+            "Nach einigen Stunden trat eine Verbesserung ein.",
+            "Die erwartete Wirkung ist nicht eingetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich für jemanden oder etwas einsetzen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Sie tritt für die Gleichberechtigung ein.",
+            "Er tritt für die Rechte der Arbeitnehmer ein."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Funktion oder ein Zustand beginnt (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Die Dunkelheit trat langsam ein.",
+            "Die Wirkung des Medikaments trat nach einer Stunde ein."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Mit dem Fuß gegen etwas schlagen oder eine Tür aufbrechen (weniger üblich, meist in Verbindung mit „eintreten“ im wörtlichen Sinn).",
+          "definition_en": "",
+          "examples": [
+            "Die Polizei trat die Tür ein.",
+            "Er trat die verschlossene Tür ein."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-einziehen",
       "lang": "de",
       "type": "verb",
@@ -5553,6 +4910,44 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-11-festtreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "festtreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "feststampfen",
+        "festdrücken",
+        "verdichten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas durch Treten festdrücken oder verdichten (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er trat die Erde fest.",
+            "Der Schnee wurde durch die Fußgänger festgetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-forschen",
       "lang": "de",
       "type": "verb",
@@ -6083,6 +5478,58 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-9-herantreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "herantreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "sich nähern",
+        "näher kommen",
+        "auf jemanden zugehen",
+        "sich wenden an",
+        "ansprechen",
+        "kontaktieren",
+        "um etwas bitten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Sich einer Person oder Sache nähern (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Ein Fremder trat an mich heran.",
+            "Sie trat an den Chef heran."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Mit einer Bitte, einem Anliegen oder einer Frage auf jemanden zukommen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er trat mit einer Frage an mich heran.",
+            "Sie trat mit einer Bitte an ihren Vorgesetzten heran."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-heranziehen",
       "lang": "de",
       "type": "verb",
@@ -6447,6 +5894,43 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-verb-20-herumtreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "herumtreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "herumstampfen",
+        "umherlaufen",
+        "herumkicken"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Ziellos oder wiederholt mit den Füßen treten.",
+          "definition_en": "",
+          "examples": [
+            "Das Kind trat unruhig im Zimmer herum."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
     },
     {
       "id": "de-verb-herunterziehen",
@@ -6861,6 +6345,55 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-10-hinzutreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "hinzutreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "dazukommen",
+        "sich anschließen",
+        "dazustoßen",
+        "hinzukommen",
+        "sich ergeben"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Sich zu einer bereits vorhandenen Personengruppe gesellen (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Ein weiterer Kollege trat hinzu.",
+            "Nach kurzer Zeit trat ein Fremder hinzu."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Als zusätzliche Eigenschaft oder Umstand entstehen (gehoben).",
+          "definition_en": "",
+          "examples": [
+            "Zu den Problemen trat noch ein finanzieller Engpass hinzu."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-hochlaufen",
       "lang": "de",
       "type": "verb",
@@ -7227,6 +6760,57 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-12-lostreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "lostreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "wegstoßen",
+        "wegtreten",
+        "in Bewegung setzen",
+        "auslösen",
+        "verursachen",
+        "in Gang setzen",
+        "entfachen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas durch einen Tritt in Bewegung setzen (wörtlich).",
+          "definition_en": "",
+          "examples": [
+            "Er trat den Stein los."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Eine Diskussion, einen Streit oder eine Entwicklung auslösen (umgangssprachlich, sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Seine Aussage hat eine heftige Diskussion losgetreten.",
+            "Damit hat er eine große Debatte losgetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-losziehen",
       "lang": "de",
       "type": "verb",
@@ -7493,6 +7077,43 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-18-mittreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "mittreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "mitmachen",
+        "mitstampfen",
+        "mitkicken"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gemeinsam mit anderen treten oder mit dem Fuß eine Bewegung ausführen (selten).",
+          "definition_en": "",
+          "examples": [
+            "Die Kinder traten beim Rhythmus der Musik mit."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-mitziehen",
       "lang": "de",
       "type": "verb",
@@ -7729,6 +7350,55 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-19-nachtreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "nachtreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "nochmals treten",
+        "weiter auf jemanden einschlagen",
+        "beleidigen",
+        "demütigen",
+        "schlechtmachen",
+        "jemanden bloßstellen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Jemanden, der bereits am Boden liegt, nochmals treten (wörtlich).",
+          "definition_en": "",
+          "examples": [
+            "Er fiel zu Boden, und der Angreifer trat noch nach."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemanden nachträglich beleidigen oder schlechtmachen (übertragen, umgangssprachlich).",
+          "definition_en": "",
+          "examples": [
+            "Nachdem sie gekündigt hatte, trat ihr ehemaliger Chef noch verbal nach."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-nachziehen",
       "lang": "de",
       "type": "verb",
@@ -7899,6 +7569,106 @@
       ],
       "notes": "",
       "source": "seed+verben"
+    },
+    {
+      "id": "de-verb-17-nieder-treten-niedertreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "nieder treten / niedertreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "zertreten",
+        "zertrampeln",
+        "niederdrücken",
+        "unterdrücken",
+        "demütigen",
+        "erniedrigen",
+        "misshandeln"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas durch Treten nach unten drücken oder zerstören.",
+          "definition_en": "",
+          "examples": [
+            "Er trat das Gras nieder."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Jemanden unterdrücken oder erniedrigen (übertragen).",
+          "definition_en": "",
+          "examples": [
+            "Er lässt sich von niemandem niedertreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-verb-14-niedertrampeln",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "niedertrampeln",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "niederdrücken",
+        "zertrampeln",
+        "überrennen",
+        "missachten",
+        "unterdrücken",
+        "demütigen",
+        "mit Füßen treten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas oder jemanden durch Treten zu Boden drücken (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Die Menschenmenge drohte, alles niederzutrampeln."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Die Rechte oder Gefühle anderer rücksichtslos missachten (übertragen).",
+          "definition_en": "",
+          "examples": [
+            "Er trampelt die Gefühle anderer nieder."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
     },
     {
       "id": "de-verb-preisgeben",
@@ -8918,6 +8688,215 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-uebergeben",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übergeben",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "aushändigen",
+        "überreichen",
+        "überlassen",
+        "weiterreichen",
+        "übertragen",
+        "anvertrauen",
+        "delegieren",
+        "erbrechen",
+        "brechen",
+        "sich erbrechen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas einer anderen Person aushändigen.",
+          "definition_en": "",
+          "examples": [
+            "Ich übergebe Ihnen hiermit die Unterlagen.",
+            "Der Polizist übergab dem Mann seinen Ausweis."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig, auch formell."
+        },
+        {
+          "definition": "Eine Verantwortung oder Aufgabe übertragen.",
+          "definition_en": "",
+          "examples": [
+            "Er hat die Leitung an seine Tochter übergeben.",
+            "Die Verantwortung wurde dem neuen Geschäftsführer übergeben."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Häufig."
+        },
+        {
+          "definition": "Sich übergeben = erbrechen.",
+          "definition_en": "",
+          "examples": [
+            "Dem Kind war schlecht und es musste sich übergeben."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig, neutral bis umgangssprachlich."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-ueberlaufen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "überlaufen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "überquellen",
+        "überfließen",
+        "überströmen",
+        "hinauslaufen",
+        "desertieren",
+        "die Seiten wechseln",
+        "übertreten",
+        "abtrünnig werden",
+        "überfüllt sein",
+        "überschwemmt sein",
+        "überrannt werden"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "über den Rand laufen (Flüssigkeit)",
+          "definition_en": "",
+          "examples": [
+            "Das Bad läuft über — mach den Hahn zu!",
+            "Der Topf lief über, weil sie das Kochen vergessen hatte."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Eine Flüssigkeit steigt über den Rand eines Behälters und fließt über."
+        },
+        {
+          "definition": "zu einer anderen Seite wechseln (politisch, militärisch)",
+          "definition_en": "",
+          "examples": [
+            "Der Agent lief zum Feind über.",
+            "Mehrere Soldaten liefen während des Krieges über."
+          ],
+          "examples_en": [],
+          "notes": "Weniger üblich. Jemand wechselt die Seite, verrät seine Gruppe und schließt sich der anderen an."
+        },
+        {
+          "definition": "überlaufen sein (überfüllt)",
+          "definition_en": "",
+          "examples": [
+            "Das Krankenhaus ist völlig überlaufen.",
+            "Die Touristenattraktion ist im Sommer hoffnungslos überlaufen."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Ein Ort oder eine Institution ist zu voll und kann keine weiteren Menschen aufnehmen. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-übernehmen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übernehmen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "translation needed"
+      ],
+      "synonyms": [
+        "aufgreifen",
+        "fortführen",
+        "weiterführen",
+        "verantworten",
+        "erwerben",
+        "kaufen",
+        "akquirieren",
+        "aufkaufen",
+        "sich überlasten",
+        "zu viel zumuten",
+        "sich überfordern",
+        "kopieren",
+        "adaptieren",
+        "entlehnen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "etwas von jemand anderem übernehmen (Verantwortung, Aufgabe)",
+          "definition_en": "",
+          "examples": [
+            "Sie übernahm nach dem Tod ihres Vaters die Firma.",
+            "Wer übernimmt die Verantwortung für dieses Projekt?",
+            "Er übernahm die Schicht eines kranken Kollegen."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Man übernimmt eine Aufgabe, Verantwortung oder Rolle von jemand anderem."
+        },
+        {
+          "definition": "etwas kaufen oder erwerben",
+          "definition_en": "",
+          "examples": [
+            "Der Konzern übernahm das kleinere Unternehmen für eine Milliarde Euro.",
+            "Sie übernahm das Geschäft von ihrer Tante."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Man erwirbt ein Unternehmen, Gebäude oder eine Sache von jemand anderem."
+        },
+        {
+          "definition": "sich übernehmen (zu viel auf sich nehmen)",
+          "definition_en": "",
+          "examples": [
+            "Er hat sich total übernommen und ist erschöpft.",
+            "Pass auf, dass du dich nicht übernimmst."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Man nimmt mehr auf sich, als man leisten kann."
+        },
+        {
+          "definition": "etwas übernehmen (kopieren, adaptieren)",
+          "definition_en": "",
+          "examples": [
+            "Das Wort wurde aus dem Englischen übernommen.",
+            "Er übernahm den Stil seines Lehrers."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Man greift eine Idee, einen Begriff oder eine Formulierung auf und benutzt sie selbst. ---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
       "id": "de-verb-ubernemen",
       "lang": "de",
       "type": "verb",
@@ -8950,6 +8929,181 @@
           "examples": [],
           "examples_en": [],
           "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-uebertreffen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übertreffen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "übersteigen",
+        "überbieten",
+        "überragen",
+        "überholen",
+        "toppen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Besser sein als jemand anderes oder als erwartet.",
+          "definition_en": "",
+          "examples": [
+            "Die neuen Zahlen haben alle Erwartungen weit übertroffen."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich selbst in der Leistung steigern.",
+          "definition_en": "",
+          "examples": [
+            "Mit diesem Kuchen hat sie sich selbst übertroffen."
+          ],
+          "examples_en": [],
+          "notes": "---"
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben"
+    },
+    {
+      "id": "de-verb-7-uebertreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übertreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "verletzen",
+        "missachten",
+        "brechen",
+        "zuwiderhandeln",
+        "wechseln",
+        "überwechseln",
+        "sich anschließen",
+        "wechseln zu",
+        "überschreiten",
+        "hinausgehen",
+        "über eine Grenze gehen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Gegen ein Gesetz, eine Vorschrift oder eine Regel verstoßen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er hat die Verkehrsregeln übertreten.",
+            "Wer diese Vorschrift übertritt, muss mit Konsequenzen rechnen."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Zu einer anderen Organisation, Partei oder Religion wechseln (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Er ist zu einer anderen Partei übergetreten.",
+            "Sie trat zum Christentum über."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Über eine Grenze oder einen Rand hinausgehen (weniger üblich).",
+          "definition_en": "",
+          "examples": [
+            "Das Wasser ist über das Ufer übergetreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
+      "id": "de-verb-ueberziehen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "überziehen",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "ins Minus geraten",
+        "das Limit überschreiten",
+        "beziehen",
+        "überdecken",
+        "beschichten",
+        "ummanteln",
+        "überschreiten",
+        "zu lange dauern",
+        "überlaufen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "das Konto überziehen (Finanzen)",
+          "definition_en": "",
+          "examples": [
+            "Er hat sein Konto diesen Monat wieder überzogen.",
+            "Wenn du das Konto überziehst, fallen Zinsen an."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Mehr Geld ausgeben, als auf dem Konto vorhanden ist."
+        },
+        {
+          "definition": "eine Schicht über etwas ziehen",
+          "definition_en": "",
+          "examples": [
+            "Das Sofa wurde mit neuem Stoff überzogen.",
+            "Die Pralinen wurden mit Schokolade überzogen."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Eine Oberfläche mit einer Schicht oder Hülle versehen."
+        },
+        {
+          "definition": "eine Zeitgrenze überschreiten",
+          "definition_en": "",
+          "examples": [
+            "Der Redner hat seine Redezeit deutlich überzogen.",
+            "Das Meeting hat wieder überzogen und alle wurden unruhig."
+          ],
+          "examples_en": [],
+          "notes": "Üblich. Die vorgesehene oder erlaubte Zeit überschreiten. ---"
         }
       ],
       "tags": [
@@ -10115,6 +10269,55 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-8-vortreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "vortreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "hervortreten",
+        "nach vorne treten",
+        "vorgehen",
+        "nach vorne kommen",
+        "sich zeigen"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Einen Schritt nach vorne machen (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Ein Zeuge sollte vortreten.",
+            "Bitte treten Sie einen Schritt vor."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Sich öffentlich zeigen oder vor eine Gruppe stellen (gehoben).",
+          "definition_en": "",
+          "examples": [
+            "Der Redner trat vor die versammelten Gäste."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-vorwaehlen",
       "lang": "de",
       "type": "verb",
@@ -10212,6 +10415,125 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-verb-wahlen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "wählen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to choose",
+        "to vote"
+      ],
+      "synonyms": [
+        "auswählen",
+        "aussuchen",
+        "bestimmen",
+        "entscheiden",
+        "selektieren",
+        "abstimmen",
+        "seine Stimme abgeben",
+        "mitbestimmen",
+        "ernennen",
+        "einsetzen",
+        "nominieren",
+        "anrufen",
+        "die Nummer eingeben",
+        "telefonieren",
+        "benutzen",
+        "verwenden",
+        "sich entscheiden für",
+        "bevorzugen",
+        "sich entscheiden",
+        "sich festlegen",
+        "sich entschließen"
+      ],
+      "synonyms_en": [],
+      "antonyms": [
+        "verwerfen"
+      ],
+      "meanings": [
+        {
+          "definition": "Eine Person oder Sache aus mehreren Möglichkeiten aussuchen.",
+          "definition_en": "",
+          "examples": [
+            "Du kannst zwischen drei Farben wählen.",
+            "Ich habe dieses Kleid gewählt.",
+            "Wähle eine der folgenden Möglichkeiten aus."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig, Alltag und Schriftsprache."
+        },
+        {
+          "definition": "Bei einer politischen Wahl seine Stimme abgeben.",
+          "definition_en": "",
+          "examples": [
+            "Die Bürger wählen einen neuen Bürgermeister.",
+            "Ich werde bei der nächsten Bundestagswahl wählen."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig, politischer Kontext."
+        },
+        {
+          "definition": "Jemanden für ein Amt oder eine Position bestimmen.",
+          "definition_en": "",
+          "examples": [
+            "Sie wurde zur Vorsitzenden gewählt.",
+            "Die Mitglieder wählten einen neuen Vorstand."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig, besonders in Politik und Vereinen."
+        },
+        {
+          "definition": "Eine Telefonnummer anrufen.",
+          "definition_en": "",
+          "examples": [
+            "Bitte wählen Sie die Nummer 030 ...",
+            "Ich habe versehentlich die falsche Nummer gewählt."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Häufig, besonders beim Telefonieren."
+        },
+        {
+          "definition": "Eine bestimmte Ausdrucksweise oder Vorgehensweise benutzen.",
+          "definition_en": "",
+          "examples": [
+            "Er wählte seine Worte mit Bedacht.",
+            "Sie hat eine ungewöhnliche Formulierung gewählt."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Häufig, eher gehoben."
+        },
+        {
+          "definition": "Sich für einen bestimmten Weg oder eine bestimmte Möglichkeit entscheiden.",
+          "definition_en": "",
+          "examples": [
+            "Ich habe den einfacheren Weg gewählt.",
+            "Sie wählte einen anderen Ansatz."
+          ],
+          "examples_en": [],
+          "notes": "Übliche Verwendung: Sehr häufig."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "wählt",
+        "Präteritum": "wählte",
+        "Perfekt": "hat gewählt"
+      },
+      "related": [
+        "die Wahl",
+        "der Wähler"
+      ],
+      "notes": "",
+      "source": "seed+verben"
     },
     {
       "id": "de-verb-weglaufen",
@@ -10664,125 +10986,6 @@
       "source": "verben"
     },
     {
-      "id": "de-verb-wahlen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "wählen",
-      "pos": "Verb",
-      "level": "A2",
-      "frequency": "sehr häufig",
-      "translations": [
-        "to choose",
-        "to vote"
-      ],
-      "synonyms": [
-        "auswählen",
-        "aussuchen",
-        "bestimmen",
-        "entscheiden",
-        "selektieren",
-        "abstimmen",
-        "seine Stimme abgeben",
-        "mitbestimmen",
-        "ernennen",
-        "einsetzen",
-        "nominieren",
-        "anrufen",
-        "die Nummer eingeben",
-        "telefonieren",
-        "benutzen",
-        "verwenden",
-        "sich entscheiden für",
-        "bevorzugen",
-        "sich entscheiden",
-        "sich festlegen",
-        "sich entschließen"
-      ],
-      "synonyms_en": [],
-      "antonyms": [
-        "verwerfen"
-      ],
-      "meanings": [
-        {
-          "definition": "Eine Person oder Sache aus mehreren Möglichkeiten aussuchen.",
-          "definition_en": "",
-          "examples": [
-            "Du kannst zwischen drei Farben wählen.",
-            "Ich habe dieses Kleid gewählt.",
-            "Wähle eine der folgenden Möglichkeiten aus."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig, Alltag und Schriftsprache."
-        },
-        {
-          "definition": "Bei einer politischen Wahl seine Stimme abgeben.",
-          "definition_en": "",
-          "examples": [
-            "Die Bürger wählen einen neuen Bürgermeister.",
-            "Ich werde bei der nächsten Bundestagswahl wählen."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig, politischer Kontext."
-        },
-        {
-          "definition": "Jemanden für ein Amt oder eine Position bestimmen.",
-          "definition_en": "",
-          "examples": [
-            "Sie wurde zur Vorsitzenden gewählt.",
-            "Die Mitglieder wählten einen neuen Vorstand."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig, besonders in Politik und Vereinen."
-        },
-        {
-          "definition": "Eine Telefonnummer anrufen.",
-          "definition_en": "",
-          "examples": [
-            "Bitte wählen Sie die Nummer 030 ...",
-            "Ich habe versehentlich die falsche Nummer gewählt."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, besonders beim Telefonieren."
-        },
-        {
-          "definition": "Eine bestimmte Ausdrucksweise oder Vorgehensweise benutzen.",
-          "definition_en": "",
-          "examples": [
-            "Er wählte seine Worte mit Bedacht.",
-            "Sie hat eine ungewöhnliche Formulierung gewählt."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig, eher gehoben."
-        },
-        {
-          "definition": "Sich für einen bestimmten Weg oder eine bestimmte Möglichkeit entscheiden.",
-          "definition_en": "",
-          "examples": [
-            "Ich habe den einfacheren Weg gewählt.",
-            "Sie wählte einen anderen Ansatz."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {
-        "Präsens": "wählt",
-        "Präteritum": "wählte",
-        "Perfekt": "hat gewählt"
-      },
-      "related": [
-        "die Wahl",
-        "der Wähler"
-      ],
-      "notes": "",
-      "source": "seed+verben"
-    },
-    {
       "id": "de-verb-zerteilen",
       "lang": "de",
       "type": "verb",
@@ -10821,6 +11024,45 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-verb-13-zertreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zertreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "zertrampeln",
+        "zerdrücken",
+        "zerstampfen",
+        "kaputt treten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Etwas durch wiederholtes Treten zerstören oder zerdrücken (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Die Kinder haben die Blumen zertreten.",
+            "Er hat die Verpackung zertreten."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
     },
     {
       "id": "de-verb-ziehen",
@@ -11325,6 +11567,83 @@
       "source": "verben"
     },
     {
+      "id": "de-verb-6-zuruecktreten",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zurücktreten",
+      "pos": "Verb",
+      "level": "",
+      "frequency": "üblich",
+      "translations": [],
+      "synonyms": [
+        "zurücklegen",
+        "niederlegen",
+        "aufgeben",
+        "ausscheiden",
+        "zurückweichen",
+        "zurückgehen",
+        "zurückspringen",
+        "Abstand nehmen",
+        "in den Hintergrund treten",
+        "zurückstehen",
+        "an Bedeutung verlieren",
+        "verblassen",
+        "verzichten"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Von einem Amt oder einer Position freiwillig zurückgehen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Der Minister ist gestern zurückgetreten.",
+            "Sie trat von ihrem Amt zurück."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Einen Schritt nach hinten machen (sehr üblich).",
+          "definition_en": "",
+          "examples": [
+            "Bitte treten Sie einen Schritt zurück.",
+            "Er trat erschrocken zurück."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Weniger wichtig werden oder in den Hintergrund geraten (üblich).",
+          "definition_en": "",
+          "examples": [
+            "Seine persönlichen Interessen müssen zurücktreten.",
+            "Die Details treten gegenüber dem Gesamtbild zurück."
+          ],
+          "examples_en": [],
+          "notes": ""
+        },
+        {
+          "definition": "Auf ein Recht oder einen Anspruch verzichten (gehoben).",
+          "definition_en": "",
+          "examples": [
+            "Er trat von seinem Anspruch zurück."
+          ],
+          "examples_en": [],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "",
+      "source": "verben",
+      "synonyms_en": []
+    },
+    {
       "id": "de-verb-zurueckziehen",
       "lang": "de",
       "type": "verb",
@@ -11818,325 +12137,6 @@
           ],
           "examples_en": [],
           "notes": "Weniger üblich. Jemand zieht in eine bestimmte Stadt oder Region hinein. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-verb-uebergeben",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "übergeben",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "aushändigen",
-        "überreichen",
-        "überlassen",
-        "weiterreichen",
-        "übertragen",
-        "anvertrauen",
-        "delegieren",
-        "erbrechen",
-        "brechen",
-        "sich erbrechen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Etwas einer anderen Person aushändigen.",
-          "definition_en": "",
-          "examples": [
-            "Ich übergebe Ihnen hiermit die Unterlagen.",
-            "Der Polizist übergab dem Mann seinen Ausweis."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig, auch formell."
-        },
-        {
-          "definition": "Eine Verantwortung oder Aufgabe übertragen.",
-          "definition_en": "",
-          "examples": [
-            "Er hat die Leitung an seine Tochter übergeben.",
-            "Die Verantwortung wurde dem neuen Geschäftsführer übergeben."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Häufig."
-        },
-        {
-          "definition": "Sich übergeben = erbrechen.",
-          "definition_en": "",
-          "examples": [
-            "Dem Kind war schlecht und es musste sich übergeben."
-          ],
-          "examples_en": [],
-          "notes": "Übliche Verwendung: Sehr häufig, neutral bis umgangssprachlich."
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-verb-ueberlaufen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "überlaufen",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "überquellen",
-        "überfließen",
-        "überströmen",
-        "hinauslaufen",
-        "desertieren",
-        "die Seiten wechseln",
-        "übertreten",
-        "abtrünnig werden",
-        "überfüllt sein",
-        "überschwemmt sein",
-        "überrannt werden"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "über den Rand laufen (Flüssigkeit)",
-          "definition_en": "",
-          "examples": [
-            "Das Bad läuft über — mach den Hahn zu!",
-            "Der Topf lief über, weil sie das Kochen vergessen hatte."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Eine Flüssigkeit steigt über den Rand eines Behälters und fließt über."
-        },
-        {
-          "definition": "zu einer anderen Seite wechseln (politisch, militärisch)",
-          "definition_en": "",
-          "examples": [
-            "Der Agent lief zum Feind über.",
-            "Mehrere Soldaten liefen während des Krieges über."
-          ],
-          "examples_en": [],
-          "notes": "Weniger üblich. Jemand wechselt die Seite, verrät seine Gruppe und schließt sich der anderen an."
-        },
-        {
-          "definition": "überlaufen sein (überfüllt)",
-          "definition_en": "",
-          "examples": [
-            "Das Krankenhaus ist völlig überlaufen.",
-            "Die Touristenattraktion ist im Sommer hoffnungslos überlaufen."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Ein Ort oder eine Institution ist zu voll und kann keine weiteren Menschen aufnehmen. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-verb-übernehmen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "übernehmen",
-      "pos": "Verb",
-      "level": "A1",
-      "frequency": "sehr häufig",
-      "translations": [
-        "translation needed"
-      ],
-      "synonyms": [
-        "aufgreifen",
-        "fortführen",
-        "weiterführen",
-        "verantworten",
-        "erwerben",
-        "kaufen",
-        "akquirieren",
-        "aufkaufen",
-        "sich überlasten",
-        "zu viel zumuten",
-        "sich überfordern",
-        "kopieren",
-        "adaptieren",
-        "entlehnen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "etwas von jemand anderem übernehmen (Verantwortung, Aufgabe)",
-          "definition_en": "",
-          "examples": [
-            "Sie übernahm nach dem Tod ihres Vaters die Firma.",
-            "Wer übernimmt die Verantwortung für dieses Projekt?",
-            "Er übernahm die Schicht eines kranken Kollegen."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Man übernimmt eine Aufgabe, Verantwortung oder Rolle von jemand anderem."
-        },
-        {
-          "definition": "etwas kaufen oder erwerben",
-          "definition_en": "",
-          "examples": [
-            "Der Konzern übernahm das kleinere Unternehmen für eine Milliarde Euro.",
-            "Sie übernahm das Geschäft von ihrer Tante."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Man erwirbt ein Unternehmen, Gebäude oder eine Sache von jemand anderem."
-        },
-        {
-          "definition": "sich übernehmen (zu viel auf sich nehmen)",
-          "definition_en": "",
-          "examples": [
-            "Er hat sich total übernommen und ist erschöpft.",
-            "Pass auf, dass du dich nicht übernimmst."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Man nimmt mehr auf sich, als man leisten kann."
-        },
-        {
-          "definition": "etwas übernehmen (kopieren, adaptieren)",
-          "definition_en": "",
-          "examples": [
-            "Das Wort wurde aus dem Englischen übernommen.",
-            "Er übernahm den Stil seines Lehrers."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Man greift eine Idee, einen Begriff oder eine Formulierung auf und benutzt sie selbst. ---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-verb-uebertreffen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "übertreffen",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "übersteigen",
-        "überbieten",
-        "überragen",
-        "überholen",
-        "toppen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "Besser sein als jemand anderes oder als erwartet.",
-          "definition_en": "",
-          "examples": [
-            "Die neuen Zahlen haben alle Erwartungen weit übertroffen."
-          ],
-          "examples_en": [],
-          "notes": ""
-        },
-        {
-          "definition": "Sich selbst in der Leistung steigern.",
-          "definition_en": "",
-          "examples": [
-            "Mit diesem Kuchen hat sie sich selbst übertroffen."
-          ],
-          "examples_en": [],
-          "notes": "---"
-        }
-      ],
-      "tags": [
-        "wortfamilie"
-      ],
-      "origin": "",
-      "etymology": "",
-      "forms": {},
-      "related": [],
-      "notes": "",
-      "source": "verben"
-    },
-    {
-      "id": "de-verb-ueberziehen",
-      "lang": "de",
-      "type": "verb",
-      "lemma": "überziehen",
-      "pos": "Verb",
-      "level": "",
-      "frequency": "üblich",
-      "translations": [],
-      "synonyms": [
-        "ins Minus geraten",
-        "das Limit überschreiten",
-        "beziehen",
-        "überdecken",
-        "beschichten",
-        "ummanteln",
-        "überschreiten",
-        "zu lange dauern",
-        "überlaufen"
-      ],
-      "antonyms": [],
-      "meanings": [
-        {
-          "definition": "das Konto überziehen (Finanzen)",
-          "definition_en": "",
-          "examples": [
-            "Er hat sein Konto diesen Monat wieder überzogen.",
-            "Wenn du das Konto überziehst, fallen Zinsen an."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Mehr Geld ausgeben, als auf dem Konto vorhanden ist."
-        },
-        {
-          "definition": "eine Schicht über etwas ziehen",
-          "definition_en": "",
-          "examples": [
-            "Das Sofa wurde mit neuem Stoff überzogen.",
-            "Die Pralinen wurden mit Schokolade überzogen."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Eine Oberfläche mit einer Schicht oder Hülle versehen."
-        },
-        {
-          "definition": "eine Zeitgrenze überschreiten",
-          "definition_en": "",
-          "examples": [
-            "Der Redner hat seine Redezeit deutlich überzogen.",
-            "Das Meeting hat wieder überzogen und alle wurden unruhig."
-          ],
-          "examples_en": [],
-          "notes": "Üblich. Die vorgesehene oder erlaubte Zeit überschreiten. ---"
         }
       ],
       "tags": [
