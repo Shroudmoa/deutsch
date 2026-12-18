@@ -34,7 +34,7 @@ POS = {"verb": "Verb", "adjective": "Adjektiv", "noun": "Substantiv"}
 MODES = ["offline", "gemini", "groq", "openrouter"]
 MODELS = {
     "gemini": "gemini-2.5-flash",
-    "groq": "llama-3.3-70b-versatile",
+    "groq": "qwen/qwen3.8-27b",
     "openrouter": "openai/gpt-4o-mini",
 }
 KEY_NAMES = {
@@ -152,25 +152,26 @@ def parse_json(text: str) -> list:
 
 
 def api_call(mode: str, key: str, model: str, question: str, timeout: int = 90) -> str:
+    headers_base = {"User-Agent": "allsafe/1.0"}
     if mode == "gemini":
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         body = json.dumps({"contents": [{"parts": [{"text": question}]}],
                            "generationConfig": {"temperature": 0.2, "maxOutputTokens": 8192}}).encode()
-        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json"})
+        req = urllib.request.Request(url, data=body, headers={**headers_base, "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.loads(r.read())["candidates"][0]["content"]["parts"][0]["text"]
     if mode == "groq":
         body = json.dumps({"model": model, "temperature": 0.2,
                            "messages": [{"role": "user", "content": question}]}).encode()
         req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions", data=body,
-                                     headers={"Authorization": f"Bearer {key}",
+                                     headers={**headers_base, "Authorization": f"Bearer {key}",
                                               "Content-Type": "application/json"})
         with urllib.request.urlopen(req, timeout=timeout) as r:
             return json.loads(r.read())["choices"][0]["message"]["content"]
     body = json.dumps({"model": model, "temperature": 0.2,
                        "messages": [{"role": "user", "content": question}]}).encode()
     req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", data=body,
-                                 headers={"Authorization": f"Bearer {key}",
+                                 headers={**headers_base, "Authorization": f"Bearer {key}",
                                           "Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read())["choices"][0]["message"]["content"]
