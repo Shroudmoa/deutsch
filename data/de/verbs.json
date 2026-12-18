@@ -12148,6 +12148,58 @@
       "related": [],
       "notes": "",
       "source": "verben"
+    },
+    {
+      "id": "de-verb-abbacken",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abbacken",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "mittel",
+      "translations": [
+        "to bake off",
+        "to bake"
+      ],
+      "synonyms": [
+        "backen"
+      ],
+      "synonyms_en": [
+        "to bake"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Teig oder Gebäck im Ofen backen, bis es fertig ist.",
+          "definition_en": "To bake dough or pastry in the oven until it is done.",
+          "examples": [
+            "Ich muss noch den Kuchen abbacken.",
+            "Backe die Plätzchen bei 180 Grad ab."
+          ],
+          "examples_en": [
+            "I still have to bake the cake.",
+            "Bake the cookies at 180 degrees."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "Kochen",
+        "Essen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "backe ab",
+        "Präteritum": "backte ab",
+        "Perfekt": "hat abgebacken"
+      },
+      "related": [
+        "backen",
+        "Ofen"
+      ],
+      "notes": "",
+      "source": "allsafe"
     }
   ]
 }
