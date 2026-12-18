@@ -12200,6 +12200,281 @@
       ],
       "notes": "",
       "source": "allsafe"
+    },
+    {
+      "id": "de-verb-abbrechen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abbrechen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "mittel",
+      "translations": [
+        "to break off",
+        "to cancel",
+        "to abort"
+      ],
+      "synonyms": [
+        "abbrechen",
+        "stornieren",
+        "unterbrechen"
+      ],
+      "synonyms_en": [
+        "to cancel",
+        "to stop",
+        "to discontinue"
+      ],
+      "antonyms": [
+        "fortsetzen",
+        "durchführen"
+      ],
+      "meanings": [
+        {
+          "definition": "Einen Vorgang oder eine Handlung vorzeitig beenden oder nicht weiterführen.",
+          "definition_en": "To end a process or action prematurely or not to continue it.",
+          "examples": [
+            "Wir müssen die Baustelle abbrechen, weil das Geld nicht reicht.",
+            "Er hat den Anruf abgebrochen."
+          ],
+          "examples_en": [
+            "We have to cancel the construction site because the money is not enough.",
+            "He hung up the phone."
+          ],
+          "notes": "Unregelmäßiges Verb."
+        },
+        {
+          "definition": "Etwas Festes physisch abtrennen oder zerstören.",
+          "definition_en": "To physically detach or destroy something solid.",
+          "examples": [
+            "Der Ast ist vom Baum abgebrochen.",
+            "Sie hat sich den Finger abgebrochen."
+          ],
+          "examples_en": [
+            "The branch broke off the tree.",
+            "She broke her finger."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "unregelmäßig",
+        "trennbar"
+      ],
+      "origin": "mittelhochdeutsch",
+      "etymology": "von ab- und brechen",
+      "forms": {
+        "Präsens": "ich breche ab, du brichst ab, er/sie/es bricht ab, wir brechen ab, ihr brecht ab, sie/Sie brechen ab",
+        "Präteritum": "ich brach ab, du brachst ab, er/sie/es brach ab, wir brachen ab, ihr bracht ab, sie/Sie brachen ab",
+        "Perfekt": "hat abgebrochen"
+      },
+      "related": [
+        "brechen",
+        "Abbruch"
+      ],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-abbrennen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abbrennen",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "mittel",
+      "translations": [
+        "to burn down",
+        "to burn up",
+        "to burn out"
+      ],
+      "synonyms": [
+        "verbrennen",
+        "ver燃nen"
+      ],
+      "synonyms_en": [
+        "to burn down",
+        "to consume"
+      ],
+      "antonyms": [
+        "aufbauen",
+        "erlöschen"
+      ],
+      "meanings": [
+        {
+          "definition": "Vollständig durch Feuer zerstören oder zerstört werden.",
+          "definition_en": "To destroy completely by fire or to be destroyed by fire.",
+          "examples": [
+            "Der Waldbrand hat das ganze Dorf abgebrannt.",
+            "Das Haus ist bei einem Blitzschlag abgebrannt."
+          ],
+          "examples_en": [
+            "The forest fire burned down the whole village.",
+            "The house burned down due to a lightning strike."
+          ],
+          "notes": "Unregelmäßiges Verb. Trennbar."
+        },
+        {
+          "definition": "Sich durch Verbrennung verbrauchen (z.B. Treibstoff, Kerze).",
+          "definition_en": "To be consumed by burning (e.g., fuel, candle).",
+          "examples": [
+            "Die Kerze ist schnell abgebrannt.",
+            "Der Motor hat viel Benzin abgebrannt."
+          ],
+          "examples_en": [
+            "The candle burned out quickly.",
+            "The engine burned a lot of gasoline."
+          ],
+          "notes": ""
+        }
+      ],
+      "tags": [
+        "Feuer",
+        "Zerstörung",
+        "Verbrauch"
+      ],
+      "origin": "germanisch",
+      "etymology": "Von 'ab' + 'brennen'",
+      "forms": {
+        "Präsens": "brennt ab",
+        "Präteritum": "brannte ab",
+        "Perfekt": "hat abgebrannt"
+      },
+      "related": [
+        "Feuer",
+        "Brand",
+        "Flamme"
+      ],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-abfliessen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abfließen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "selten",
+      "translations": [
+        "to flow away",
+        "to drain",
+        "to run off"
+      ],
+      "synonyms": [
+        "ablaufen",
+        "ablaufen"
+      ],
+      "synonyms_en": [
+        "to drain",
+        "to flow off"
+      ],
+      "antonyms": [
+        "aufstauen",
+        "sich sammeln"
+      ],
+      "meanings": [
+        {
+          "definition": "Flüssigkeit oder Gas von einem Ort wegströmen oder ablaufen",
+          "definition_en": "to flow away or drain from a place",
+          "examples": [
+            "Das Wasser fließt langsam aus dem Becken ab.",
+            "Der Regen fließt über die Straße ab."
+          ],
+          "examples_en": [
+            "The water slowly drains from the pool.",
+            "The rain runs off the street."
+          ],
+          "notes": "Wird oft in technischen oder naturwissenschaftlichen Kontexten verwendet."
+        }
+      ],
+      "tags": [
+        "Physik",
+        "Technik",
+        "Wasser"
+      ],
+      "origin": "mittelhochdeutsch",
+      "etymology": "von ab- + fließen",
+      "forms": {
+        "Präsens": "fließt ab",
+        "Präteritum": "floss ab",
+        "Perfekt": "ist abgeflossen"
+      },
+      "related": [
+        "Fluss",
+        "Abfluss",
+        "fließen"
+      ],
+      "notes": "",
+      "source": "allsafe"
+    },
+    {
+      "id": "de-verb-abfragen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abfragen",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "mittel",
+      "translations": [
+        "to query",
+        "to ask",
+        "to poll"
+      ],
+      "synonyms": [
+        "befragen",
+        "erfragen",
+        "abfragen"
+      ],
+      "synonyms_en": [
+        "to question",
+        "to inquire"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "Jemandem eine Frage stellen, um Informationen zu erhalten.",
+          "definition_en": "To ask someone a question in order to obtain information.",
+          "examples": [
+            "Der Lehrer hat die Schüler nach dem Vokabeltest abgefragt.",
+            "Wir müssen die Kunden regelmäßig zu ihrer Zufriedenheit abfragen."
+          ],
+          "examples_en": [
+            "The teacher quizzed the students after the vocabulary test.",
+            "We need to regularly poll customers about their satisfaction."
+          ],
+          "notes": ""
+        },
+        {
+          "definition": "Daten aus einem Speicher oder einer Datenbank lesen.",
+          "definition_en": "To read data from a storage device or database.",
+          "examples": [
+            "Das Programm fragt die Sensordaten ab.",
+            "Bitte fragen Sie die aktuelle Temperatur ab."
+          ],
+          "examples_en": [
+            "The program queries the sensor data.",
+            "Please query the current temperature."
+          ],
+          "notes": "Technischer Kontext (Informatik)."
+        }
+      ],
+      "tags": [
+        "Kommunikation",
+        "Informatik"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "ich frage ab, du fragst ab, er/sie/es fragt ab, wir fragen ab, ihr fragt ab, sie/Sie fragen ab",
+        "Präteritum": "ich fragte ab, du fragtest ab, er/sie/es fragte ab, wir fragten ab, ihr fragtet ab, sie/Sie fragten ab",
+        "Perfekt": "hat abgefragt"
+      },
+      "related": [
+        "Frage",
+        "Datenbank"
+      ],
+      "notes": "",
+      "source": "allsafe"
     }
   ]
 }
