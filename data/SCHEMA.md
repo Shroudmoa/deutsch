@@ -104,8 +104,13 @@ Eine Datei enthält entweder eine Liste oder ein Objekt mit `entries`:
 ## Neuen Eintrag anlegen
 
 1. Im TUI `a` drücken und das Formular ausfüllen (`Ctrl-S` speichert), **oder**
-   die passende Datei wählen, z. B. `data/de/verbs.json`.
-2. Objekt in `entries` einfügen (oder eine neue Datei anlegen).
+   rohes JSON direkt dumpen: `python3 app.py --add < eintrag.json`
+   (oder `cat eintrag.json | python3 app.py --add`, oder `--add` und JSON
+   per Hand einfügen + `Ctrl-D`). Im TUI: `A` drücken, einfügen, `Ctrl-D`.
+   Ohne Formular, ohne Komma-Regeln, ohne `entries`-Wrapper — `lang` und
+   `type` bestimmen die Zieldatei. Auch mehrere Einträge auf einmal.
+2. Wer von Hand schreibt: passende Datei wählen, z. B. `data/de/verbs.json`,
+   Objekt in `entries` einfügen (oder eine neue Datei anlegen).
 3. `python3 app.py --check` — prüft IDs, Sprache und Typ.
 4. `python3 app.py --stats` — zeigt die neuen Zähler.
 5. `python3 app.py -q "dein wort"` — kurz testen.

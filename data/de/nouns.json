@@ -14585,6 +14585,166 @@
       "related": [],
       "notes": "",
       "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-noun-vorfahrt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Vorfahrt",
+      "pos": "Nomen",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "right of way",
+        "priority"
+      ],
+      "synonyms": [
+        "Vorrang",
+        "Priorität"
+      ],
+      "synonyms_en": [
+        "right of way",
+        "priority",
+        "precedence"
+      ],
+      "antonyms": [
+        "Nachrang"
+      ],
+      "meanings": [
+        {
+          "definition": "Das Recht, im Straßenverkehr vor anderen Verkehrsteilnehmern fahren zu dürfen.",
+          "definition_en": "The right to proceed before other road users at an intersection or junction.",
+          "examples": [
+            "An dieser Kreuzung hat der Verkehr von rechts Vorfahrt.",
+            "Du musst dem Bus Vorfahrt gewähren.",
+            "Die Vorfahrt wird durch Verkehrszeichen geregelt."
+          ],
+          "examples_en": [
+            "At this intersection, traffic coming from the right has the right of way.",
+            "You must give way to the bus.",
+            "The right of way is regulated by traffic signs."
+          ],
+          "notes": "Die Grundregel lautet in Deutschland grundsätzlich: rechts vor links, sofern keine Verkehrszeichen oder anderen Regeln etwas anderes bestimmen."
+        },
+        {
+          "definition": "Der Vorrang einer Person oder Sache gegenüber einer anderen.",
+          "definition_en": "Priority or precedence given to someone or something over another.",
+          "examples": [
+            "Die Sicherheit hat immer Vorfahrt.",
+            "Bei dieser Entscheidung muss die Vernunft Vorfahrt haben."
+          ],
+          "examples_en": [
+            "Safety always takes priority.",
+            "Reason must take precedence in this decision."
+          ],
+          "notes": "Auch im übertragenen Sinne gebräuchlich."
+        }
+      ],
+      "tags": [
+        "verkehr",
+        "straßenverkehr",
+        "führerschein",
+        "verkehrsregeln",
+        "grundwortschatz"
+      ],
+      "origin": "Zusammensetzung aus vor und Fahrt.",
+      "etymology": "Abgeleitet von fahren mit der Bedeutung, dass jemand vor einem anderen fahren darf.",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Vorfahrten",
+        "Genitiv": "der Vorfahrt",
+        "Dativ": "der Vorfahrt",
+        "Akkusativ": "die Vorfahrt"
+      },
+      "related": [
+        "die Vorfahrtsregel",
+        "Vorfahrt gewähren",
+        "rechts vor links",
+        "der Vorrang",
+        "die Kreuzung"
+      ],
+      "notes": "Typischer Begriff aus dem deutschen Straßenverkehr. Häufige Verbindung: Vorfahrt haben, Vorfahrt gewähren, die Vorfahrt beachten.",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-vorfahrt-2",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "die Vorfahrt",
+      "pos": "Nomen",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "right of way",
+        "priority"
+      ],
+      "synonyms": [
+        "Vorrang",
+        "Priorität"
+      ],
+      "synonyms_en": [
+        "right of way",
+        "priority",
+        "precedence"
+      ],
+      "antonyms": [
+        "Nachrang"
+      ],
+      "meanings": [
+        {
+          "definition": "Das Recht, im Straßenverkehr vor anderen Verkehrsteilnehmern fahren zu dürfen.",
+          "definition_en": "The right to proceed before other road users at an intersection or junction.",
+          "examples": [
+            "An dieser Kreuzung hat der Verkehr von rechts Vorfahrt.",
+            "Du musst dem Bus Vorfahrt gewähren.",
+            "Die Vorfahrt wird durch Verkehrszeichen geregelt."
+          ],
+          "examples_en": [
+            "At this intersection, traffic coming from the right has the right of way.",
+            "You must give way to the bus.",
+            "The right of way is regulated by traffic signs."
+          ],
+          "notes": "Die Grundregel lautet in Deutschland grundsätzlich: rechts vor links, sofern keine Verkehrszeichen oder anderen Regeln etwas anderes bestimmen."
+        },
+        {
+          "definition": "Der Vorrang einer Person oder Sache gegenüber einer anderen.",
+          "definition_en": "Priority or precedence given to someone or something over another.",
+          "examples": [
+            "Die Sicherheit hat immer Vorfahrt.",
+            "Bei dieser Entscheidung muss die Vernunft Vorfahrt haben."
+          ],
+          "examples_en": [
+            "Safety always takes priority.",
+            "Reason must take precedence in this decision."
+          ],
+          "notes": "Auch im übertragenen Sinne gebräuchlich."
+        }
+      ],
+      "tags": [
+        "verkehr",
+        "straßenverkehr",
+        "führerschein",
+        "verkehrsregeln",
+        "grundwortschatz"
+      ],
+      "origin": "Zusammensetzung aus vor und Fahrt.",
+      "etymology": "Abgeleitet von fahren mit der Bedeutung, dass jemand vor einem anderen fahren darf.",
+      "forms": {
+        "Artikel": "die",
+        "Plural": "die Vorfahrten",
+        "Genitiv": "der Vorfahrt",
+        "Dativ": "der Vorfahrt",
+        "Akkusativ": "die Vorfahrt"
+      },
+      "related": [
+        "die Vorfahrtsregel",
+        "Vorfahrt gewähren",
+        "rechts vor links",
+        "der Vorrang",
+        "die Kreuzung"
+      ],
+      "notes": "Typischer Begriff aus dem deutschen Straßenverkehr. Häufige Verbindung: Vorfahrt haben, Vorfahrt gewähren, die Vorfahrt beachten.",
+      "source": "seed"
     }
   ]
 }

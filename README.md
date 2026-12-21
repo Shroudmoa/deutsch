@@ -23,13 +23,36 @@ python3 app.py -q geben            # Klartext-Suche statt TUI
 python3 app.py --json -q give      # JSON-Ausgabe
 python3 app.py --stats             # Zähler pro Sprache/Typ
 python3 app.py --check             # Daten validieren
+python3 app.py --add               # rohes JSON von stdin nach data/ dumpen
+python3 app.py --add entry.json    # …aus einer Datei
 ```
+
+### Eintrag dumpen
+
+Rohes JSON an `app.py` geben — kein Formular, keine Komma-Regeln, kein
+`entries`-Wrapper nötig. Python legt das Objekt anhand von `lang` und `type`
+in die passende Datei unter `data/<sprache>/<typ>.json`:
+
+```sh
+cat entry.json | python3 app.py --add
+python3 app.py --add < entry.json
+python3 app.py --add               # dann JSON einfügen, Ctrl-D
+```
+
+Im TUI geht dasselbe mit **`A`**: curses kurz verlassen, JSON einfügen,
+`Ctrl-D` — die Einträge landen direkt in `data/`, das TUI springt auf den
+ersten zurück.
+
+Ein einzelnes Objekt, eine Liste oder `{"entries": [...]}` funktionieren —
+auch 2 oder 3 Einträge auf einmal.
+Eine fehlende `id` wird aus `lang-type-lemma` gebaut, Kollisionen bekommen
+`-2`, `-3`, … angehängt.
 
 Tasten im TUI: `j/k` bewegen · `/` suchen · `l` Sprache · `t` Typ ·
 `s` Study-Modus · `space` aufdecken · `f` Favorit · `F` nur Favoriten ·
 `c` kopieren · `r` zufällig · `p` Detail groß · `J/K` Detail scrollen ·
-`e` bearbeiten · `a` hinzufügen · `E` rohes JSON · `d d` löschen ·
-`?` Hilfe · `q` beenden.
+`e` bearbeiten · `a` hinzufügen (Formular) · `A` JSON dumpen ·
+`E` rohes JSON · `d d` löschen · `?` Hilfe · `q` beenden.
 
 Datenformat und neue Einträge: **[`data/SCHEMA.md`](data/SCHEMA.md)**.
 Die alten Redewendungen wurden mit `tools/import_redewendungen.py` nach
@@ -95,6 +118,7 @@ Korrekturen und Ergänzungen sind willkommen.
 
 - `e` — aktuellen Eintrag im Formular bearbeiten
 - `a` — neuen Eintrag im Formular anlegen
+- `A` — rohes JSON direkt dumpen (ein oder mehrere Einträge, `Ctrl-D` beendet die Eingabe)
 - `E` — denselben Eintrag als rohes JSON in `$EDITOR` öffnen (`$VISUAL` hat Vorrang)
 - `d` `d` — aktuellen Eintrag löschen (zweimal `d`, wie in Vim)
 - `p` — Detail-Panel auf die volle Breite schalten

@@ -471,6 +471,16 @@ def write_data_file(path: Path, wrapper: dict | None, items: list, wrapped: bool
     tmp.replace(path)
 
 
+def append_item(path: Path, item: dict) -> None:
+    """Append one raw entry to path, keeping a {'entries': [...]} wrapper intact."""
+    if path.exists():
+        wrapper, items, wrapped = read_data_file(path)
+    else:
+        wrapper, items, wrapped = {"entries": []}, [], True
+    items.append(item)
+    write_data_file(path, wrapper, items, wrapped)
+
+
 # ---------------------------------------------------------------------------
 # search / filtering
 # ---------------------------------------------------------------------------
@@ -718,6 +728,96 @@ def do_check(data_dir: Path, entries: list[dict], problems: list[str]) -> int:
     return 0
 
 
+def dump_items(text: str) -> list[dict]:
+    """Parse a dump: one object, a list of objects, or {"entries": [...]}."""
+    if not text.strip():
+        raise ValueError("no JSON pasted")
+    try:
+        data = json.loads(text)
+    except Exception as exc:  # noqa: BLE001
+        raise ValueError(f"invalid JSON: {exc}") from exc
+    if isinstance(data, dict) and isinstance(data.get("entries"), list):
+        items = data["entries"]
+    elif isinstance(data, list):
+        items = data
+    else:
+        items = [data]
+    if not items:
+        raise ValueError("no entries")
+    for index, item in enumerate(items):
+        if not isinstance(item, dict):
+            raise ValueError(f"item {index} is not a JSON object")
+    return items
+
+
+def prepare_dump(
+    data_dir: Path, items: list[dict], entries: list[dict], taken: set[str] | None = None
+) -> list[tuple[Path, dict, str]]:
+    """Route each item to its file and give it a free id — no field rewriting."""
+    if taken is None:
+        taken = {entry["id"] for entry in entries}
+    prepared: list[tuple[Path, dict, str]] = []
+    for index, item in enumerate(items):
+        lang = _LANG_ALIASES.get(
+            str(item.get("lang") or item.get("language") or "").strip().lower()
+        )
+        etype = _TYPE_ALIASES.get(
+            str(item.get("type") or item.get("kind") or "").strip().lower()
+        )
+        if not lang or not etype:
+            raise ValueError(f"item {index} needs 'lang' (de/en) and 'type'")
+        lemma = str(item.get("lemma") or item.get("word") or "").strip()
+        base_id = str(item.get("id") or "").strip() or f"{lang}-{etype}-{slug(lemma)}"
+        entry_id = base_id
+        suffix = 2
+        while entry_id in taken:
+            entry_id = f"{base_id}-{suffix}"
+            suffix += 1
+        item["id"] = entry_id
+        taken.add(entry_id)
+        prepared.append((target_path(data_dir, lang, etype), item, lemma or entry_id))
+    return prepared
+
+
+def write_dump(prepared: list[tuple[Path, dict, str]]) -> None:
+    for path, item, _label in prepared:
+        append_item(path, item)
+
+
+def do_add(data_dir: Path, source: str, entries: list[dict]) -> int:
+    """Dump raw JSON into data/<lang>/<type>.json — no form, no comma rules."""
+    if source in ("", "-"):
+        if sys.stdin.isatty():
+            print("paste JSON, Ctrl-D when done", file=sys.stderr)
+        try:
+            text = sys.stdin.read()
+        except Exception as exc:  # noqa: BLE001
+            print(f"error: cannot read stdin: {exc}", file=sys.stderr)
+            return 1
+    else:
+        try:
+            text = Path(source).read_text(encoding="utf-8")
+        except Exception as exc:  # noqa: BLE001
+            print(f"error: cannot read {source}: {exc}", file=sys.stderr)
+            return 1
+
+    try:
+        prepared = prepare_dump(data_dir, dump_items(text), entries)
+        write_dump(prepared)
+    except ValueError as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+    except Exception as exc:  # noqa: BLE001
+        print(f"error: could not write: {exc}", file=sys.stderr)
+        return 1
+
+    for path, _item, label in prepared:
+        shown = path.relative_to(data_dir.parent) if data_dir.parent in path.parents else path
+        print(f"added '{label}' → {shown}")
+    print(f"{len(prepared)} added")
+    return 0
+
+
 # ---------------------------------------------------------------------------
 # TUI
 # ---------------------------------------------------------------------------
@@ -845,12 +945,7 @@ class TUI:
             self.message = f"data warning: {problems[0]}"[:120]
 
     def append_entry(self, path: Path, item: dict) -> None:
-        if path.exists():
-            wrapper, items, wrapped = read_data_file(path)
-        else:
-            wrapper, items, wrapped = {"entries": []}, [], True
-        items.append(item)
-        write_data_file(path, wrapper, items, wrapped)
+        append_item(path, item)
 
     def edit_json(self, payload: dict) -> dict | None:
         """Open the entry in $EDITOR and parse it back."""
@@ -1383,6 +1478,37 @@ class TUI:
         self.reload(select_id=entry_id)
         self.message = f"added '{saved['lemma']}'"
 
+    def dump_raw(self) -> None:
+        """Leave curses, paste raw JSON (1–3 entries, Ctrl-D), file it away."""
+        import curses
+
+        curses.def_prog_mode()
+        curses.endwin()
+        try:
+            print("paste JSON (one or several entries), Ctrl-D when done · Ctrl-C cancels", flush=True)
+            try:
+                text = sys.stdin.read()
+            except KeyboardInterrupt:
+                text = ""
+        finally:
+            curses.reset_prog_mode()
+            self.stdscr.refresh()
+        if not text.strip():
+            self.message = "dump cancelled"
+            return
+        try:
+            prepared = prepare_dump(self.data_dir, dump_items(text), self.entries)
+            write_dump(prepared)
+        except ValueError as exc:
+            self.message = f"dump failed: {exc}"[:120]
+            return
+        except Exception as exc:  # noqa: BLE001
+            self.message = f"dump failed: {exc}"[:120]
+            return
+        self.reload(select_id=prepared[0][1]["id"])
+        count = len(prepared)
+        self.message = f"dumped {count} entr{'y' if count == 1 else 'ies'}"
+
     def delete_current(self) -> None:
         entry = self.current()
         if not entry:
@@ -1618,11 +1744,11 @@ class TUI:
             help_attr = self.attr("orange", curses.A_BOLD)
         else:
             if width >= 110:
-                help_text = "j/k move  / search  l lang  t type  s study  f fav  p detail  e edit  a add  d d del  ? help  q quit"
+                help_text = "j/k move  / search  l lang  t type  s study  f fav  p detail  e edit  a add  A dump  d d del  ? help  q quit"
             elif width >= 88:
-                help_text = "j/k  /  l lang  t type  s study  p detail  e edit  a add  ? help  q quit"
+                help_text = "j/k  /  l lang  t type  s study  p detail  e edit  a add  A dump  ? help  q quit"
             else:
-                help_text = "j/k  /  l  t  s  p  e  a  ?  q"
+                help_text = "j/k  /  l  t  s  p  e  a  A  ?  q"
             help_attr = dim
         position = f"{self.selected + 1 if self.filtered else 0}/{len(self.filtered)}"
         position_x = max(0, width - disp_width(position) - 1)
@@ -1990,6 +2116,7 @@ class TUI:
             ("p", "full-width detail panel"),
             ("e / a", "edit / add entry (form)"),
             ("E", "edit the raw JSON in $EDITOR"),
+            ("A", "dump raw JSON (paste, Ctrl-D) — one or several entries"),
             ("d d", "delete entry (twice)"),
             ("?", "this help"),
             ("q", "quit"),
@@ -2133,6 +2260,8 @@ class TUI:
             self.open_form("edit")
         elif ch == "a":
             self.open_form("add")
+        elif ch == "A":
+            self.dump_raw()
         elif ch == "E":
             self.edit_current_raw()
         elif ch == "d":
@@ -2214,6 +2343,10 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--favorites", action="store_true", help="only favorites")
     parser.add_argument("--check", action="store_true", help="validate data and exit")
     parser.add_argument("--stats", action="store_true", help="print counts and exit")
+    parser.add_argument(
+        "--add", "--dump", dest="add", nargs="?", const="-", metavar="FILE",
+        help="dump raw JSON from stdin or FILE into data and exit (no form, no comma rules)",
+    )
     return parser
 
 
@@ -2221,6 +2354,8 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     entries, problems = load_entries(args.data_dir)
 
+    if args.add is not None:
+        return do_add(args.data_dir, args.add, entries)
     if args.check:
         return do_check(args.data_dir, entries, problems)
     if args.stats:
