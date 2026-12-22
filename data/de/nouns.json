@@ -14745,6 +14745,579 @@
       ],
       "notes": "Typischer Begriff aus dem deutschen Straßenverkehr. Häufige Verbindung: Vorfahrt haben, Vorfahrt gewähren, die Vorfahrt beachten.",
       "source": "seed"
+    },
+    {
+      "id": "de-noun-der-griff-2",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Griff",
+      "pos": "Nomen",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "grip",
+        "handle",
+        "grasp"
+      ],
+      "synonyms": [
+        "Haltegriff",
+        "Handgriff"
+      ],
+      "synonyms_en": [
+        "grip",
+        "handle"
+      ],
+      "antonyms": [
+        "Loslassen"
+      ],
+      "meanings": [
+        {
+          "definition": "das Greifen mit der Hand oder die Art, etwas festzuhalten",
+          "definition_en": "the act of gripping something or the way something is held",
+          "examples": [
+            "Er hatte den Griff fest um das Seil geschlossen.",
+            "Der Griff der Tasche ist kaputt."
+          ],
+          "examples_en": [
+            "He had a firm grip on the rope.",
+            "The handle of the bag is broken."
+          ],
+          "notes": "Plural: die Griffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Griffe"
+      },
+      "related": [
+        "greifen",
+        "Handgriff",
+        "Zugriff"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-zugriff-2",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Zugriff",
+      "pos": "Nomen",
+      "level": "B1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "access",
+        "access to",
+        "grip"
+      ],
+      "synonyms": [
+        "Zugang",
+        "Zugangsberechtigung"
+      ],
+      "synonyms_en": [
+        "access",
+        "control"
+      ],
+      "antonyms": [
+        "Ausschluss",
+        "Sperrung"
+      ],
+      "meanings": [
+        {
+          "definition": "die Möglichkeit, auf etwas zuzugreifen oder etwas zu benutzen",
+          "definition_en": "the ability or permission to access or use something",
+          "examples": [
+            "Nur Mitarbeiter haben Zugriff auf diese Daten.",
+            "Der Zugriff auf das Konto wurde gesperrt."
+          ],
+          "examples_en": [
+            "Only employees have access to this data.",
+            "Access to the account was blocked."
+          ],
+          "notes": "Plural: die Zugriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Zugriffe"
+      },
+      "related": [
+        "greifen",
+        "der Griff",
+        "zugreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-angriff",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Angriff",
+      "pos": "Nomen",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "attack",
+        "assault"
+      ],
+      "synonyms": [
+        "Attacke",
+        "Überfall",
+        "Ansturm"
+      ],
+      "synonyms_en": [
+        "attack",
+        "assault"
+      ],
+      "antonyms": [
+        "Verteidigung",
+        "Abwehr"
+      ],
+      "meanings": [
+        {
+          "definition": "eine aggressive Handlung gegen eine Person, Gruppe oder Sache",
+          "definition_en": "an aggressive action against a person, group or thing",
+          "examples": [
+            "Der Angriff kam völlig überraschend.",
+            "Die Mannschaft ging zum Angriff über."
+          ],
+          "examples_en": [
+            "The attack came as a complete surprise.",
+            "The team went on the offensive."
+          ],
+          "notes": "Plural: die Angriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Angriffe"
+      },
+      "related": [
+        "angreifen",
+        "der Gegenangriff",
+        "der Griff"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-eingriff",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Eingriff",
+      "pos": "Nomen",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "intervention",
+        "interference",
+        "operation"
+      ],
+      "synonyms": [
+        "Intervention",
+        "Einmischung"
+      ],
+      "synonyms_en": [
+        "intervention",
+        "interference"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine aktive Einflussnahme auf einen Vorgang oder eine Situation; auch eine medizinische Operation",
+          "definition_en": "an intervention in a process or situation; also a medical operation",
+          "examples": [
+            "Der Eingriff der Polizei war notwendig.",
+            "Der chirurgische Eingriff verlief problemlos."
+          ],
+          "examples_en": [
+            "Police intervention was necessary.",
+            "The surgical operation went smoothly."
+          ],
+          "notes": "Plural: die Eingriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Eingriffe"
+      },
+      "related": [
+        "eingreifen",
+        "der Angriff",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-uebergriff",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Übergriff",
+      "pos": "Nomen",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "assault",
+        "act of aggression",
+        "abuse"
+      ],
+      "synonyms": [
+        "Überfall",
+        "Attacke",
+        "Belästigung"
+      ],
+      "synonyms_en": [
+        "assault",
+        "abuse"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine unerlaubte oder gewaltsame Handlung gegen eine andere Person",
+          "definition_en": "an unauthorized or violent act against another person",
+          "examples": [
+            "Der Übergriff wurde sofort gemeldet.",
+            "Die Polizei ermittelt wegen eines sexuellen Übergriffs."
+          ],
+          "examples_en": [
+            "The assault was reported immediately.",
+            "The police are investigating a sexual assault."
+          ],
+          "notes": "Plural: die Übergriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Übergriffe"
+      },
+      "related": [
+        "übergreifen",
+        "angreifen",
+        "der Angriff"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-durchgriff",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Durchgriff",
+      "pos": "Nomen",
+      "level": "C1",
+      "frequency": "gelegentlich",
+      "translations": [
+        "decisive action",
+        "firm intervention"
+      ],
+      "synonyms": [
+        "Einschreiten",
+        "Maßnahme"
+      ],
+      "synonyms_en": [
+        "decisive intervention"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein entschlossenes und konsequentes Eingreifen",
+          "definition_en": "a decisive and firm intervention",
+          "examples": [
+            "Die Situation erforderte einen schnellen Durchgriff."
+          ],
+          "examples_en": [
+            "The situation required swift decisive action."
+          ],
+          "notes": "Plural: die Durchgriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Durchgriffe"
+      },
+      "related": [
+        "durchgreifen",
+        "der Eingriff"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-handgriff",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Handgriff",
+      "pos": "Nomen",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "handle",
+        "manual action",
+        "grip"
+      ],
+      "synonyms": [
+        "Griff",
+        "Handhabung"
+      ],
+      "synonyms_en": [
+        "handle",
+        "manual operation"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Bewegung oder Tätigkeit, die mit der Hand ausgeführt wird; auch ein Teil zum Festhalten",
+          "definition_en": "an action performed with the hand or a part designed to be held",
+          "examples": [
+            "Mit wenigen Handgriffen war das Fahrrad repariert.",
+            "Der Handgriff ist locker."
+          ],
+          "examples_en": [
+            "The bicycle was repaired with just a few movements.",
+            "The handle is loose."
+          ],
+          "notes": "Plural: die Handgriffe."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Handgriffe"
+      },
+      "related": [
+        "der Griff",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-zugriffsschutz",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Zugriffsschutz",
+      "pos": "Nomen",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "access protection",
+        "access control"
+      ],
+      "synonyms": [
+        "Zugangsschutz",
+        "Zugriffskontrolle"
+      ],
+      "synonyms_en": [
+        "access control",
+        "access protection"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "technische oder organisatorische Maßnahmen, die einen unberechtigten Zugriff verhindern",
+          "definition_en": "technical or organizational measures that prevent unauthorized access",
+          "examples": [
+            "Der Zugriffsschutz schützt vertrauliche Daten."
+          ],
+          "examples_en": [
+            "Access protection safeguards confidential data."
+          ],
+          "notes": "Plural: die Zugriffsschutzmaßnahmen; Zugriffsschutz selbst wird meist ohne Plural verwendet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "zusammensetzung"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "meist kein Plural"
+      },
+      "related": [
+        "der Zugriff",
+        "zugreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-griffwechsel",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Griffwechsel",
+      "pos": "Nomen",
+      "level": "C1",
+      "frequency": "gelegentlich",
+      "translations": [
+        "change of grip",
+        "grip change"
+      ],
+      "synonyms": [
+        "Wechsel des Griffs"
+      ],
+      "synonyms_en": [
+        "change of grip"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "das Wechseln der Handposition oder der Art, etwas festzuhalten",
+          "definition_en": "the act of changing one's hand position or way of holding something",
+          "examples": [
+            "Beim Klettern ist ein schneller Griffwechsel wichtig."
+          ],
+          "examples_en": [
+            "A quick change of grip is important when climbing."
+          ],
+          "notes": "Plural: die Griffwechsel."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "zusammensetzung"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Griffwechsel"
+      },
+      "related": [
+        "der Griff",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-griffpunkt",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Griffpunkt",
+      "pos": "Nomen",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "grip point",
+        "holding point"
+      ],
+      "synonyms": [
+        "Haltepunkt"
+      ],
+      "synonyms_en": [
+        "grip point",
+        "holding point"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "eine Stelle, an der man etwas greifen oder festhalten kann",
+          "definition_en": "a point where something can be gripped or held",
+          "examples": [
+            "Der Griffpunkt am Werkzeug bietet besseren Halt."
+          ],
+          "examples_en": [
+            "The grip point on the tool provides a better hold."
+          ],
+          "notes": "Plural: die Griffpunkte."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "zusammensetzung"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Plural": "die Griffpunkte"
+      },
+      "related": [
+        "der Griff",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-noun-der-griffins",
+      "lang": "de",
+      "type": "noun",
+      "lemma": "der Griff ins Leere",
+      "pos": "Nomen",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "a grab at nothing",
+        "a futile attempt"
+      ],
+      "synonyms": [
+        "Fehlgriff",
+        "misslungener Versuch"
+      ],
+      "synonyms_en": [
+        "futile attempt",
+        "failure"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein Versuch, etwas zu erreichen oder zu greifen, der erfolglos bleibt",
+          "definition_en": "an attempt to reach or grasp something that fails",
+          "examples": [
+            "Sein Griff ins Leere kostete ihn die letzte Chance."
+          ],
+          "examples_en": [
+            "His futile attempt cost him his last chance."
+          ],
+          "notes": "Feste Wendung, die als nominale Einheit verwendet wird."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "wendung"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "der Griff",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
     }
   ]
 }

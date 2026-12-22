@@ -4910,6 +4910,527 @@
       "related": [],
       "notes": "",
       "source": "allsafe-skeleton"
+    },
+    {
+      "id": "de-adjective-ergreifend",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "ergreifend",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "moving",
+        "touching",
+        "deeply affecting"
+      ],
+      "synonyms": [
+        "bewegend",
+        "rührend",
+        "anrührend"
+      ],
+      "synonyms_en": [
+        "moving",
+        "touching"
+      ],
+      "antonyms": [
+        "unbewegend",
+        "nüchtern"
+      ],
+      "meanings": [
+        {
+          "definition": "starke Gefühle auslösend oder emotional berührend",
+          "definition_en": "causing strong emotions or deeply touching someone",
+          "examples": [
+            "Das war eine ergreifende Geschichte.",
+            "Ihre Rede war unglaublich ergreifend."
+          ],
+          "examples_en": [
+            "That was a moving story.",
+            "Her speech was incredibly touching."
+          ],
+          "notes": "Von ergreifen abgeleitet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "ergreifen",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-begriffen",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "begriffen",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "understood",
+        "comprehended"
+      ],
+      "synonyms": [
+        "verstanden",
+        "erfasst"
+      ],
+      "synonyms_en": [
+        "understood",
+        "comprehended"
+      ],
+      "antonyms": [
+        "unverstanden"
+      ],
+      "meanings": [
+        {
+          "definition": "geistig verstanden oder inhaltlich erfasst",
+          "definition_en": "understood or mentally comprehended",
+          "examples": [
+            "Der Zusammenhang ist jetzt begriffen."
+          ],
+          "examples_en": [
+            "The connection is now understood."
+          ],
+          "notes": "Partizip II von begreifen."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen",
+        "partizip"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "begreifen",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-unbegreiflich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "unbegreiflich",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "incomprehensible",
+        "unbelievable",
+        "inexplicable"
+      ],
+      "synonyms": [
+        "unverständlich",
+        "unerklärlich",
+        "rätselhaft"
+      ],
+      "synonyms_en": [
+        "incomprehensible",
+        "unfathomable"
+      ],
+      "antonyms": [
+        "verständlich",
+        "begreiflich"
+      ],
+      "meanings": [
+        {
+          "definition": "so ungewöhnlich oder kompliziert, dass man etwas kaum verstehen kann",
+          "definition_en": "so unusual or complicated that something is difficult to understand",
+          "examples": [
+            "Sein Verhalten ist für mich unbegreiflich.",
+            "Es ist unbegreiflich, wie das passieren konnte."
+          ],
+          "examples_en": [
+            "His behavior is incomprehensible to me.",
+            "It is unbelievable how that could happen."
+          ],
+          "notes": "Von begreifen abgeleitet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "begreifen",
+        "begreiflich"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-begreiflich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "begreiflich",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "understandable",
+        "comprehensible"
+      ],
+      "synonyms": [
+        "verständlich",
+        "nachvollziehbar",
+        "einleuchtend"
+      ],
+      "synonyms_en": [
+        "understandable",
+        "comprehensible"
+      ],
+      "antonyms": [
+        "unbegreiflich",
+        "unverständlich"
+      ],
+      "meanings": [
+        {
+          "definition": "leicht oder überhaupt verständlich",
+          "definition_en": "possible to understand or comprehend",
+          "examples": [
+            "Seine Reaktion ist durchaus begreiflich.",
+            "Das ist unter diesen Umständen begreiflich."
+          ],
+          "examples_en": [
+            "His reaction is quite understandable.",
+            "That is understandable under these circumstances."
+          ],
+          "notes": "Von begreifen abgeleitet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "begreifen",
+        "unbegreiflich"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-angreifbar",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "angreifbar",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "vulnerable",
+        "attackable",
+        "open to criticism"
+      ],
+      "synonyms": [
+        "verwundbar",
+        "verletzlich",
+        "kritisierbar"
+      ],
+      "synonyms_en": [
+        "vulnerable",
+        "defenseless"
+      ],
+      "antonyms": [
+        "unangreifbar",
+        "geschützt"
+      ],
+      "meanings": [
+        {
+          "definition": "so beschaffen, dass jemand oder etwas angegriffen oder kritisiert werden kann",
+          "definition_en": "capable of being attacked or criticized",
+          "examples": [
+            "Seine Argumentation ist leicht angreifbar.",
+            "Das System ist von außen angreifbar."
+          ],
+          "examples_en": [
+            "His argument is easy to criticize.",
+            "The system is vulnerable to external attacks."
+          ],
+          "notes": "Von angreifen abgeleitet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "angreifen",
+        "unangreifbar"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-unangreifbar",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "unangreifbar",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "invulnerable",
+        "unassailable",
+        "indefensible"
+      ],
+      "synonyms": [
+        "unverwundbar",
+        "unantastbar"
+      ],
+      "synonyms_en": [
+        "unassailable",
+        "invulnerable"
+      ],
+      "antonyms": [
+        "angreifbar",
+        "verwundbar"
+      ],
+      "meanings": [
+        {
+          "definition": "nicht oder nur sehr schwer anzugreifen oder zu kritisieren",
+          "definition_en": "impossible or very difficult to attack or criticize",
+          "examples": [
+            "Seine Beweisführung ist nahezu unangreifbar."
+          ],
+          "examples_en": [
+            "His argument is almost unassailable."
+          ],
+          "notes": "Von angreifen abgeleitet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "angreifen",
+        "angreifbar"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-zugänglich",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "zugänglich",
+      "pos": "Adjektiv",
+      "level": "B1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "accessible",
+        "approachable"
+      ],
+      "synonyms": [
+        "erreichbar",
+        "offen"
+      ],
+      "synonyms_en": [
+        "accessible",
+        "approachable"
+      ],
+      "antonyms": [
+        "unzugänglich"
+      ],
+      "meanings": [
+        {
+          "definition": "leicht erreichbar oder für andere offen und verständlich",
+          "definition_en": "easy to reach or open and approachable",
+          "examples": [
+            "Das Gebäude ist für alle zugänglich."
+          ],
+          "examples_en": [
+            "The building is accessible to everyone."
+          ],
+          "notes": "Nicht direkt von greifen abgeleitet; gehört nicht zur Wortfamilie und sollte hier nicht importiert werden."
+        }
+      ],
+      "tags": [
+        "nicht-wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [],
+      "notes": "Ausgeschlossen: gehört zu gehen, nicht zu greifen.",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-aufgegriffen",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "aufgegriffen",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "picked up",
+        "taken up",
+        "adopted"
+      ],
+      "synonyms": [
+        "aufgenommen",
+        "übernommen"
+      ],
+      "synonyms_en": [
+        "adopted",
+        "taken up"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "aufgenommen, übernommen oder erneut behandelt",
+          "definition_en": "taken up, adopted or addressed again",
+          "examples": [
+            "Das aufgegriffene Thema wurde ausführlich diskutiert."
+          ],
+          "examples_en": [
+            "The topic that was taken up was discussed in detail."
+          ],
+          "notes": "Partizip II von aufgreifen, attributiv verwendet."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen",
+        "partizip"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "aufgreifen",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-angegriffen",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "angegriffen",
+      "pos": "Adjektiv",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "weakened",
+        "attacked",
+        "run-down"
+      ],
+      "synonyms": [
+        "geschwächt",
+        "mitgenommen"
+      ],
+      "synonyms_en": [
+        "weakened",
+        "run-down"
+      ],
+      "antonyms": [
+        "gesund",
+        "unversehrt"
+      ],
+      "meanings": [
+        {
+          "definition": "körperlich oder geistig geschwächt oder durch einen Angriff beschädigt",
+          "definition_en": "physically or mentally weakened or damaged by an attack",
+          "examples": [
+            "Nach der Krankheit fühlte er sich noch sehr angegriffen.",
+            "Das angegriffene Material muss ersetzt werden."
+          ],
+          "examples_en": [
+            "After the illness he still felt very run-down.",
+            "The damaged material must be replaced."
+          ],
+          "notes": "Partizip II von angreifen."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen",
+        "partizip"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "angreifen",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-adjective-eingegriffen",
+      "lang": "de",
+      "type": "adjective",
+      "lemma": "eingegriffen",
+      "pos": "Adjektiv",
+      "level": "C1",
+      "frequency": "gelegentlich",
+      "translations": [
+        "intervened",
+        "interfered"
+      ],
+      "synonyms": [
+        "interveniert",
+        "eingeschritten"
+      ],
+      "synonyms_en": [
+        "intervened"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "durch einen Eingriff verändert oder beeinflusst",
+          "definition_en": "changed or influenced through intervention",
+          "examples": [
+            "Der bereits eingegriffene Prozess ließ sich nicht rückgängig machen."
+          ],
+          "examples_en": [
+            "The process that had already been interfered with could not be reversed."
+          ],
+          "notes": "Partizip II von eingreifen; als Adjektiv selten."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "greifen",
+        "partizip"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {},
+      "related": [
+        "eingreifen",
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
     }
   ]
 }

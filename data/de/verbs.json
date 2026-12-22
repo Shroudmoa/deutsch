@@ -12475,6 +12475,845 @@
       ],
       "notes": "",
       "source": "allsafe"
+    },
+    {
+      "id": "de-verb-greifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "greifen",
+      "pos": "Verb",
+      "level": "A1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to grab",
+        "to grasp"
+      ],
+      "synonyms": [
+        "fassen",
+        "packen"
+      ],
+      "synonyms_en": [
+        "to seize",
+        "to take hold of"
+      ],
+      "antonyms": [
+        "loslassen"
+      ],
+      "meanings": [
+        {
+          "definition": "mit der Hand nach etwas fassen oder etwas festhalten",
+          "definition_en": "to take hold of something with the hand",
+          "examples": [
+            "Er griff nach meiner Hand.",
+            "Sie griff in ihre Tasche."
+          ],
+          "examples_en": [
+            "He reached for my hand.",
+            "She reached into her bag."
+          ],
+          "notes": "Starkes Verb: greifen – griff – hat gegriffen."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift",
+        "Präteritum": "griff",
+        "Perfekt": "hat gegriffen"
+      },
+      "related": [
+        "aufgreifen",
+        "zugreifen",
+        "ergreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-abgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "abgreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "to wear down",
+        "to collect",
+        "to intercept"
+      ],
+      "synonyms": [
+        "abnutzen",
+        "einsammeln"
+      ],
+      "synonyms_en": [
+        "to wear down",
+        "to collect"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "etwas durch häufiges Berühren oder Benutzen abnutzen",
+          "definition_en": "to wear something down through frequent handling",
+          "examples": [
+            "Die Knöpfe sind völlig abgegriffen."
+          ],
+          "examples_en": [
+            "The buttons are completely worn down."
+          ],
+          "notes": "Wird auch als Partizip abgenutzt gebraucht."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift ab",
+        "Präteritum": "griff ab",
+        "Perfekt": "hat abgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-angreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "angreifen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "to attack",
+        "to assault"
+      ],
+      "synonyms": [
+        "attackieren",
+        "überfallen"
+      ],
+      "synonyms_en": [
+        "to assault",
+        "to strike"
+      ],
+      "antonyms": [
+        "verteidigen"
+      ],
+      "meanings": [
+        {
+          "definition": "gegen jemanden oder etwas einen Angriff richten",
+          "definition_en": "to attack someone or something",
+          "examples": [
+            "Der Hund griff den Fremden an.",
+            "Die Mannschaft griff früh an."
+          ],
+          "examples_en": [
+            "The dog attacked the stranger.",
+            "The team attacked early."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift an",
+        "Präteritum": "griff an",
+        "Perfekt": "hat angegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-aufgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "aufgreifen",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "häufig",
+      "translations": [
+        "to take up",
+        "to pick up",
+        "to address"
+      ],
+      "synonyms": [
+        "aufnehmen",
+        "thematisieren"
+      ],
+      "synonyms_en": [
+        "to take up",
+        "to address"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "ein Thema, einen Gedanken oder einen Vorschlag aufnehmen und weiterbehandeln",
+          "definition_en": "to take up and develop a topic, idea or suggestion",
+          "examples": [
+            "Der Lehrer griff meine Frage auf.",
+            "Die Zeitung griff das Thema erneut auf."
+          ],
+          "examples_en": [
+            "The teacher took up my question.",
+            "The newspaper addressed the topic again."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift auf",
+        "Präteritum": "griff auf",
+        "Perfekt": "hat aufgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-ausgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ausgreifen",
+      "pos": "Verb",
+      "level": "C1",
+      "frequency": "selten",
+      "translations": [
+        "to stride out",
+        "to reach out"
+      ],
+      "synonyms": [
+        "ausholen"
+      ],
+      "synonyms_en": [
+        "to stretch out"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "weite Schritte machen oder die Glieder weit ausstrecken",
+          "definition_en": "to take long strides or stretch one's limbs outward",
+          "examples": [
+            "Das Pferd griff weit aus."
+          ],
+          "examples_en": [
+            "The horse took long strides."
+          ],
+          "notes": "Trennbares Verb; besonders bei Bewegungen."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift aus",
+        "Präteritum": "griff aus",
+        "Perfekt": "hat ausgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-begreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "begreifen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to understand",
+        "to comprehend"
+      ],
+      "synonyms": [
+        "verstehen",
+        "erfassen",
+        "kapieren"
+      ],
+      "synonyms_en": [
+        "to comprehend",
+        "to grasp"
+      ],
+      "antonyms": [
+        "missverstehen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas geistig verstehen oder vollständig erfassen",
+          "definition_en": "to understand or fully comprehend something",
+          "examples": [
+            "Ich kann nicht begreifen, warum er das getan hat.",
+            "Sie begriff die Aufgabe sofort."
+          ],
+          "examples_en": [
+            "I cannot understand why he did that.",
+            "She understood the task immediately."
+          ],
+          "notes": "Untrennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "begreift",
+        "Präteritum": "begriff",
+        "Perfekt": "hat begriffen"
+      },
+      "related": [
+        "greifen",
+        "erfassen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-durchgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "durchgreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "to take firm action",
+        "to crack down"
+      ],
+      "synonyms": [
+        "einschreiten",
+        "durchsetzen"
+      ],
+      "synonyms_en": [
+        "to intervene firmly",
+        "to crack down"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "entschlossen und konsequent handeln",
+          "definition_en": "to act decisively and firmly",
+          "examples": [
+            "Die Regierung musste endlich durchgreifen."
+          ],
+          "examples_en": [
+            "The government finally had to take firm action."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift durch",
+        "Präteritum": "griff durch",
+        "Perfekt": "hat durchgegriffen"
+      },
+      "related": [
+        "greifen",
+        "eingreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-eingreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "eingreifen",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "sehr häufig",
+      "translations": [
+        "to intervene",
+        "to interfere"
+      ],
+      "synonyms": [
+        "einschreiten",
+        "intervenieren"
+      ],
+      "synonyms_en": [
+        "to intervene",
+        "to step in"
+      ],
+      "antonyms": [
+        "zusehen"
+      ],
+      "meanings": [
+        {
+          "definition": "aktiv in eine Situation eingreifen, um sie zu beeinflussen oder zu verändern",
+          "definition_en": "to intervene actively in a situation to influence or change it",
+          "examples": [
+            "Die Polizei musste eingreifen.",
+            "Der Arzt griff sofort ein."
+          ],
+          "examples_en": [
+            "The police had to intervene.",
+            "The doctor intervened immediately."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift ein",
+        "Präteritum": "griff ein",
+        "Perfekt": "hat eingegriffen"
+      },
+      "related": [
+        "greifen",
+        "durchgreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-ergreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "ergreifen",
+      "pos": "Verb",
+      "level": "B1",
+      "frequency": "häufig",
+      "translations": [
+        "to seize",
+        "to grab",
+        "to take"
+      ],
+      "synonyms": [
+        "packen",
+        "fassen",
+        "an sich nehmen"
+      ],
+      "synonyms_en": [
+        "to seize",
+        "to grasp"
+      ],
+      "antonyms": [
+        "loslassen"
+      ],
+      "meanings": [
+        {
+          "definition": "etwas schnell oder entschlossen in die Hand nehmen oder eine Gelegenheit nutzen",
+          "definition_en": "to seize something or take advantage of an opportunity",
+          "examples": [
+            "Er ergriff ihre Hand.",
+            "Sie ergriff die Gelegenheit."
+          ],
+          "examples_en": [
+            "He took her hand.",
+            "She seized the opportunity."
+          ],
+          "notes": "Untrennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "ergreift",
+        "Präteritum": "ergriff",
+        "Perfekt": "hat ergriffen"
+      },
+      "related": [
+        "greifen",
+        "ergreifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-nachgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "nachgreifen",
+      "pos": "Verb",
+      "level": "C1",
+      "frequency": "selten",
+      "translations": [
+        "to reach again",
+        "to adjust one's grip"
+      ],
+      "synonyms": [
+        "nachfassen"
+      ],
+      "synonyms_en": [
+        "to reach again"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "erneut nach etwas greifen oder den Griff verändern",
+          "definition_en": "to reach for something again or adjust one's grip",
+          "examples": [
+            "Als der Koffer rutschte, musste er nachgreifen."
+          ],
+          "examples_en": [
+            "When the suitcase slipped, he had to adjust his grip."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift nach",
+        "Präteritum": "griff nach",
+        "Perfekt": "hat nachgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-uebergreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "übergreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "to spread",
+        "to extend",
+        "to spill over"
+      ],
+      "synonyms": [
+        "übergehen",
+        "sich ausbreiten"
+      ],
+      "synonyms_en": [
+        "to spread",
+        "to extend"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "sich auf einen anderen Bereich oder ein anderes Gebiet ausdehnen",
+          "definition_en": "to spread or extend into another area",
+          "examples": [
+            "Das Feuer griff auf das Nachbargebäude über."
+          ],
+          "examples_en": [
+            "The fire spread to the neighboring building."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift über",
+        "Präteritum": "griff über",
+        "Perfekt": "hat übergegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-umgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "umgreifen",
+      "pos": "Verb",
+      "level": "C1",
+      "frequency": "selten",
+      "translations": [
+        "to grasp around",
+        "to encircle"
+      ],
+      "synonyms": [
+        "umfassen"
+      ],
+      "synonyms_en": [
+        "to encircle",
+        "to grasp around"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "etwas mit der Hand von mehreren Seiten umfassen",
+          "definition_en": "to grasp or encircle something with one's hand",
+          "examples": [
+            "Er umgriff den Griff fest mit beiden Händen."
+          ],
+          "examples_en": [
+            "He grasped the handle firmly with both hands."
+          ],
+          "notes": "Untrennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "umgreift",
+        "Präteritum": "umgriff",
+        "Perfekt": "hat umgriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-vorgreifen",
+      "lang": "de",
+      "type": "Verb",
+      "lemma": "vorgreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "to anticipate",
+        "to pre-empt"
+      ],
+      "synonyms": [
+        "vorwegnehmen"
+      ],
+      "synonyms_en": [
+        "to anticipate",
+        "to pre-empt"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "etwas vorwegnehmen, das eigentlich erst später geschehen oder gesagt werden sollte",
+          "definition_en": "to anticipate something that should happen or be said later",
+          "examples": [
+            "Ich möchte dem Ergebnis nicht vorgreifen."
+          ],
+          "examples_en": [
+            "I don't want to anticipate the result."
+          ],
+          "notes": "Trennbares Verb; häufig in der Wendung „um nicht vorzugreifen“."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift vor",
+        "Präteritum": "griff vor",
+        "Perfekt": "hat vorgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-zugreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zugreifen",
+      "pos": "Verb",
+      "level": "A2",
+      "frequency": "häufig",
+      "translations": [
+        "to grab",
+        "to help oneself",
+        "to seize"
+      ],
+      "synonyms": [
+        "sich bedienen",
+        "zugreifen"
+      ],
+      "synonyms_en": [
+        "to help oneself",
+        "to grab"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "schnell nach etwas greifen oder sich etwas nehmen",
+          "definition_en": "to grab something quickly or help oneself to something",
+          "examples": [
+            "Bedient euch und greift zu!",
+            "Er griff sofort zu."
+          ],
+          "examples_en": [
+            "Help yourselves!",
+            "He grabbed it immediately."
+          ],
+          "notes": "Trennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "grundwortschatz"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift zu",
+        "Präteritum": "griff zu",
+        "Perfekt": "hat zugegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-zurueckgreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "zurückgreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "häufig",
+      "translations": [
+        "to resort to",
+        "to fall back on",
+        "to refer back to"
+      ],
+      "synonyms": [
+        "verwenden",
+        "zurückkommen auf"
+      ],
+      "synonyms_en": [
+        "to resort to",
+        "to fall back on"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "etwas bereits Vorhandenes oder Bekanntes wieder verwenden",
+          "definition_en": "to resort to or make use of something previously available",
+          "examples": [
+            "Wir können auf frühere Erfahrungen zurückgreifen."
+          ],
+          "examples_en": [
+            "We can draw on previous experience."
+          ],
+          "notes": "Trennbares Verb; oft mit „auf“ und Akkusativ."
+        }
+      ],
+      "tags": [
+        "wortfamilie"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "greift zurück",
+        "Präteritum": "griff zurück",
+        "Perfekt": "hat zurückgegriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
+    },
+    {
+      "id": "de-verb-vergreifen",
+      "lang": "de",
+      "type": "verb",
+      "lemma": "sich vergreifen",
+      "pos": "Verb",
+      "level": "B2",
+      "frequency": "gelegentlich",
+      "translations": [
+        "to make a wrong choice",
+        "to lay hands on improperly"
+      ],
+      "synonyms": [
+        "sich vergreifen an",
+        "danebengreifen"
+      ],
+      "synonyms_en": [
+        "to choose incorrectly",
+        "to take improperly"
+      ],
+      "antonyms": [],
+      "meanings": [
+        {
+          "definition": "versehentlich das Falsche auswählen oder sich unberechtigt an jemandem oder etwas vergreifen",
+          "definition_en": "to choose the wrong thing or lay hands on someone or something improperly",
+          "examples": [
+            "Ich habe mich im Regal vergriffen.",
+            "Er vergriff sich an fremdem Eigentum."
+          ],
+          "examples_en": [
+            "I picked the wrong item from the shelf.",
+            "He laid hands on someone else's property."
+          ],
+          "notes": "Reflexives, untrennbares Verb."
+        }
+      ],
+      "tags": [
+        "wortfamilie",
+        "reflexiv"
+      ],
+      "origin": "",
+      "etymology": "",
+      "forms": {
+        "Präsens": "vergreift sich",
+        "Präteritum": "vergriff sich",
+        "Perfekt": "hat sich vergriffen"
+      },
+      "related": [
+        "greifen"
+      ],
+      "notes": "",
+      "source": "seed"
     }
   ]
 }
